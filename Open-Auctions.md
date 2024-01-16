@@ -8,7 +8,9 @@ When the command is placed, the bot creates a new chat channel under the OpenBid
 
 ![Command Window](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_2.jpg)
 
-From here players can then click on the chat channel to view the auction and place their bids.  
+From here players can then click on the chat channel to view the auction and place their bids.
+
+![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_3.jpg)
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_4.jpg)
 
