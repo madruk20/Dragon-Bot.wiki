@@ -24,9 +24,11 @@ The bot updates the time left at 30 second intervals.  If a bidder bids within t
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_6.jpg)
 
-When no more bids are detected, the bot declares the winner and adds the item to the dkp database.  The text channel the auction was created in will delete itself 30 seconds after the auction ends.
+When no more bids are detected and the timer runs out, the bot declares the winner.  The text channel the auction was created in will delete itself 30 seconds after the auction ends.
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_7.jpg)
 
+Finally the bot will send a message to the auction winners channel declaring the winner.  This is in case anyone missed the first announcement before the auction window was closed.  If DKP is enabled the bot will automatically add the item to the DKP database.  If any errors occurred inserting the item, it will also state them here.
 
+![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_8.jpg)
 
