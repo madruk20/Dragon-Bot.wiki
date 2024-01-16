@@ -12,6 +12,8 @@ From here players can then click on the chat channel to view the auction and pla
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_3.jpg)
 
+Dragon Bot will also accept numbers in k and m notation.  For example if you wanted to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
+
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_4.jpg)
 
 The bot updates the time left at 30 second intervals.  If a bidder bids within the last 30 seconds of the auction, the auction is extended another 30 seconds.  
