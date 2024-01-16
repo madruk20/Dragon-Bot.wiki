@@ -17,7 +17,7 @@ Dragon Bot uses bidder discord ids to keep track of bidding and prevent outside 
 
 # Auction Window
 
-Here an embed is displayed with the item stats and a bid button bidders can click to place their bids.  The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled.  From here bidders can then click on the chat channel to view the auction and click the Place Bid button to enter their bids.
+Here an embed is displayed with the item stats and current bid information.  The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled.  From here bidders can then click on the chat channel to view the auction and click the Place Bid button to enter their bids.
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_3.jpg)
 
