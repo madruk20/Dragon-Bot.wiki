@@ -11,7 +11,7 @@ This command has to be executed while in a voice channel.  Anyone in the voice c
 
 - **Anyone that was not in the voice channel when the auction was created will be unable to bid.**  
 
-Dragon Bot uses bidder discord ids to keep track of bidding and prevent outside bidders. When the command is placed, the bot creates a new text channel under the OpenBids category with the item name.
+Dragon Bot uses bidder discord ids to keep track of bidding and prevent outside bidders. When the command is placed, the bot creates a new text channel under the OpenBids category with the item name:
 
 ![Command Window](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_2.jpg)
 
