@@ -22,7 +22,7 @@ If your bid is accepted and currently the highest, the auction will update with 
 
 The bot updates the time left at 30 second intervals.  If a bidder bids within the last 30 seconds of the auction, the auction is extended another 30 seconds.  
 
-
+![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_6.jpg)
 
 When no more bids are detected, the bot declares the winner and adds the item to the dkp database.
 
