@@ -39,4 +39,4 @@ Finally the bot will send a message to the auction winners channel declaring the
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_8.jpg)
 
-If either the OpenBids category or auction-winners channel doesn't exist, Dragon Bot will create them.
+If either the OpenBids category or auction-winners text channel doesn't exist, Dragon Bot will create them.
