@@ -4,7 +4,11 @@ Open Auctions are a form of auction where bids are placed and updated in real ti
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_1.jpg)
 
-This command has to be executed while in a voice channel.  Any players in the voice channel with the admin are added to the qualified members list to bid.  # **Anyone that was not in the voice channel when the auction was created will be unable to bid.**  Dragon Bot uses players discord ids to keep track of bidding and prevent outside bidders. When the command is placed, the bot creates a new chat channel under the OpenBids category with the item name.  Here an embed is displayed with the item stats and a bid button players can click to place their bids.  The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled.  
+This command has to be executed while in a voice channel.  Any players in the voice channel with the admin are added to the qualified members list to bid.  
+
+# **Anyone that was not in the voice channel when the auction was created will be unable to bid.**  
+
+Dragon Bot uses players discord ids to keep track of bidding and prevent outside bidders. When the command is placed, the bot creates a new chat channel under the OpenBids category with the item name.  Here an embed is displayed with the item stats and a bid button players can click to place their bids.  The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled.  
 
 ![Command Window](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_2.jpg)
 
