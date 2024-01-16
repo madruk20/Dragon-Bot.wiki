@@ -8,7 +8,7 @@ This command has to be executed while in a voice channel.  Any players in the vo
 
 ### **Anyone that was not in the voice channel when the auction was created will be unable to bid.**  
 
-Dragon Bot uses players discord ids to keep track of bidding and prevent outside bidders. When the command is placed, the bot creates a new text channel under the OpenBids category with the item name.  Here an embed is displayed with the item stats and a bid button players can click to place their bids.  The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled.  
+Dragon Bot uses player discord ids to keep track of bidding and prevent outside bidders. When the command is placed, the bot creates a new text channel under the OpenBids category with the item name.  Here an embed is displayed with the item stats and a bid button players can click to place their bids.  The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled.  
 
 ![Command Window](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_2.jpg)
 
