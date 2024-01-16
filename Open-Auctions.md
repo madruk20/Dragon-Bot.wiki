@@ -1,7 +1,7 @@
 # Command
 `/openbid <item name> <duration in minutes>`
 
-Open Auctions are a form of auction where bids are placed and updated in real time.  Players can see the current highest bid as its updated.  To start an open auction, enter the name of the item you want to put up for auction followed by the minimum length you want the auction to last (up to 5 minutes):
+Open Auctions are a form of auction where bids are placed and updated in real time.  Players can see the current highest bid as its updated.  To start an open auction, enter the name of the item you want to put up for auction followed by the minimum duration you want the auction to last (up to 5 minutes):
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_1.jpg)
 
