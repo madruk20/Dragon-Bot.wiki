@@ -11,4 +11,5 @@ Welcome to the Dragon-Bot wiki!
 - [Roster](https://github.com/madruk20/Dragon-Bot/wiki/Roster)
 - [Items](https://github.com/madruk20/Dragon-Bot/wiki/Items)
 - [Adjustments](https://github.com/madruk20/Dragon-Bot/wiki/Adjustments)
+- [Configuration Menu](https://github.com/madruk20/Dragon-Bot/wiki/Configuration-Menu)
 
