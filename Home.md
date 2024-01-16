@@ -7,7 +7,7 @@ Welcome to the Dragon-Bot wiki!
 - [Open Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Open-Auctions)
 - [Auction Archives](https://github.com/madruk20/Dragon-Bot/wiki/Auction-Archives)
 - [DKP - Getting Started](https://github.com/madruk20/Dragon-Bot/wiki/DKP-%E2%80%90-Getting-Started)
-- [Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events)
+- [Events](https://github.com/madruk20/Dragon-Bot/wiki/Events)
 - [Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)
 - [Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)
 - [Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)
