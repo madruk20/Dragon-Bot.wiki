@@ -8,5 +8,17 @@ When the command is placed, the bot creates a new chat channel under the OpenBid
 
 ![Command Window](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_2.jpg)
 
+From here players can then click on the chat channel to view the auction and place their bids.  
+
+![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_4.jpg)
+
+The bot updates the time left at 30 second intervals.  If a bidder bids within the last 30 seconds of the auction, the auction is extended another 30 seconds.  
+
+
+
+When no more bids are detected, the bot declares the winner and adds the item to the dkp database.
+
+
+
 
 
