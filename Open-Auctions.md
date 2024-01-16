@@ -23,7 +23,7 @@ Here an embed is displayed with the item stats and current bid information.  The
 
 # Bid Window
 
-Dragon Bot will also accept numbers in k and m notation.  For example if you wanted to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
+Dragon Bot will also accept numbers in k and m notation.  For example if you want to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_4.jpg)
 
