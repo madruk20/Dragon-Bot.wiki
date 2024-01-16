@@ -6,5 +6,7 @@ Open Auctions are a form of auction where bids are placed and updated in real ti
 
 When the command is placed, the bot creates a new chat channel under the OpenBids category with the item name
 
+![Command Window](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_2.jpg)
+
 
 
