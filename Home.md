@@ -2,7 +2,7 @@ Welcome to the Dragon-Bot wiki!
 
 # Tutorials
 
-- [Introduction](https://github.com/madruk20/Dragon-Bot/wiki/Introduction)
+- [Requirements](https://github.com/madruk20/Dragon-Bot/wiki/Requirements)
 - [Silent Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Silent-Auctions)
 - [Open Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Open-Auctions)
 - [Auction Archives](https://github.com/madruk20/Dragon-Bot/wiki/Auction-Archives)
