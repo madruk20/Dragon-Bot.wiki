@@ -16,6 +16,10 @@ Dragon Bot will also accept numbers in k and m notation.  For example if you wan
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_4.jpg)
 
+If your bid is accepted and currently the highest, the auction will update with the new bidder, bid value, and bid type.
+
+![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_5.jpg)
+
 The bot updates the time left at 30 second intervals.  If a bidder bids within the last 30 seconds of the auction, the auction is extended another 30 seconds.  
 
 
