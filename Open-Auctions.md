@@ -15,7 +15,7 @@ Dragon Bot uses player discord ids to keep track of bidding and prevent outside 
 
 # Auction Window
 
-From here players can then click on the chat channel to view the auction and place their bids.
+From here players can then click on the chat channel to view the auction and click the Place Bid button to enter their bids.
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_3.jpg)
 
