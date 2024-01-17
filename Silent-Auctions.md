@@ -16,3 +16,13 @@ This command has to be executed while in a voice channel.  Anyone in the voice c
 The bot will then create the auction in the text channel the admin executed the command.  Here an embed is displayed with the item stats and current bid information. The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled. From here bidders can then click the Place Bid button to enter their bids.  If a bidder wishes to cancel their bid before the auction ends, they can click the Cancel Bid button.
 
 ![Auction Window](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_2.jpg)
+
+# Bid Window
+
+Dragon Bot will also accept numbers in k and m notation.  For example if you want to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
+
+![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_3.jpg)
+
+# Bid Priority
+
+Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if someone was restricted due to their attendance or a new recruit, the admin can restrict them to only placing **RESMAIN** bids.  If that player placed a **RESMAIN** bid, and a different player placed a higher priority bid such as a **MAIN** bid, the new higher priority bid will erase the lower priority bid and become the new highest bid.  If you don't have box DKP enabled for your guild, you can ignore the **BOX** and **RESBOX** tiers and only use **MAIN** and **RESMAIN**. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
