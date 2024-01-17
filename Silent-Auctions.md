@@ -1,7 +1,7 @@
 # Command
 `/silentbid <item name> <duration in minutes>`
 
-Silent Auctions are a form of auction where bidders place one bid on the item in secret.  The highest bidder is declared the winner when the auction ends.  Winners pay second highest bid + 1, or 1 point if they were the only bidder (this can be changed in the configuration).  To start a silent auction, enter the name of the item you want to put up for auction followed by the minimum duration you want the auction to last (up to 5 minutes):
+Silent Auctions are a form of auction where bidders place one bid on the item in secret.  To start a silent auction, enter the name of the item you want to put up for auction followed by the minimum duration you want the auction to last (up to 5 minutes):
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_1.jpg)
 
@@ -35,7 +35,7 @@ The bot updates the time left at 30 second intervals.
 
 # Declare Winner
 
-When no more bids are detected and the timer runs out, the bot declares the winner.  The bot disables the bid buttons for further bids.
+When no more bids are detected and the timer runs out, the bot declares the winner.  The highest bidder is declared the winner when the auction ends.  Winners pay second highest bid + 1, or 1 point if they were the only bidder (this can be changed in the configuration).
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_5.jpg)
 
