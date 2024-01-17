@@ -26,3 +26,9 @@ Dragon Bot will also accept numbers in k and m notation.  For example if you wan
 # Bid Priority
 
 Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if someone was restricted due to their attendance or a new recruit, the admin can restrict them to only placing **RESMAIN** bids.  If that player placed a **RESMAIN** bid, and a different player placed a higher priority bid such as a **MAIN** bid, the new higher priority bid will erase the lower priority bid and become the new highest bid.  If you don't have box DKP enabled for your guild, you can ignore the **BOX** and **RESBOX** tiers and only use **MAIN** and **RESMAIN**. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
+
+# Timer
+
+The bot updates the time left at 30 second intervals.
+
+![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_4.jpg)
