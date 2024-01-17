@@ -15,4 +15,4 @@ This command has to be executed while in a voice channel.  Anyone in the voice c
 
 The bot will then create the auction in the text channel the admin executed the command.  Here an embed is displayed with the item stats and current bid information. The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled. From here bidders can then click the Place Bid button to enter their bids.  If a bidder wishes to cancel their bid before the auction ends, they can click the Cancel Bid button.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_2.jpg)
+![Auction Window](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_2.jpg)
