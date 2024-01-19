@@ -1,1 +1,4 @@
-# Auction Archives
+# Command
+`/archive`
+
+This command will load a log menu of the last 25 auctions.  Selecting an auction allows the admin to see bid information such as the winner, bidders and their bids, as well as their discord ids in case of disputes or questions relating to the auction.  Dragon Bot will hold up to 25 auctions and then will replace the oldest auction with the new one.
