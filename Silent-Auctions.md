@@ -1,7 +1,7 @@
 # Command
 `/silentbid <item name> <duration in minutes>`
 
-Silent Auctions are a form of auction where bidders place one bid on the item in secret.  To start a silent auction, enter the name of the item you want to put up for auction followed by the minimum duration you want the auction to last (up to 5 minutes):
+Silent Auctions are a form of auction where bidders place one bid on the item in secret.  To start a silent auction, enter the name of the item you want to put up for auction followed by the duration you want the auction to last (up to 5 minutes):
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_1.jpg)
 
