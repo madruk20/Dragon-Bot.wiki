@@ -1,6 +1,6 @@
 # Choose a Game
 
-When Dragon Bot first joins a server, DKP is disabled.  To enable dkp, use the /config menu command to bring up the configuration menu.  Here you can select the game you want to use Dragon Bot with.  Dragon Bot will automatically select the correct auctioneer that will display item stats if available.  If the game you want doesn't exist, you can also choose the default option that allows you to customize classes to your choosing.  If you select a game that is already in the list, Dragon Bot will automatically populate the Classes table with the games classes.
+When Dragon Bot first joins a server, DKP is disabled.  To enable dkp, use the `/config menu` command to bring up the configuration menu.  Here you can select the game you want to use Dragon Bot with.  Dragon Bot will automatically select the correct auctioneer that will display item stats if available.  If the game you want doesn't exist, you can also choose the default option that allows you to customize classes to your choosing.  If you select a game that is already in the list, Dragon Bot will automatically populate the Classes table with the games classes.
 
 
 
