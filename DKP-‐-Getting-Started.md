@@ -14,7 +14,7 @@ From here you can also modify certain auction rules such as maximum bid, minimum
 
 # Create Roster
 
-After you have selected a game, it's now time to populate your roster.  You can do this by gathering the members of your guild into a voice channel and executing the /roster add command.  Dragon Bot will then populate the roster with their Discord nicknames (and if not available their Discord name) and set default values.  Everyone will have their class set as Warrior, which you can change later in the Roster Menu.
+After you have selected a game, it's now time to populate your roster.  You can do this by gathering the members of your guild into a voice channel and executing the `/roster` add command.  Dragon Bot will then populate the roster with their Discord nicknames (and if not available their Discord name) and set default values.  Everyone will have their class set as Warrior, which you can change later in the Roster Menu.
 
 - **Make sure everyone has the nicknames you want set for the guild roster BEFORE you execute this command**
 
