@@ -14,7 +14,7 @@ Here you can select the game you want to use Dragon Bot with.  Dragon Bot will a
 
 
 
-From here you can also modify certain auction rules such as maximum bid, minimum bid, and minimum attendance.  For now, if you need a further explanation of the Config Menu refer to the Configuration Menu wiki.  Click on Enable DKP and set any options you want.
+From here you can also modify certain auction rules such as maximum bid, minimum bid, and minimum attendance.  For now, if you need a further explanation of the Config Menu refer to the Configuration Menu wiki.  Click on Toggle DKP and set any options you want.
 
 # Create Roster
 
