@@ -35,7 +35,7 @@ The bot updates the time left at 30 second intervals.
 
 # Declare Winner
 
-When no more bids are detected and the timer runs out, the bot declares the winner.  The highest bidder is declared the winner when the auction ends.  Winners pay second highest bid + 1, or 1 point if they were the only bidder (this can be changed in the configuration).
+When no more bids are detected and the timer runs out, the bot finds the highest bidder and declares the winner.  Winners pay second highest bid + 1, or 1 point if they were the only bidder (this can be changed in the configuration).
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_5.jpg)
 
