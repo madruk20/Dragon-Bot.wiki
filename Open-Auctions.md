@@ -51,8 +51,6 @@ When no more bids are detected and the timer runs out, the bot declares the winn
 
 # Insert Item and Write to Auction Log
 
-Finally the bot will send a message to the auction winners channel declaring the winner.  This is in case anyone missed the first announcement before the auction window was closed and also makes it easy for the admin to add items to characters in case something went wrong.  If DKP is enabled the bot will automatically add the item to the DKP database.  If any errors occurred inserting the item, it will also state them here.
+Finally the bot will send a message to the auction winners channel declaring the winner.  This is in case anyone missed the first announcement before the auction window was closed and also makes it easy for the admin to add items to characters in case something went wrong.  If DKP is enabled the bot will automatically add the item to the DKP database.  If any errors occurred inserting the item, it will also state them here.  If either the OpenBids category or auction-winners text channel doesn't exist, Dragon Bot will create them.
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_8.jpg)
-
-If either the OpenBids category or auction-winners text channel doesn't exist, Dragon Bot will create them.
