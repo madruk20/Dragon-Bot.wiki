@@ -39,7 +39,7 @@ Here if Dragon Bot has DKP enabled it will check for options such as minimum bid
 
 # Timer Extension
 
-The bot updates the time left at 30 second intervals.  If a bidder bids within the last 30 seconds of the auction, the auction is extended another 30 seconds.  This is mainly to prevent last second bidding.
+The bot updates the time left at 30 second intervals.  If a bidder bids within the last 30 seconds of the auction, the auction is extended another 30 seconds.
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_6.jpg)
 
