@@ -18,4 +18,14 @@ Dragon Bot will send a confirmation window with all the members given credit lis
 
 # Timed Events
 
+`/event start <event name> <event value> <event duration> <event channel> <event ticks>`
+
+Alternatively, you can also create timed events where Dragon Bot will give event credit at specified intervals.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/events_4.jpg)
+
+Dragon Bot will then start the timer specified and give event credit for each 'tick'.  In this example Dragon Bot will give event credit 3 times at 1 minute intervals.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/events_5.jpg)
+
 
