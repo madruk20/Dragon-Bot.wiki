@@ -18,7 +18,7 @@ Dragon Bot will send a confirmation window with all the members given credit lis
 
 # Timed Events
 
-`/event start <event name> <event value> <event duration> <event channel> <event ticks>`
+`/event start <event name> <event value> <event duration> <channel/split> <event ticks>`
 
 Alternatively, you can also create timed events where Dragon Bot will give event credit at specified intervals.
 
