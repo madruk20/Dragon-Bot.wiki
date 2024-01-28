@@ -4,6 +4,8 @@
 
 You must be in a voice channel to execute this command.  Everyone in the channel that is part of the roster will have the event added to their character.  If you want to add the event to multiple channels, add the split parameter to the command.
 
+## Single Channel event
+
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/events_1.jpg)
 
 
