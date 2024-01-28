@@ -1,6 +1,6 @@
 # Events
 
-/event start <event name> <event value> <split>
+`/event start <event name> <event value> <split>`
 
 You must be in a voice channel to execute this command.  Everyone in the channel that is part of the roster will have the event added to their character.  If you want to add the event to multiple channels, add the split parameter to the command.
 
