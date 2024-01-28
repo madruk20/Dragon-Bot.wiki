@@ -12,6 +12,8 @@ You must be in a voice channel to execute this command.  Everyone in the channel
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/events_2.jpg)
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/events_3.jpg)
+
 # Timed Events
 
 
