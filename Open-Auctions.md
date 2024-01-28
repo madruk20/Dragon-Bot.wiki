@@ -7,8 +7,6 @@ Open Auctions are a form of auction where bids are placed and updated in real ti
 
 This command can only be executed while in a voice channel.  Anyone in the voice channel with the admin when the command was executed are added to the qualified members list to bid.  Dragon Bot uses bidder discord ids to keep track of bidding and prevent outside bidders.   
 
-- **If DKP is enabled and the bidder is not in the DKP database, they will be unable to bid.**  
-
 - **Anyone that was not in the voice channel when the auction was created will be unable to bid.**  
 
 When the command is placed, the bot creates a new text channel under the OpenBids category with the item name:
