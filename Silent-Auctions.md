@@ -7,8 +7,6 @@ Silent Auctions are a form of auction where bidders place one bid on the item in
 
 This command can only be executed while in a voice channel. Anyone in the voice channel with the admin when the command was executed are added to the qualified members list to bid. Dragon Bot uses bidder discord ids to keep track of bidding and prevent outside bidders.
 
-- **If DKP is enabled and the bidder is not in the DKP database, they will be unable to bid.**  
-
 - **Anyone that was not in the voice channel when the auction was created will be unable to bid.**
 
 # Auction Window
