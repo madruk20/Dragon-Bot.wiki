@@ -15,7 +15,7 @@ When the command is placed, the bot creates a new text channel under the OpenBid
 
 # Auction Window
 
-Here an embed is displayed with the item stats and current bid information.  The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled.  From here bidders can then click on the text channel with the item name to view the auction and click the Place Bid button to enter their bids.
+An embed is displayed with the item stats and current bid information.  The footer displays any options such as minimum bid, maximum bid, and attendance requirements if DKP is enabled.  From here bidders can then click on the text channel with the item name to view the auction and click the Place Bid button to enter their bids.
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_3.jpg)
 
