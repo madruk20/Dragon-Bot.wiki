@@ -1,1 +1,3 @@
-# Configuration
+# Command
+
+`/config menu`
