@@ -10,6 +10,8 @@ You must be in a voice channel to execute this command.  Everyone in the channel
 
 ## Split Channel Event
 
+If you are running a split raid and want to give event credit to multiple channels at once, use the split parameter at the end of the command.
+
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/events_2.jpg)
 
 Dragon Bot will send a confirmation window with all the members given credit listed.
