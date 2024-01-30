@@ -1,1 +1,3 @@
-# Items
+# Command
+
+`/item menu`
