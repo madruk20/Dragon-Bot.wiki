@@ -1,1 +1,3 @@
-# Roster
+# Command
+
+`/roster menu`
