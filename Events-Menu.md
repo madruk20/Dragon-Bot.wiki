@@ -1,1 +1,3 @@
-# Events Menu
+# Command
+
+`/event menu`
