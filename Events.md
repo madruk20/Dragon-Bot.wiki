@@ -6,6 +6,8 @@ You must be in a voice channel to execute this command.  Everyone in the channel
 
 ## Single Channel Event
 
+To create an event, enter the name of the event and the event value.
+
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/events_1.jpg)
 
 ## Split Channel Event
