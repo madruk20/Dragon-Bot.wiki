@@ -1,1 +1,3 @@
-# Adjustments
+# Command
+
+`/adjust menu`
