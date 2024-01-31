@@ -37,7 +37,7 @@ If there are two or more highest bids, Dragon Bot will random 1-1000 between the
 
 # Declare Winner
 
-When no more bids are detected and the timer runs out, the bot finds the highest bidder and declares the winner.  By default winners pay second highest bid + 1, or 1 point if they were the only bidder (this can be changed in the configuration).
+When the auction timer runs out, the bot finds the highest bidder and declares the winner.  By default winners pay second highest bid + 1, or 1 point if they were the only bidder (this can be changed in the configuration).
 
 ![](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_5.jpg)
 
