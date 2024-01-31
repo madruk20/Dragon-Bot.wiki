@@ -58,3 +58,10 @@ This allows you to see events attended by characters in the roster.  Select a ch
 # Character Missing Events
 
 This allows you to see events that were missed by characters.  Select a character name, and then click the Missing Events button to view their missing events.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
+# Character Classes
+
+Selecting a class from the menu will display all characters with that class.  You can use the Roster Filter button to show certain stats like top DKP.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
+Selecting Roster List from the class menu will bring up a list of characters in the roster.  You can also use the Roster Filter button here to display certain stats.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
