@@ -2,7 +2,7 @@
 
 To enable GDKP, use the `/config menu` command to bring up the configuration menu.   
 
-Here you can select GDKP from the game menu.  Once selected you can pick which auctioneer function you want to use by clicking on the Auction Toggle button.  Dragon Bot will then use that auctioneer to bring up item stats during auction.
+Here you can select GDKP from the game menu.  Once selected you can pick which auctioneer function you want to use by clicking on the Auction Toggle button.  Dragon Bot will then use that auctioneer to bring up item stats during auctions.
 
 At the start of the event, use the `/roster add` with everyone attending the event in the same voice channel as the admin.  This will add everyone and from there you can start the run and create auctions.
 
