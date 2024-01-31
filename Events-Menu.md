@@ -8,6 +8,7 @@ The event menu allows you to change the following options:
 - Character Missing Events
 - Master Events
 - Change Date
+- Browse other Admin Menus
 
 
 # Character Events
@@ -25,3 +26,7 @@ Selecting Master Events from the character menu will bring up all master event r
 # Change Date
 
 If you wish to look deeper into the database beyond the latest date, you can change the dates using the Change Date button. If you want to go back to default settings, you can set the month or day to 0 (zero). If just a month and year is selected, Dragon Bot will bring up all results for that month. If just the year is selected, Dragon Bot will bring up the latest results for that year.
+
+# Browse other Admin Menus
+
+You can click on Adjusts, Items, Events or Roster to bring up their admin menus.
