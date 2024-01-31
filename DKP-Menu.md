@@ -24,7 +24,7 @@ By default if the member who executes the command is in the roster, it will brin
 
 The character status sheet displays the following stats:
 
-- Character Name with their discord name in parenthesis for indentification.
+- Character - Name with their discord name in parenthesis for identification.
 - Character Class
 - DKP
 - Attendance
