@@ -20,7 +20,7 @@ Each game has its own database to store records.  Selecting a game will change t
 
 # Add or Delete Text Channels
 
-You can add up to 10 text channels to use with the event command to give DKP event credit to members in multiple channels using one command.  Click the add channel button and enter your channel name you want to use in the text box.  You can also select a channel and delete it using the Delete Channel button.
+You can add up to 10 text channels to use with the event command to give DKP event credit to members in multiple channels.  Click the add channel button and enter your channel name you want to use in the text box.  You can also select a channel and delete it using the Delete Channel button.
 
 # Auction Toggle
 
