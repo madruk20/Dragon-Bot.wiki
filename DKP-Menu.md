@@ -60,7 +60,7 @@ This allows you to see events that were missed by characters.  Select a characte
 
 # Character Class List
 
-Selecting a class from the menu will display all characters with that class.  You can use the Roster Filter button to show certain stats like top DKP.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+Selecting a class from the menu will display all characters with that class.  You can use the Roster Filter button to show certain stats like top DKP.  You can toggle between the class and item menu by clicking the Class List button.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
 # Roster List
 
