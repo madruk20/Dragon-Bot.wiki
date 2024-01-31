@@ -17,7 +17,7 @@ Selecting a character from the character menu will bring up a list of adjustment
 
 ## Add Adjustment
 
-To add an adjustment, select a character from the character menu and click the Add Adjust button.  A window will pop up where you can enter the adjustment name (limited to 15 characters), adjust value (integers only), and adjust type.  If the adjust type is for MAIN only, leave the adjust type blank.  If it is an adjustment to the characters box dkp only, type BOX.  If it is an adjustment to both dkp types, type all.  For negative adjustments, you will need to enter the number as a negative (for example, -15).  
+To add an adjustment, select a character from the character menu and click the Add Adjust button.  A window will pop up where you can enter the adjustment name (limited to 15 characters), adjust value (integers only), and adjust type.  If the adjust type is for MAIN only, leave the adjust type blank.  If it is an adjustment to the characters box dkp only, type BOX.  If it is an adjustment to both dkp types, type ALL.  For negative adjustments, you will need to enter the number as a negative (for example, -15).  
 
 Dragon Bot also accepts percentage entries.  Note that these are ALWAYS considered negative whether you enter it as a negative or not.  To enter a percentage adjustment type in the percent you want (1-100) followed by the % symbol (for example 10%).  Dragon Bot will then calculate the percentage of the characters dkp and enter the adjustment.
 
