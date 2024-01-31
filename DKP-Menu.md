@@ -10,8 +10,8 @@ This displays the DKP Menu members can use to find the following:
 - Character Events
 - Character Missing Events
 - Character Class List
-- Master Events
 - Roster List
+- Master Events
 - Roster Filters
 - Item List
 - Change Dates
@@ -62,5 +62,28 @@ This allows you to see events that were missed by characters.  Select a characte
 
 Selecting a class from the menu will display all characters with that class.  You can use the Roster Filter button to show certain stats like top DKP.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
+# Roster List
+
 Selecting Roster List from the class menu will bring up a list of characters in the roster.  You can also use the Roster Filter button here to display certain stats.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
+# Master Events
+
+This displays all events from the master record used to calculate attendance. 
+
+# Roster Filters
+
+These are filters you can use to display certain information such as top dkp, top attendance, date joined, and organize by name (if None is selected) for roster and class lists.  By default Dragon Bot organizes by name and the latest date.
+
+# Item List
+
+This is a menu list of all items entered into the database.  You can select an item to see how many characters have won it, as well as selecting a character and then selecting an item to see if they have ever obtained it.  Make sure if you wish to see a pure list of the item to have None selected as the character. You can toggle between the item and class menu by clicking the Item List button.
+
+# Change Dates
+
+If you wish to look deeper into the database beyond the latest date, you can change the dates using the Change Date button.  If you want to go back to default settings, you can set the month or day to 0 (zero).  If just a month and year is selected, Dragon Bot will bring up all results for that month.  If just the year is selected, Dragon Bot will bring up the latest results for that year. 
+
+
+
+
+
 
