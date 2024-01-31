@@ -11,3 +11,5 @@ A few things change with GDKP enabled, notably with silent auctions it now charg
 Auctions are handled normally with players placing bids and Dragon Bot will declare the winner.  Dragon Bot will not enforce any checks on the bids placed other than making sure they are integers.  At the end of the run, you can refer to the `/item pool` command to see the pool total and split amongst the participants. 
 
 If there are any mistakes with bids or items you can handle them normally using the `/item menu` command.
+
+Finally you can reset the GDKP database by going to the `/roster menu`, selecting All Characters, and clicking the Delete Character button.  This clears the entire database for a new run.
