@@ -5,7 +5,7 @@
 The configuration menu allows you to change the following options:
 
 - Change Games
-- Add or Delete text channels
+- Add or Delete Text Channels
 - Auction Toggle
 - Enforce DKP Checks
 - Toggle DKP
@@ -18,7 +18,7 @@ The configuration menu allows you to change the following options:
 
 Each game has its own database to store records.  Selecting a game will change the auctioneer function to that game (if available) and also changes to that games dkp database.  Information from one game to another is not transferred.
 
-# Add or Delete text channels
+# Add or Delete Text Channels
 
 You can add up to 10 text channels to use with the event command to give DKP event credit to members in multiple channels using one command.  Click the add channel button and enter your channel name you want to use in the text box.  You can also select a channel and delete it using the Delete Channel button.
 
