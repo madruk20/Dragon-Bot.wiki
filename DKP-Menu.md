@@ -11,6 +11,7 @@ This displays the DKP Menu members can use to find the following:
 - Character Missing Events
 - Character Classes
 - Character Class List
+- Master Events
 - Roster List
 - Roster Filters
 - Item List
@@ -26,7 +27,7 @@ The character status sheet displays the following stats:
 
 - Character - Name with their discord name in parenthesis for identification.
 
-- Character Class - Class of the character
+- Character Class - Class of the character.
 
 - DKP - Current(characters current dkp after adjustments, events and items), Earned(event dkp), Spent(dkp spent on items), and Adjustments(manual adjustments to DKP outside of events and items)
 
@@ -44,4 +45,16 @@ The character status sheet displays the following stats:
 
 # Character Items
 
+This allows you to see items obtained by characters in the roster.  Select a character name, and then click the Items button to view their items.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
+# Character Adjustments
+
+This allows you to see adjustments to characters in the roster.  Select a character name, and then click the Adjusts button to view their adjustments.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
+# Character Events
+
+This allows you to see events attended by characters in the roster.  Select a character name, and then click the Events button to view their events.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
+# Character Missing Events
+
+This allows you to see events that were missed by characters.  Select a character name, and then click the Missing Events button to view their missing events.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
