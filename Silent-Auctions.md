@@ -11,7 +11,7 @@ This command can only be executed while in a voice channel. Anyone in the voice 
 
 ### A Note for Everquest TLP's
 
-Since Everquest likes to have 400 different items of the same name alot, the best I could work out was to put a parameter &level=(level) to limit the item search results to something reasonable.  If you want to be a real stickler about having the right item show up for auctions, you can add this parameter to the end of the item (for example `/openbid "cloak of flames&level=50" 1`).
+Since Everquest likes to have 400 different items of the same name alot, the best I could work out was to put a parameter &level=(level) to limit the item search results to something reasonable.  If you want to be a real stickler about having the right item show up for auctions, you can add this parameter to the end of the item (for example `/silentbid "cloak of flames&level=50" 1`).
 
 
 # Auction Window
