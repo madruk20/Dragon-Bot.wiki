@@ -20,7 +20,7 @@ This displays the DKP Menu members can use to find the following:
 
 By default if the member who executes the command is in the roster, it will bring up their character status sheet when the menu loads.  Selecting a character from the character menu list will also bring up their character sheet.  Finally, if you are browsing and don't want to reselect the character but want to see their status sheet again, you can click the Status button.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/silent_bids_1.jpg)
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/st_bids_1.jpg)
 
 The character status sheet displays the following stats:
 
