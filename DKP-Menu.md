@@ -25,11 +25,19 @@ By default if the member who executes the command is in the roster, it will brin
 The character status sheet displays the following stats:
 
 - Character - Name with their discord name in parenthesis for identification.
-- Character Class
-- DKP
-- Attendance
-- Active Status
-- Box Enabled
-- Date Joined
-- Last Item
-- Last Event
+
+- Character Class - Class of the character
+
+- DKP - Current(characters current dkp after adjustments, events and items), Earned(event dkp), Spent(dkp spent on items), and Adjustments(manual adjustments to DKP outside of events and items)
+
+- Attendance - Displays 30, 60, 90 day and lifetime attendance for events.
+
+- Active Status - If the character is active.
+
+- Box Enabled - If the character has dual DKP enabled.
+
+- Date Joined - Date character was added to the roster.
+
+- Last Item - Last item obtained by character.
+
+- Last Event - Last event attended by character.
