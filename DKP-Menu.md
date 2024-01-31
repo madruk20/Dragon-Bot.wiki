@@ -68,7 +68,7 @@ Selecting Roster List from the class menu will bring up a list of characters in 
 
 # Master Events
 
-This displays all events from the master record used to calculate attendance. 
+This displays all events from the master event record used to calculate attendance. 
 
 # Roster Filters
 
