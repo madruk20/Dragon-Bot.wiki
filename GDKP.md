@@ -13,3 +13,4 @@ Auctions are handled normally with players placing bids and Dragon Bot will decl
 If there are any mistakes with bids or items you can handle them normally using the `/item menu` command.
 
 Finally you can reset the GDKP database by going to the `/roster menu`, selecting All Characters, and clicking the Delete Character button.  This clears the entire database for a new run.
+**MAKE SURE YOU ARE STILL ON THE GDKP DATABASE BEFORE YOU DO THIS**
