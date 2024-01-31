@@ -13,7 +13,7 @@ The adjustments menu allows you to change the following options:
 
 ## Delete Adjustment
 
-Selecting a character from the character menu will bring up a list of adjustments for that character.  To delete an adjustment, select the adjustment from the list click the Delete Adjust button.
+Selecting a character from the character menu will bring up a list of adjustments for that character.  To delete an adjustment, select the adjustment from the list and click the Delete Adjust button.
 
 ## Add Adjustment
 
