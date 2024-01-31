@@ -1,3 +1,27 @@
 # Command
 
 `/event menu`
+
+The event menu allows you to change the following options:
+
+- Character Events
+- Character Missing Events
+- Master Events
+- Change Date
+
+
+# Character Events
+
+By default the Events Menu has Event Type set as attended events.  Select a character and it will display events attended by that character organized by the latest date.   From the events list, you can select an event.  If you need to delete an event from the character, select the event and click the Delete Event button.
+
+# Character Missing Events
+
+If you need to add a missing event to a character, click the Events Toggle button to change Event Type to Missing Events.  The events list for the character will change from attended events to missing events.  Select the missing event you wish you add to the character and click the Add Event button.  The event will then be added to the characters event record.
+
+# Master Events
+
+Selecting Master Events from the character menu will bring up all master event records organized by latest date.  If you wish to delete an event for ALL characters, select the event and click on Delete Event.  Dragon Bot will delete the master record as well as any character events tied to it.  For reference, the only way to add a master record event is using the `/event start` command.
+
+# Change Date
+
+If you wish to look deeper into the database beyond the latest date, you can change the dates using the Change Date button. If you want to go back to default settings, you can set the month or day to 0 (zero). If just a month and year is selected, Dragon Bot will bring up all results for that month. If just the year is selected, Dragon Bot will bring up the latest results for that year.
