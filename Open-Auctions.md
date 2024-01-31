@@ -3,15 +3,16 @@
 
 Open Auctions are a form of auction where bids are placed and updated in real time.  Players can see the current highest bid as its updated.  To start an open auction, enter the name of the item you want to put up for auction followed by the minimum duration you want the auction to last (up to 5 minutes):
 
-# A Note for Everquest TLP's
-
-Since Everquest likes to have 400 different items of the same name alot, the best I could work out was to put a parameter &level=(level) to limit the item search results to something reasonable.  If you want to be a real stickler about having the right item show up for auctions, you can add this parameter to the end of the item (for example `/openbid "cloak of flames&level=50" 1`).
-
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/open_bids_1.jpg)
 
 This command can only be executed while in a voice channel.  Anyone in the voice channel with the admin when the command was executed are added to the qualified members list to bid.  Dragon Bot uses bidder discord ids to keep track of bidding and prevent outside bidders.   
 
 - **Anyone that was not in the voice channel when the auction was created will be unable to bid.**  
+
+# A Note for Everquest TLP's
+
+Since Everquest likes to have 400 different items of the same name alot, the best I could work out was to put a parameter &level=(level) to limit the item search results to something reasonable.  If you want to be a real stickler about having the right item show up for auctions, you can add this parameter to the end of the item (for example `/openbid "cloak of flames&level=50" 1`).
+
 
 When the command is placed, the bot creates a new text channel under the OpenBids category with the item name:
 
