@@ -1,5 +1,3 @@
-# GDKP
-
 # Getting Started
 
 To enable GDKP, use the `/config menu` command to bring up the configuration menu.   
