@@ -9,7 +9,6 @@ This displays the DKP Menu members can use to find the following:
 - Character Adjustments
 - Character Events
 - Character Missing Events
-- Character Classes
 - Character Class List
 - Master Events
 - Roster List
@@ -59,7 +58,7 @@ This allows you to see events attended by characters in the roster.  Select a ch
 
 This allows you to see events that were missed by characters.  Select a character name, and then click the Missing Events button to view their missing events.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
-# Character Classes
+# Character Class List
 
 Selecting a class from the menu will display all characters with that class.  You can use the Roster Filter button to show certain stats like top DKP.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
