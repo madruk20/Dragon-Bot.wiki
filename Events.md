@@ -12,7 +12,7 @@ To create an event, enter the name of the event and the event value.
 
 ## Split Channel Event
 
-If you are running a split raid and want to give event credit to multiple channels at once, use the split parameter at the end of the command.
+If you are running a split raid and want to give event credit to multiple channels at once, use the split parameter at the end of the command.  Use the Config Menu to add text channels.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/events_2.jpg)
 
