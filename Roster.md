@@ -12,6 +12,7 @@ The roster menu allows you to change the following options:
 - Toggle Character Box
 - Toggle Character Active
 - Roster List
+- Browse other Admin Menus
 
 # Change Character Name
 
@@ -44,4 +45,8 @@ Click on the Toggle Active button to enable or disable character active status. 
 # Roster List
 
 Click on the Roster List to get a list of active characters sorted by name.
+
+# Browse other Admin Menus
+
+Click on the Admin Panel button to bring up other admin menus.
 
