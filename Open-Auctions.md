@@ -43,4 +43,4 @@ For silent auctions winners pay second highest bid + 1 DKP (Example: Player 1 bi
 
 # Insert Item and Write to Auction Log
 
-Finally the bot will send a message to the auction-winners channel declaring the winner.  This is in case anyone missed the first announcement before the auction window was closed and also makes it easy for the admin to add items to characters in case something went wrong.  If DKP is enabled the bot will automatically add the item to the DKP database.  If any errors occurred inserting the item, it will also state them here.
+If DKP is enabled the bot will automatically add the item to the DKP database.  If any errors occurred inserting the item, it will also log them with the item in the auction-winners channel.
