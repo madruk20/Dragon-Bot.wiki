@@ -1,5 +1,3 @@
-Welcome to the Dragon-Bot wiki!
-
 # Tutorials
 
 - [Requirements](https://github.com/madruk20/Dragon-Bot/wiki/Requirements)
