@@ -43,7 +43,11 @@ If there are two or more highest bids during a silent auction, Dragon Bot will r
 
 # Declare Winner
 
-When the auction timer runs out, the bot finds the highest bidder and declares the winner in the auction-winners channel.  Winners for silent auctions pay second highest bid + 1 DKP, or 1 DKP if they were the only bidder.  If the auction-winners text channel doesn't exist, Dragon Bot will create it. 
+When the auction timer runs out, the bot finds the highest bidder and declares the winner in the auction-winners channel.  
+
+Winners for open auctions pay the current highest bid.
+
+Winners for silent auctions pay second highest bid + 1 DKP, or 1 DKP if they were the only bidder.  If the auction-winners text channel doesn't exist, Dragon Bot will create it. 
 
 *pic of declared winner channel*
 
