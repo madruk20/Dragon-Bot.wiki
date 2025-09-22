@@ -11,7 +11,7 @@ Dragon Bot will create either an open or silent auction in a created category la
 
 # Auction Window
 
-An item tooltip is displayed with the item stats and current bid information.   
+An item tooltip is displayed with bid buttons.
 
 For open auctions the auction header will update and display bids placed in real time. Dragon Bot will ignore any bids placed that are lower priority or lower bid than the current highest.
  
