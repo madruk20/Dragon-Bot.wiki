@@ -27,7 +27,7 @@ When a user clicks the Place Bid button, a pop up window is displayed where the 
 
 # Bid Priority
 
-Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  Fpr example if someone is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** bids.  If that player placed a **RESMAIN** bid for 20 DKP, and a different player placed a higher priority bid such as a **MAIN** bid for 12 DKP, the **MAIN** bid will overwrite the **RESMAIN** bid despite being lower. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
+Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  Fpr example if someone is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** bids.  If that player placed a **RESMAIN** bid for 20 DKP, and a different player placed a higher priority bid such as a **MAIN** bid for 12 DKP, the **MAIN** bid will overwrite the **RESMAIN** bid despite being a lower bid. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
 
 # Timer
 
