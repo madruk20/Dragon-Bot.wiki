@@ -7,7 +7,7 @@ This command will create either an open or silent auction in a created category 
 
 # Auction Window
 
-An item tooltip is displayed with the item stats and current bid information.  If the auction is silent the auction header will display ???? until the auction is over and the winner is declared.  Open auctions will display bids placed in real time.  For silent auctions, if a user wishes to cancel their bid placed, they can click the Cancel Bid button.  Note that for silent bids only one bid is allowed per item even if the user cancels their bid.
+An item tooltip is displayed with the item stats and current bid information.  If the auction is silent the auction header will display ???? until the auction is over and the winner is declared.  Open auctions will display bids placed in real time.  For silent auctions, if a user wishes to cancel their bid, they can click the Cancel Bid button.  Note that for silent bids only one bid is allowed per item even if the user cancels their bid.
 
 *pic of silent auction*     *pic of open auction*
 
@@ -19,7 +19,7 @@ When a user clicks the Place Bid button, a pop up window is displayed where the 
 
 # Bid Priority
 
-Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if someone was restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** bids.  If that player placed a **RESMAIN** bid, and a different player placed a higher priority bid such as a **MAIN** bid, the new higher priority bid will erase the lower priority bid and become the new highest bid.  If you don't have box DKP enabled for your guild, you can ignore the **BOX** and **RESBOX** tiers and only use **MAIN** and **RESMAIN**. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
+Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  Fpr example if someone is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** bids.  If that player placed a **RESMAIN** bid for 20 DKP, and a different player placed a higher priority bid such as a **MAIN** bid for 12 DKP, the **MAIN** bid will overwrite the **RESMAIN** bid despite being lower. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
 
 # Timer
 
