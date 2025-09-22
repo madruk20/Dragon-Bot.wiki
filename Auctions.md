@@ -1,7 +1,7 @@
 # Command
 `/auction <item name> <1-5 minutes>`
 
-This command will create either an open or silent auction in a created category labeled "Dragon Bot Auctions".  Under the category it will create a text channel with the item name.  The auction can have a time limit of 1-5 minutes.  For this example we are using the item from Everquest "Cloak of Flames" with a duration of 3 minutes.
+This command will create either an open or silent auction in a created category labeled "Dragon Bot Auctions".  Under the category it will create a text channel with the item name.  The auction can have a time limit of 1-5 minutes.  For this example we are creating an auction using the item from Everquest "Cloak of Flames" with a duration of 3 minutes.
 
 *pic of using command*
 
