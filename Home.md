@@ -1,7 +1,7 @@
 # Tutorials
 
 - [Requirements](https://github.com/madruk20/Dragon-Bot/wiki/Requirements)
-- [Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Open-Auctions)
+- [Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)
 - [Auction Archives](https://github.com/madruk20/Dragon-Bot/wiki/Auction-Archives)
 - [Events](https://github.com/madruk20/Dragon-Bot/wiki/Events)
 - [DKP](https://github.com/madruk20/Dragon-Bot/wiki/DKP-%E2%80%90-Getting-Started)
