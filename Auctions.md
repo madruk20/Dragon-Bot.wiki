@@ -31,7 +31,9 @@ Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**
 
 # Timer
 
-The bot updates the time left at 30 second intervals.  If the auction is an open bid and a user places a bid within the last 15 seconds of an auction, the bot will extend the auction for another 15 seconds until no more bids are placed. A warning emoji appears in the item channel name if the auction has 30 seconds or less left.
+The bot updates the time left at 30 second intervals.  A warning emoji appears next to the item channel name if the auction has 30 seconds or less time left.
+
+If the auction is an open bid and a user places a bid within the last 15 seconds of an auction, the bot will extend the auction for another 15 seconds until no more bids are placed. 
 
 *pic of warning timer auction*
 
