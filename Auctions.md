@@ -13,7 +13,7 @@ Dragon Bot will create either an open or silent auction in a created category la
 
 An item tooltip is displayed with the item stats and current bid information.   
 
-For open auctions the auction header will display bids placed in real time. 
+For open auctions the auction header will update and display bids placed in real time. Dragon Bot will ignore any bids placed that are lower priority or lower bid than the current highest.
  
 For silent auctions the auction header will display ???? until the auction is over and the winner is declared.  If a user wishes to cancel their bid, they can click the Cancel Bid button.  Only one bid is allowed per item even if the user cancels their bid.
 
