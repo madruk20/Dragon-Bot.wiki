@@ -21,7 +21,9 @@ For silent auctions the auction header will display ???? until the auction is ov
 
 # Bid Window
 
-When a user clicks the Place Bid button, a pop up window is displayed where the user can place their bid and bid priority.  Dragon Bot will also accept numbers in k and m notation.  For example if you want to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
+When a user clicks the Place Bid button, a pop up window is displayed where the user can place their bid and bid priority.  
+
+Dragon Bot will also accept numbers in k and m notation.  For example if you want to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
 
 *pic of bid window*
 
