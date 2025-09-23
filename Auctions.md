@@ -38,7 +38,7 @@ The bot updates the time left at 30 second intervals.  A warning emoji appears n
 
 If the auction is an open bid and a user places a bid within the last 15 seconds of an auction, the bot will extend the auction for another 15 seconds until no more bids are placed. 
 
-*pic of warning timer auction*
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png)
 
 # Duplicate Bids (Silent Auctions Only)
 
