@@ -54,6 +54,8 @@ Winners for silent auctions pay second highest bid + 1 DKP, or 1 DKP if they wer
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_6.png)
+
 # Insert Item and Write to Auction Log
 
 If DKP is enabled the bot will automatically add the item to the DKP database.  If any errors occurred inserting the item, it will also log them with the item in the auction-winners channel. 
