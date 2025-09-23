@@ -1,6 +1,6 @@
 # Command
 
-`/event menu`
+`/config` > event tab
 
 The event menu allows you to change the following options:
 
