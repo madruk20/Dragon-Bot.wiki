@@ -60,6 +60,4 @@ Winners for silent auctions pay second highest bid + 1 DKP, or 1 DKP if they wer
 
 If DKP is enabled the bot will automatically add the item to the DKP database.  If any errors occurred inserting the item, it will also log them with the item in the auction-winners channel. 
 
-If Dual DKP is enabled, Dragon Bot will subtract from the **BOX** DKP pool if a player wins with a **BOX** bid priority,  otherwise all won items are counted against a players **MAIN** DKP pool.
-
-*pic of error adding item*
+If Dual DKP is enabled, Dragon Bot will subtract from the **BOX** DKP pool if a player wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a players **MAIN** DKP pool.
