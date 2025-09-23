@@ -18,7 +18,7 @@ For open auctions the auction header will update and display bids placed in real
  
 For silent auctions the auction header will display ???? until the auction is over and the winner is declared.  If a user wishes to cancel their bid, they can click the Cancel Bid button.  Only one bid is allowed per item even if the user cancels their bid.
 
-
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png)
 
 # Bid Window
 
