@@ -26,7 +26,7 @@ When a user clicks the Place Bid button, a pop up window is displayed where the 
 
 Dragon Bot will also accept numbers in k and m notation.  For example if you want to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
 
-*pic of bid window*
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png)
 
 # Bid Priority
 
