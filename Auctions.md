@@ -3,7 +3,7 @@
 
 This command can only be executed if the user is in a voice channel.  Dragon Bot uses this voice channel to keep track of eligible bidders.  Anyone in the voice channel with the user when the command was executed will be eligible to bid on the auction.  
 
-Dragon Bot will create either an open or silent auction in a created category labeled "Dragon Bot Auctions".  Under the category it will create a text channel with the item name.  The auction can have a time limit of 1-5 minutes.  For this example we are creating an auction using the item from Everquest "Cloak of Flames" with a duration of 3 minutes.  
+The auction can have a time limit of 1-5 minutes.  For this example we are creating an auction using the item from Everquest "Cloak of Flames" with a duration of 3 minutes.  
 
 **Note that only players that were in the voice channel when the auction was created will be eligible to bid on the item.  This is to prevent outside bidding.**
 
@@ -12,13 +12,13 @@ Dragon Bot will create either an open or silent auction in a created category la
 
 # Auction Window
 
-An item tooltip is displayed with bid buttons.
+Dragon Bot will create either an open or silent auction in a created category labeled "Dragon Bot Auctions".  Under the category it will create a text channel with the item name. An item tooltip is displayed with bid buttons.
 
 For open auctions the auction header will update and display bids placed in real time. Dragon Bot will ignore any bids placed that are lower priority or lower bid than the current highest.
  
 For silent auctions the auction header will display ???? until the auction is over and the winner is declared.  If a user wishes to cancel their bid, they can click the Cancel Bid button.  Only one bid is allowed per item even if the user cancels their bid.
 
-*pic of silent auction*     *pic of open auction*
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png)
 
 # Bid Window
 
