@@ -52,7 +52,7 @@ Winners for open auctions pay the current highest bid.
 
 Winners for silent auctions pay second highest bid + 1 DKP, or 1 DKP if they were the only bidder. 
 
-*pic of declared winner channel*
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
 
 # Insert Item and Write to Auction Log
 
