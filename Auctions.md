@@ -7,7 +7,7 @@ Dragon Bot will create either an open or silent auction in a created category la
 
 **Note that only players that were in the voice channel when the auction was created will be eligible to bid on the item.  This is to prevent outside bidding.**
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_1.jpg)
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_1.png)
 
 
 # Auction Window
