@@ -97,7 +97,7 @@ If you wish to look deeper into the database beyond the latest date, you can cha
 
 # Master Events
 
-This displays all events from the master event record used to calculate attendance. 
+This displays all events from the master event record used to calculate attendance. Select Master Events from the character menu.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_11.png)
 
