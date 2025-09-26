@@ -106,3 +106,9 @@ This displays all events from the master event record used to calculate attendan
 This is a menu list of all items entered into the database.  You can select an item to see how many characters have won it, as well as selecting a character and then selecting an item to see if they have ever obtained it.  Make sure if you wish to see a pure list of the item to have None selected as the character. 
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_10.png)
+
+# Item Pool
+
+Selecting Item Pool from the item menu will bring up all items and their total value.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_12.png)
