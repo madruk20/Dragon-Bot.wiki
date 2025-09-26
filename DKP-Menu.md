@@ -109,6 +109,6 @@ This is a menu list of all items entered into the database.  You can select an i
 
 # Item Pool
 
-Selecting Item Pool from the item menu will bring up all items and their total value.
+Selecting Item Pool from the item menu will bring up all items won by every character and their total value.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_12.png)
