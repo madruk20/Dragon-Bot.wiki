@@ -31,10 +31,15 @@ The character status sheet displays the following stats:
 
 - Character Class - Class of the character.
 
-- DKP   Current: Characters current DKP after adjustments, events and items
-        Earned: Event DKP 
-        Spent: DKP spent on items
-        Adjustments: Manual adjustments to DKP outside of events and items
+- DKP  
+        
+        - Current: Characters current DKP after adjustments, events and items
+
+        - Earned: Event DKP 
+
+        - Spent: DKP spent on items
+
+        - Adjustments: Manual adjustments to DKP outside of events and items
 
 - Attendance - Displays 30, 60, 90 day and lifetime attendance for events.
 
