@@ -32,7 +32,7 @@ If any auction modifications exist such as minimum bid, maximum bid or attendanc
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png)
 
-The bot will also give a notification on a successful bid via DM.
+For silent auctions the bot will also give a notification on a successful bid via DM.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_7.png)
 
