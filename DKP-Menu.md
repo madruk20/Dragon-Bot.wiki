@@ -49,6 +49,8 @@ The character status sheet displays the following stats:
 
 This allows you to see items obtained by characters in the roster.  Select a character name, and then click the Items button to view their items.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_3.png)
+
 # Character Adjustments
 
 This allows you to see adjustments to characters in the roster.  Select a character name, and then click the Adjusts button to view their adjustments.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
