@@ -1,10 +1,10 @@
 # Tutorials
 
 - [Requirements](https://github.com/madruk20/Dragon-Bot/wiki/Requirements)
+- [Getting Started](https://github.com/madruk20/Dragon-Bot/wiki/DKP-%E2%80%90-Getting-Started)
 - [Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)
 - [Auction Archives](https://github.com/madruk20/Dragon-Bot/wiki/Auction-Archives)
 - [Events](https://github.com/madruk20/Dragon-Bot/wiki/Events)
-- [Getting Started](https://github.com/madruk20/Dragon-Bot/wiki/DKP-%E2%80%90-Getting-Started)
 - [Configuration Menu](https://github.com/madruk20/Dragon-Bot/wiki/Configuration-Menu)
 - [DKP Menu](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu)
 - [Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)
