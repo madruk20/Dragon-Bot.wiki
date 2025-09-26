@@ -87,7 +87,7 @@ Selecting the Inactive List from the class menu will bring up a list of all inac
 
 # Roster List
 
-Selecting Roster List from the class menu will bring up a list of characters in the roster.  You can also use the Roster Filter button here to display certain stats.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+Selecting Roster List from the class menu will bring up a list of characters in the roster.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_9.png)
 
