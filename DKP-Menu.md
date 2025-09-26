@@ -31,7 +31,10 @@ The character status sheet displays the following stats:
 
 - Character Class - Class of the character.
 
-- DKP - Current(characters current dkp after adjustments, events and items), Earned(event dkp), Spent(dkp spent on items), and Adjustments(manual adjustments to DKP outside of events and items)
+- DKP - Current: Characters current DKP after adjustments, events and items
+        Earned: Event DKP 
+        Spent: DKP spent on items
+        Adjustments: Manual adjustments to DKP outside of events and items
 
 - Attendance - Displays 30, 60, 90 day and lifetime attendance for events.
 
@@ -55,44 +58,50 @@ This allows you to see items obtained by characters in the roster.  Select a cha
 
 This allows you to see adjustments to characters in the roster.  Select a character name, and then click the Adjusts button to view their adjustments.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_4.png)
+
 # Character Events
 
 This allows you to see events attended by characters in the roster.  Select a character name, and then click the Events button to view their events.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_5.png)
 
 # Character Missing Events
 
 This allows you to see events that were missed by characters.  Select a character name, and then click the Missing Events button to view their missing events.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_6.png)
+
 # Character Class List
 
 Selecting a class from the menu will display all characters with that class.  You can use the Roster Filter button to show certain stats like top DKP.  You can toggle between the class and item menu by clicking the Class List button.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_7.png)
 
 # Character Inactive List
 
 Selecting the Inactive List from the class menu will bring up a list of all inactive characters.
 
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_8.png)
+
 # Roster List
 
 Selecting Roster List from the class menu will bring up a list of characters in the roster.  You can also use the Roster Filter button here to display certain stats.  If there are multiple pages, you can use the previous and next buttons at the top left to scroll through them.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_9.png)
+
+There are roster filters you can use to display certain information such as top dkp, top attendance, date joined, and organize by name (if None is selected) for roster and class lists.  By default Dragon Bot organizes by name and the latest date.
+
+If you wish to look deeper into the database beyond the latest date, you can change the dates using the Change Date button.  If you want to go back to default settings, you can set the month or day to 0 (zero).  If just a month and year is selected, Dragon Bot will bring up all results for that month.  If just the year is selected, Dragon Bot will bring up the latest results for that year. 
 
 # Master Events
 
 This displays all events from the master event record used to calculate attendance. 
 
-# Roster Filters
-
-These are filters you can use to display certain information such as top dkp, top attendance, date joined, and organize by name (if None is selected) for roster and class lists.  By default Dragon Bot organizes by name and the latest date.
-
 # Item List
 
 This is a menu list of all items entered into the database.  You can select an item to see how many characters have won it, as well as selecting a character and then selecting an item to see if they have ever obtained it.  Make sure if you wish to see a pure list of the item to have None selected as the character. You can toggle between the item and class menu by clicking the Item List button.
 
-# Change Dates
 
-If you wish to look deeper into the database beyond the latest date, you can change the dates using the Change Date button.  If you want to go back to default settings, you can set the month or day to 0 (zero).  If just a month and year is selected, Dragon Bot will bring up all results for that month.  If just the year is selected, Dragon Bot will bring up the latest results for that year. 
-
-
-
-
-
-
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_10.png)
