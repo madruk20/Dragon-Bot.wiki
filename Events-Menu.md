@@ -1,6 +1,6 @@
 # Command
 
-`/config > event tab`
+`/config > Events tab`
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_1.png)
 
