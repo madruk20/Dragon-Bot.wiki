@@ -1,4 +1,4 @@
-Dragon Bot requires the following permissions to use all of its functions:
+Dragon Bot requires the following Discord permissions to use all of its functions:
 
 - Attach Files: For creating backups of dkp databases.
 - Manage Channels: For creating and deleting text channels for auctions.
