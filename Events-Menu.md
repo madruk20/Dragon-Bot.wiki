@@ -26,7 +26,7 @@ If you need to add a missing event to a character, click the **Events Toggle** b
 
 # Master Events
 
-Selecting **Master Events** from the **Character Menu** list will bring up all master event records organized by latest date.  If you wish to delete an event for ALL characters, select the event and click on Delete Event.  Dragon Bot will delete the master record as well as any character events tied to it.  For reference, the only way to add a master record event is using the `/event` command.
+Selecting **Master Events** from the **Character Menu** list will bring up all master event records organized by latest date.  If you wish to delete an event for ALL characters, select the event and click the **Delete Event** button.  Dragon Bot will delete the master record as well as any character events tied to it.  For reference, the only way to add a master record event is using the `/event` command.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_4.png)
 
