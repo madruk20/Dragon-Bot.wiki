@@ -1,6 +1,6 @@
 # Events
 
-`/event start <event name> <event value>`
+`/event <event name> <event value>`
 
 You must be in a voice channel to execute this command.  Everyone in the channel that is part of the roster will have the event added to their character.  To create an event, enter the name of the event and the event value.  
 
