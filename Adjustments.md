@@ -48,7 +48,7 @@ By default the bot will display the latest adjustments.
 
 Adding an adjustment to **Master Adjustments** will apply the adjustment to *ALL* characters in the roster.  To delete a master adjustment, select the adjustment from the adjustments menu and click the **Delete Adjust** button.  This will delete the adjustment from the master record as well as any character adjustments tied to it.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_5.png)
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_4.png)
 
 # Change Date
 
@@ -58,4 +58,4 @@ If you wish to look deeper into the database beyond the latest date, you can cha
 
 Click on the **Items**, **Events**, **Roster** or **Configuration** tabs to bring up their admin menus.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_6.png)
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_5.png)
