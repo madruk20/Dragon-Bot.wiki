@@ -20,7 +20,7 @@ By default the Events Menu has Event Type set as attended events.  Select a char
 
 # Character Missing Events
 
-If you need to add a missing event to a character, click the **Events Toggle** button to change Event Type from **Attended Events** to **Missing Events**.  The events list for the character will change from attended events to missing events.  Select the missing event you wish you add to the character and click the **Add Event** button.  The event will then be added to the characters event record.
+If you need to add a missing event to a character, click the **Events Toggle** button to change event type from **Attended Events** to **Missing Events**.  The events menu list for the character will change from attended events to missing events.  Select the missing event you wish you add to the character and click the **Add Event** button.  The event will then be added to the characters event record.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_3.png)
 
