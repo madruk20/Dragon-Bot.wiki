@@ -24,7 +24,9 @@ Select a character and click the **Change Name** button.  Dragon Bot limits new 
 
 # Delete Character
 
-Select a character and click the **Delete Character** button.  A confirmation box will pop up, type yes to confirm.  You can also select All Characters from the character list and delete every character from the roster (**Note: This completely resets the entire game database**).
+Select a character and click the **Delete Character** button.  A confirmation box will pop up, type yes to confirm.  You can also select All Characters from the character list and delete every character from the roster 
+
+(**Note: Selecting All Characters and clicking the Delete Character button completely resets the entire game database**).
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_3.png)
 
