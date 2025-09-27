@@ -18,13 +18,13 @@ Dragon Bot will create either an open or silent auction in a created category la
 
 For open auctions the auction header will update and display bids placed in real time. Dragon Bot will ignore any bids placed that are lower priority or lower bid than the current highest.
  
-For silent auctions the auction header will display ???? until the auction is over and the winner is declared.  If a user wishes to cancel their bid, they can click the Cancel Bid button.  Only one bid is allowed per item even if the user cancels their bid.
+For silent auctions the auction header will display ???? until the auction is over and the winner is declared.  If a user wishes to cancel their bid, they can click the **Cancel Bid** button.  Only one bid is allowed per item even if the user cancels their bid.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png)
 
 # Bid Window
 
-When a user clicks the Place Bid button, a pop up window is displayed where the user can place their bid and bid priority.  
+When a user clicks the **Place Bid** button, a pop up window is displayed where the user can place their bid and bid priority.  
 
 Dragon Bot will also accept numbers in k and m notation.  For example if you want to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
 
@@ -44,13 +44,13 @@ Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**
 
 The bot updates the time left at 30 second intervals.  A warning emoji appears next to the item channel name if the auction has 30 seconds or less time left.
 
-If the auction is an open bid and a user places a bid within the last 15 seconds of an auction, the bot will extend the auction for another 15 seconds until no more bids are placed. 
+If the auction is an open bid and a user places a bid within the last **15** seconds of an auction, the bot will extend the auction for another **15** seconds until no more bids are placed. 
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png)
 
 # Duplicate Bids (Silent Auctions Only)
 
-If there are two or more highest bids during a silent auction, Dragon Bot will random 1-1000 between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three players bid 20 DKP, and player 1 wins the roll, player 1 pays 20 DKP).
+If there are two or more highest bids during a silent auction, Dragon Bot will random **1-1000** between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three players bid 20 **DKP**, and player 1 wins the roll, player 1 pays 20 **DKP**).
 
 # Declare Winner
 
@@ -66,6 +66,6 @@ When the auction timer runs out, the bot finds the highest bidder and declares t
 
 # Insert Item and Write to Auction Log
 
-If DKP is enabled the bot will automatically add the item to the DKP database.  If any errors occurred inserting the item, it will also log them with the item in the auction-winners channel. 
+If **DKP** is enabled the bot will automatically add the item to the **DKP** database.  If any errors occurred inserting the item, it will also log them with the item in the auction-winners channel. 
 
-If Dual DKP is enabled, Dragon Bot will subtract from the **BOX** DKP pool if a player wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a players **MAIN** DKP pool.
+If **Dual DKP** is enabled, Dragon Bot will subtract from the **BOX** **DKP** pool if a player wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a players **MAIN** **DKP** pool.
