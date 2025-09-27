@@ -42,7 +42,7 @@ Selecting a character from the character menu will bring up a list of adjustment
 Dragon Bot keeps a master record of all adjustments.  To view this list, select **Master Adjustments** from the **Character Menu** list.  
 
 Adjustment records in the menu list are organized in the following order: 
-`<adjust_description>-<dkp value>-<character name or all characters / adjustment type (**MAIN/BOX/ALL**)>-<date of adjustment>`. 
+`<adjust_description>-<dkp value>-<character name or ALL CHARACTERS / adjustment type (MAIN/BOX/ALL)>-<date of adjustment>`. 
 By default the bot will display the latest adjustments.
 
 
