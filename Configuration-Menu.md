@@ -47,7 +47,7 @@ Switch between open or silent auctions.
 
 Silent auctions will not display the winner until the auction is over and only allows 1 bid per person.  Winners will pay the second highest bid + 1 DKP.  If there was only one bid, the winner will pay 1 DKP.  If there are duplicate bids, Dragon Bot will random 1-1000 between the bidders and the highest roll wins the item.
 
-Open auctions will display the current top bidder in real timer.  Winners pay the current top bid after the auction is over.
+Open auctions will display the current top bidder in real time.  Winners pay the current top bid after the auction is over.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_12.png)
 
