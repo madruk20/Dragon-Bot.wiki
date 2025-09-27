@@ -29,7 +29,7 @@ To add an adjustment, select a character from the character menu and click the *
 
 - Dragon Bot also accepts **percentage** entries.  Note that these are **ALWAYS** considered negative whether you enter it as a negative or not.  To enter a percentage adjustment type in the percent you want (1-100) followed by the % symbol (for example 10%).  Dragon Bot will then calculate the percentage of the characters dkp (rounded up) and enter the adjustment (Example: Player 1 has 100 **DKP**, admin creates a 10% adjustment, Player 1's newly adjusted **DKP** is now 90).
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_3.png)
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_2.png)
 
 ## Delete Adjustment
 
@@ -48,7 +48,7 @@ By default the bot will display the latest adjustments.
 
 Adding an adjustment to **Master Adjustments** will apply the adjustment to *ALL* characters in the roster.  To delete a master adjustment, select the adjustment from the adjustments menu and click the **Delete Adjust** button.  This will delete the adjustment from the master record as well as any character adjustments tied to it.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_4.png)
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_3.png)
 
 # Change Date
 
