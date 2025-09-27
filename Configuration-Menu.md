@@ -21,7 +21,7 @@ The configuration menu allows you to change the following options:
 
 # Change Games
 
-Selecting a game will change the auctioneer function to that game (if available) and also changes to that games DKP database.  Each game has its own database to store records.  Information from one game to another is not transferred.  If a game is not available, you can select the **Default** option and Dragon Bot will create default auctions.
+Selecting a game will change the auctioneer function to that game (if available) and also changes to that games **DKP** database.  Each game has its own database to store records.  Information from one game to another is not transferred.  If a game is not available, you can select the **Default** option and Dragon Bot will create default auctions.
 
 Select **GDKP** if you want to create a **GDKP** run.  Once selected, you can click the auctioneer toggle button to scroll through the different item tooltips available for the game you want to do a **GDKP** run.
 
