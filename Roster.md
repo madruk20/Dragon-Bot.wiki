@@ -62,7 +62,7 @@ Click on the **Toggle Active** button to enable or disable character active stat
 
 # Roster List
 
-Click on the Roster **List** to get a list of active characters sorted by name.  You can also select and sort by class and inactive from the class menu.
+Click on the **Roster List** button to get a list of active characters sorted by name.  You can also select and sort by class and inactive from the class menu.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_9.png)
 
