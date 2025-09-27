@@ -45,6 +45,8 @@ Dragon Bot will create an item tooltip depending on the game selected to show it
 
 Switch between open or silent auctions. 
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_12.png)
+
 # Enforce DKP Checks
 
 If you want Dragon Bot to check if a character has the required DKP before allowing a bid to pass through, enable this option by clicking the Enforce DKP Check button.  If this is not checked Dragon Bot allows any bid regardless of character DKP (minimum and maximum bids still apply if enabled).
