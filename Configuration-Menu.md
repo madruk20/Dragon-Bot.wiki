@@ -2,13 +2,17 @@
 
 `/config menu`
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_1.png)
+
 The configuration menu allows you to change the following options:
 
 - Change Games
-- Add or Delete Text Channels
+- Change Time Zone
 - Auction Toggle
 - Enforce DKP Checks
 - Toggle DKP
+- Dual DKP
+- Set Secondary Admin Role
 - Minimum Bid
 - Maximum Bid
 - Minimum Attendance
@@ -16,37 +20,54 @@ The configuration menu allows you to change the following options:
 
 # Change Games
 
-Each game has its own database to store records.  Selecting a game will change the auctioneer function to that game (if available) and also changes to that games dkp database.  Information from one game to another is not transferred.
+Each game has its own database to store records.  Selecting a game will change the auctioneer function to that game (if available) and also changes to that games DKP database.  Information from one game to another is not transferred.
 
-# Add or Delete Text Channels
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_2.png)
 
-You can add up to 10 text channels to use with the event command to give DKP event credit to members in multiple channels.  Click the add channel button and enter your channel name you want to use in the text box.  You can also select a channel and delete it using the Delete Channel button.
+# Change Time Zone
+
+You can change the time zone Dragon Bot uses for events and auctions.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_3.png)
 
 # Auction Toggle
 
-Dragon Bot has functions that will pull item stats depending on the game to show during auctions.  Here you can click the Auction Toggle to scroll through the different auctioneers available.  Note that if you switch to a game and it has an auctioneer function available, it will automatically switch to it.
+Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the Auction Toggle to scroll through the different auctioneers available.  Note that if you switch to a game and it has an auctioneer function available, it will automatically switch to it.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_4.png)
 
 # Enforce DKP Checks
 
-If you want Dragon Bot to check character dkp before allowing a bid to pass through, enable this option by clicking the Enforce DKP Check button.  If this is not checked Dragon Bot allows any bid and will allow character dkp below zero.
+If you want Dragon Bot to check if a character has the required DKP before allowing a bid to pass through, enable this option by clicking the Enforce DKP Check button.  If this is not checked Dragon Bot allows any bid regardless of character DKP (minimum and maximum bids still apply if enabled).
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_5.png)
 
 # Toggle DKP
 
 This enables or disables DKP.  If it is enabled, Dragon Bot will automatically add items and calculate character DKP after an auction ends.
 
-# Minimum Bid
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_6.png)
 
-Set an auction minimum bid.
+# Dual DKP
 
-# Maximum Bid
+This will enable a second DKP pool for every character in the roster.  During Events DKP credit will be given to both pools.  During auctions if a player bids **BOX** or **RESBOX**, it will be subtracted from their secondary **BOX** DKP pool.  **Main** and **RESMAIN** bids will be subtracted from the primary **MAIN** DKP pool.
 
-Set an auction maximum bid.
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_7.png)
 
-# Minimum Attendance
+# Set Secondary Admin Role
 
-Set minimum attendance percentage required to be eligible to bid as a MAIN.
+You can set an additional admin role for all admin commands using this option.  By default Dragon Bot will only allow the server owner to use admin commands.  Enter the name of the role you want applied and Dragon Bot will allow this role to use admin commands.  Set to "None" if you only want the server owner to use admin commands.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_10.png)
+
+# Minimum Bid, Maximum Bid and Minimum Attendance
+
+Set a minimum bid, maximum bid, and minimum attendance.  If a bidder attempts to bid on an auction and does not meet these requirements, Dragon Bot will ignore their bid.  Set to 0 for Dragon Bot to skip these checks.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_8.png)
 
 # Browse other Admin Menus
 
-You can click on Adjusts, Items, Events or Roster to bring up their admin menus.
+Click on Adjusts, Items, Events or Roster to bring up their admin menus.
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_9.png)
