@@ -27,11 +27,10 @@ To add an adjustment, select a character from the character menu and click the *
 
 - For negative adjustments, you will need to enter the number as a **negative** (for example, -15).
 
+- Dragon Bot also accepts **percentage** entries.  Note that these are **ALWAYS** considered negative whether you enter it as a negative or not.  To enter a percentage adjustment type in the percent you want (1-100) followed by the % symbol (for example 10%).  Dragon Bot will then calculate the percentage of the characters dkp (rounded up) and enter the adjustment (Example: Player 1 has 100 **DKP**, admin creates a 10% adjustment, Player 1's newly adjusted **DKP** is now 90).
+
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_3.png)
 
-Dragon Bot also accepts **percentage** entries.  Note that these are **ALWAYS** considered negative whether you enter it as a negative or not.  To enter a percentage adjustment type in the percent you want (1-100) followed by the % symbol (for example 10%).  Dragon Bot will then calculate the percentage of the characters dkp (rounded up) and enter the adjustment (Example: Player 1 has 100 **DKP**, admin creates a 10% adjustment, Player 1's newly adjusted **DKP** is now 90).
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_4.png)
 
 If you wish to add an adjustment for all characters in the roster, select All Characters from the character menu. 
 
