@@ -83,7 +83,7 @@ Set a minimum bid, maximum bid, and minimum attendance.  If a bidder attempts to
 
 # Database Size
 
-DB Size displays the current size of the game database selected and its limit in bytes (4 MB).  The maximum size allowed should never be reached given normal use.
+DB Size displays the current size of the game database selected and its limit in bytes (8 MB).  The maximum size allowed should never be reached given normal use.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_11.png)
 
