@@ -25,7 +25,7 @@ Selecting a game will change the auctioneer function to that game (if available)
 
 Select **GDKP** if you want to create a **GDKP** run.  Once selected, you can click the auctioneer toggle button to scroll through the different item tooltips available for the game you want to do a **GDKP** run.
 
-**GDKP** rules are slightly different during auctions.  Silent bidders pay the FULL amount when they win a silent auction.  A member of the **GDKP** run can use the `/pool` command to see the current total pool of items won and the total value to split.
+**GDKP** rules are slightly different during auctions.  Silent bidders pay the **FULL** amount of the highest bid when they win a silent auction.  A member of the **GDKP** run can use the `/pool` command to see the current total pool of items won and the total value to split.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_2.png)
 
