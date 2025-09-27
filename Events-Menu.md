@@ -14,7 +14,7 @@ The event menu allows you to change the following options:
 
 # Character Events
 
-By default the Events Menu has Event Type set as attended events.  Select a character and it will display events attended by that character organized by the latest date.   From the events list, you can select an event.  If you need to delete an event from the character, select the event and click the **Delete Event** button.
+By default the Events Menu has Event Type set as **Attended Events**.  Select a character and it will display events attended by that character organized by the latest date.   From the events list, you can select an event.  If you need to delete an event from the character, select the event and click the **Delete Event** button.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_2.png)
 
