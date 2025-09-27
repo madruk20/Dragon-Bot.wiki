@@ -66,6 +66,12 @@ Set a minimum bid, maximum bid, and minimum attendance.  If a bidder attempts to
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_8.png)
 
+# Database Size
+
+DB Size displays the current size of the game database selected and its limit in bytes (4 MB).  The maximum size allowed should never be reached given normal use.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_11.png)
+
 # Browse other Admin Menus
 
 Click on Adjusts, Items, Events or Roster to bring up their admin menus.
