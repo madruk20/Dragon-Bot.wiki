@@ -8,7 +8,8 @@ The configuration menu allows you to change the following options:
 
 - Change Games
 - Change Time Zone
-- Auction Toggle
+- Auctioneer Toggle
+- Auction Type
 - Enforce DKP Checks
 - Toggle DKP
 - Dual DKP
@@ -20,7 +21,11 @@ The configuration menu allows you to change the following options:
 
 # Change Games
 
-Each game has its own database to store records.  Selecting a game will change the auctioneer function to that game (if available) and also changes to that games DKP database.  Information from one game to another is not transferred.
+Selecting a game will change the auctioneer function to that game (if available) and also changes to that games DKP database.  Each game has its own database to store records.  Information from one game to another is not transferred.  If a game is not available, you can select the Default option and Dragon Bot will create default auctions.
+
+Select GDKP if you want to create a GDKP run.  Once selected, you can click the auctioneer toggle button to scroll through the different item tooltips available for the game you want to do a GDKP run.
+
+GDKP rules are slightly different during auctions.  Silent bidders pay the FULL amount when they win a silent auction.  A member of the GDKP run can use the `/pool` command to see the current total pool of items won and the total value to split.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_2.png)
 
@@ -30,11 +35,15 @@ You can change the time zone Dragon Bot uses for events and auctions.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_3.png)
 
-# Auction Toggle
+# Auctioneer Toggle
 
 Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the Auction Toggle to scroll through the different auctioneers available.  Note that if you switch to a game and it has an auctioneer function available, it will automatically switch to it.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_4.png)
+
+# Auction Type
+
+Switch between open or silent auctions. 
 
 # Enforce DKP Checks
 
