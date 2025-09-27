@@ -21,11 +21,11 @@ The configuration menu allows you to change the following options:
 
 # Change Games
 
-Selecting a game will change the auctioneer function to that game (if available) and also changes to that games DKP database.  Each game has its own database to store records.  Information from one game to another is not transferred.  If a game is not available, you can select the Default option and Dragon Bot will create default auctions.
+Selecting a game will change the auctioneer function to that game (if available) and also changes to that games DKP database.  Each game has its own database to store records.  Information from one game to another is not transferred.  If a game is not available, you can select the **Default** option and Dragon Bot will create default auctions.
 
-Select GDKP if you want to create a GDKP run.  Once selected, you can click the auctioneer toggle button to scroll through the different item tooltips available for the game you want to do a GDKP run.
+Select **GDKP** if you want to create a **GDKP** run.  Once selected, you can click the auctioneer toggle button to scroll through the different item tooltips available for the game you want to do a **GDKP** run.
 
-GDKP rules are slightly different during auctions.  Silent bidders pay the FULL amount when they win a silent auction.  A member of the GDKP run can use the `/pool` command to see the current total pool of items won and the total value to split.
+**GDKP** rules are slightly different during auctions.  Silent bidders pay the FULL amount when they win a silent auction.  A member of the **GDKP** run can use the `/pool` command to see the current total pool of items won and the total value to split.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_2.png)
 
@@ -37,15 +37,15 @@ You can change the time zone Dragon Bot uses for events and auctions.
 
 # Auctioneer Toggle
 
-Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the Auction Toggle to scroll through the different auctioneers available.  Note that if you switch to a game and it has an auctioneer function available, it will automatically switch to it.
+Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the **Auction Toggle** button to scroll through the different auctioneers available.  Note that if you switch to a game and it has an auctioneer function available, it will automatically switch to it.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_4.png)
 
 # Auction Type
 
-Switch between open or silent auctions. 
+Click the **Auction Type** button to switch between open or silent auctions. 
 
-Silent auctions will not display the winner until the auction is over and only allows 1 bid per person.  Winners will pay the second highest bid + 1 DKP.  If there was only one bid, the winner will pay 1 DKP.  If there are duplicate bids, Dragon Bot will random 1-1000 between the bidders and the highest roll wins the item.
+Silent auctions will not display the winner until the auction is over and only allows 1 bid per person.  Winners will pay the second highest bid + 1 **DKP**.  If there was only one bid, the winner will pay 1 **DKP**.  If there are duplicate bids, Dragon Bot will random 1-1000 between the bidders and the highest roll wins the item.
 
 Open auctions will display the current top bidder in real time.  Winners pay the current top bid after the auction is over.
 
@@ -53,42 +53,42 @@ Open auctions will display the current top bidder in real time.  Winners pay the
 
 # Enforce DKP Checks
 
-If you want Dragon Bot to check if a character has the required DKP before allowing a bid to pass through, enable this option by clicking the Enforce DKP Check button.  If this is not checked Dragon Bot allows any bid regardless of character DKP (minimum and maximum bids still apply if enabled).
+If you want Dragon Bot to check if a character has the required **DKP** before allowing a bid to pass through, enable this option by clicking the **Check DKP** button.  If this is not checked Dragon Bot allows any bid regardless of character **DKP** (minimum and maximum bids still apply if enabled).
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_5.png)
 
 # Toggle DKP
 
-This enables or disables DKP.  If it is enabled, Dragon Bot will automatically add items and calculate character DKP after an auction ends.
+Click the **Toggle DKP** button to enable or disable **DKP**.  If it is enabled, Dragon Bot will automatically add items and calculate character **DKP** after an auction ends.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_6.png)
 
 # Dual DKP
 
-This will enable a second DKP pool for every character in the roster.  During Events DKP credit will be given to both pools.  During auctions if a player bids **BOX** or **RESBOX**, it will be subtracted from their secondary **BOX** DKP pool.  **Main** and **RESMAIN** bids will be subtracted from the primary **MAIN** DKP pool.
+Click the **Dual DKP** button to enable a second **DKP** pool for every character in the roster.  When the `event` command is used **DKP** credit will be given to both pools.  During auctions if a player bids **BOX** or **RESBOX**, it will be subtracted from their secondary **BOX** **DKP** pool.  **Main** and **RESMAIN** bids will be subtracted from the primary **MAIN** **DKP** pool.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_7.png)
 
 # Set Secondary Admin Role
 
-You can set an additional admin role for all admin commands using this option.  By default Dragon Bot will only allow the server owner to use admin commands.  Enter the name of the role you want applied and Dragon Bot will allow this role to use admin commands.  Set to "None" if you only want the server owner to use admin commands.
+You can set an additional admin role for all admin commands using this option.  By default Dragon Bot will only allow the server owner to use admin commands.  Enter the name of the role you want applied and Dragon Bot will allow this role to use admin commands.  Set to "**None**" if you only want the server owner to use admin commands.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_10.png)
 
 # Minimum Bid, Maximum Bid and Minimum Attendance
 
-Set a minimum bid, maximum bid, and minimum attendance.  If a bidder attempts to bid on an auction and does not meet these requirements, Dragon Bot will ignore their bid.  Set to 0 for Dragon Bot to skip these checks.
+Set a **Minimum Bid**, **Maximum Bid**, and **Minimum Attendance**.  If a bidder attempts to bid on an auction and does not meet these requirements, Dragon Bot will ignore their bid.  Set to **0** for Dragon Bot to skip these checks.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_8.png)
 
 # Database Size
 
-DB Size displays the current size of the game database selected and its limit in bytes (8 MB).  The maximum size allowed should never be reached given normal use.
+DB Size displays the current size of the game database selected and its limit in bytes (**8 MB**).  The maximum size allowed should never be reached given normal use.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_11.png)
 
 # Browse other Admin Menus
 
-Click on Adjusts, Items, Events or Roster to bring up their admin menus.
+Click on the **Adjusts**, **Items**, **Events** or **Roster** tabs to bring up their admin menus.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_9.png)
