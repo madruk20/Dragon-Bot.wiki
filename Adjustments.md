@@ -35,7 +35,7 @@ To add an adjustment, select a character from the character menu and click the *
 
 Selecting a character from the character menu will bring up a list of adjustments for that character.  To delete an adjustment, select the adjustment from the list and click the **Delete Adjust** button.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_2.png)
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_3.png)
 
 # Master Adjustments
 
@@ -48,7 +48,7 @@ By default the bot will display the latest adjustments.
 
 Adding an adjustment to **Master Adjustments** will apply the adjustment to *ALL* characters in the roster.  To delete a master adjustment, select the adjustment from the adjustments menu and click the **Delete Adjust** button.  This will delete the adjustment from the master record as well as any character adjustments tied to it.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_3.png)
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_4.png)
 
 # Change Date
 
