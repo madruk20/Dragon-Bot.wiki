@@ -31,9 +31,6 @@ To add an adjustment, select a character from the character menu and click the *
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_3.png)
 
-
-If you wish to add an adjustment for all characters in the roster, select All Characters from the character menu. 
-
 ## Delete Adjustment
 
 Selecting a character from the character menu will bring up a list of adjustments for that character.  To delete an adjustment, select the adjustment from the list and click the **Delete Adjust** button.
@@ -42,7 +39,9 @@ Selecting a character from the character menu will bring up a list of adjustment
 
 # Master Adjustments
 
-Dragon Bot keeps a master record of all adjustments separate from character adjustments.  To view this list, select **Master Adjustments** from the **Character Menu** list.  To delete a master adjustment, select the adjustment from the adjustments menu and click the **Delete Adjust** button.  This will delete the adjustment from the master record as well as any character adjustments tied to it.
+Dragon Bot keeps a master record of all adjustments.  To view this list, select **Master Adjustments** from the **Character Menu** list.  Dragon Bot organizes adjustment records in the following order: `<adjust_description>-<dkp value>-<character name or all characters>-<date of adjustment>`.  By default the bot will display the latest adjustments.
+
+Adding an adjustment to **Master Adjustments** will apply the adjustment to *ALL* characters in the roster.  To delete a master adjustment, select the adjustment from the adjustments menu and click the **Delete Adjust** button.  This will delete the adjustment from the master record as well as any character adjustments tied to it.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_5.png)
 
