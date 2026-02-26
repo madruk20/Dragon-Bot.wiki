@@ -4,7 +4,7 @@ When Dragon Bot first joins a server, DKP is disabled.  To enable DKP, use the `
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_1.jpg)
 
-Here you can select a game from the `Select a Game` menu drop down list.  Dragon Bot will automatically select the correct auctioneer that will display item stats during auctions and will create the classes that can be assigned in the `Roster` menu.  If the game doesn't exist in the drop down menu list, you can also choose the **Default** option and create custom classes in the `Roster` menu.
+Here you can select a game from the `Select a Game` menu drop down list.  Dragon Bot will automatically select the correct auctioneer that will display item stats during auctions and will create the game character classes (Warrior, Cleric, etc) that can be assigned in the `Roster` menu.  If the game doesn't exist in the drop down menu list, you can also choose the **Default** option and create custom classes in the `Roster` menu.
 
 From here you can also modify certain auction rules such as maximum bid, minimum bid, and minimum attendance.  For now, if you need a further explanation of the `Settings` menu refer to the `Settings` Menu wiki.  Click the **Enable DKP** button to enable DKP for your server and set any options you want.  Set the timezone the bot will operate in by selecting the time zone from the `Select a Time Zone` drop down menu list.  All timestamps will be converted to this time zone.
 
