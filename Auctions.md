@@ -38,7 +38,7 @@ For silent auctions the bot will also give a notification on a successful bid vi
 
 # Bid Priority
 
-Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if someone is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** (restricted) bids.  If that player placed a **RESMAIN** bid for **20 DKP**, and a different player placed a higher priority bid such as a **MAIN** bid for **12 DKP**, the **MAIN** bid will overwrite the **RESMAIN** bid despite being a lower bid. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
+Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if someone is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** (restricted main) bids.  If that player placed a **RESMAIN** bid for **20 DKP**, and a different player placed a higher priority bid such as a **MAIN** bid for **12 DKP**, the **MAIN** bid will overwrite the **RESMAIN** bid despite being a lower bid. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
 
 # Timer
 
