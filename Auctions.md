@@ -5,7 +5,7 @@ This command can only be executed if the user is in a voice channel.  Dragon Bot
 
 Dragon Bot will accept partial item names and is case insensitive.  For convenience Dragon Bot also uses auto complete that the user can select instead of typing out the entire item name.  Some items may have the same name but different stats, and you can select the correct item by their item ID in the auto complete list.  If the item is not found the bot will display a default auction. 
 
-The auction can have a time limit of **1-5** minutes.  For this example we are creating an auction using the item from Everquest "Cloak of Flames" with a duration of **3** minutes.  
+The auction can have a time limit of **1-5** minutes.  For this example we are creating an auction using the item "Cloak of Flames" from the game Everquest with a duration of **3** minutes.  
 
 **Note that ONLY players that were in the voice channel when the auction was created will be eligible to bid on the item.  This is to prevent outside bidding.**
 
@@ -18,7 +18,7 @@ Dragon Bot will create either an open or silent auction in a created category la
 
 For open auctions the auction header will update and display bids placed in real time. Dragon Bot will ignore any bids placed that are lower priority or lower bid than the current highest.
  
-For silent auctions the auction header will display ???? until the auction is over and the winner is declared.  If a user wishes to cancel their bid, they can click the **Cancel Bid** button.  Only one bid is allowed per item even if the user cancels their bid.
+For silent auctions the auction header will display ???? until the auction is over and the winner is declared.  If a bidder wishes to cancel their bid, they can click the **Cancel Bid** button.  Only one bid is allowed per item even if the bidder cancels their bid.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png)
 
@@ -44,17 +44,17 @@ Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**
 
 The bot updates the time left at 30 second intervals.  A warning emoji appears next to the item channel name if the auction has 30 seconds or less time left.
 
-If the auction is an open bid and a user places a bid within the last **15** seconds of an auction, the bot will extend the auction for another **15** seconds until no more bids are placed. 
+If it is an open auction and a user places a bid within the last **15** seconds of an auction, the bot will extend the auction for another **30** seconds until no more bids are placed. This is to prevent last second sniping.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png)
 
 # Duplicate Bids (Silent Auctions Only)
 
-If there are two or more highest bids during a silent auction, Dragon Bot will random **1-1000** between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three players bid 20 **DKP**, and player 1 wins the roll, player 1 pays 20 **DKP**).
+If there are two or more highest bids at the end of a silent auction, Dragon Bot will random **1-1000** between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three players bid 20 **DKP**, and player 1 wins the roll, player 1 pays 20 **DKP**).
 
 # Declare Winner
 
-When the auction timer runs out, the bot finds the highest bidder and declares the winner in the auction-winners channel.  If the auction-winners text channel doesn't exist, Dragon Bot will create it.  The auction item channel is deleted 30 seconds after declaring the winner.
+When the auction timer runs out, the bot finds the highest bidder and declares the winner in the auction-winners channel.  If the auction-winners text channel doesn't exist, Dragon Bot will create it.  The text channel created for the auction is deleted 30 seconds after declaring the winner.
 
 **Winners for open auctions pay the current highest bid.**
 
