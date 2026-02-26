@@ -54,7 +54,7 @@ If there are two or more highest bids at the end of a silent auction, Dragon Bot
 
 # Declare Winner
 
-When the auction timer runs out, the bot finds the highest bidder and declares the winner in the `auction-winners` text channel.  If the `auction-winners` text channel doesn't exist, Dragon Bot will create it under the `Dragon Bot Auctions` category.  The text channel created under the `Dragon Bot Auctions` category for the auction is deleted 30 seconds after declaring the winner.
+When the auction timer runs out, the bot finds the highest bidder and declares the winner in the `auction-winners` text channel.  If the `auction-winners` text channel doesn't exist, Dragon Bot will create it under the `Dragon Bot Auctions` category.  The auction text channel created under the `Dragon Bot Auctions` category for the auction is deleted 30 seconds after declaring the winner.
 
 **Winners for open auctions pay the current highest bid.**
 
