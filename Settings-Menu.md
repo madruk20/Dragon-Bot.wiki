@@ -38,7 +38,7 @@ You can change the time zone Dragon Bot uses for events and auctions.  Select a 
 
 # Change Auctioneer Type
 
-Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the **Auctioneer Type** button to change the 'Select a Game` menu list into the `Select an Auctioneer` menu list.  Selecting a game from the menu list will change the item database Dragon Bot uses to create item tooltips.  Note that if you switch to a game and it has an auctioneer function already available, it will automatically switch to the correct auctioneer.  You can switch back to the game menu list by clicking the `Game Type` button.
+Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the **Auctioneer Type** button to change the `Select a Game` menu list into the `Select an Auctioneer` menu list.  Selecting a game from the menu list will change the item database Dragon Bot uses to create item tooltips.  Note that if you switch to a game and it has an auctioneer function already available, it will automatically switch to the correct auctioneer.  You can switch back to the game menu list by clicking the `Game Type` button.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_4.png)
 
