@@ -28,7 +28,7 @@ When a user clicks the **Place Bid** button, a pop up window is displayed where 
 
 Dragon Bot will also accept numbers in k and m notation.  For example if you want to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
 
-If any auction modifications exist such as minimum bid, maximum bid or attendance, Dragon Bot will notify the bidder if they violate these rules.
+If any auction modifications exist such as minimum bid, maximum bid or attendance, Dragon Bot will notify the bidder if they violate these rules.  For convenience, these bid rules are displayed at the bottom of the auction item tooltip.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png)
 
@@ -38,19 +38,19 @@ For silent auctions the bot will also give a notification on a successful bid vi
 
 # Bid Priority
 
-Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if someone is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** (restricted main) bids.  If that player placed a **RESMAIN** bid for **20 DKP**, and a different player placed a higher priority bid such as a **MAIN** bid for **12 DKP**, the **MAIN** bid will overwrite the **RESMAIN** bid despite being a lower bid. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
+Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if a bidder is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** (restricted main) bids.  If that bidder placed a **RESMAIN** bid for **20 DKP**, and a different bidder placed a higher priority bid such as a **MAIN** bid for **12 DKP**, the **MAIN** bid will overwrite the **RESMAIN** bid despite being a lower bid. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
 
 # Timer
 
 The bot updates the auction time left status with the item tooltip.  A warning emoji appears next to the item channel name if the auction has **30** seconds or less time left.
 
-If it is an open auction and a user places a bid within the last **15** seconds of an auction, the bot will extend the auction for another **30** seconds until no more bids are placed. This is to prevent last second sniping.
+If it is an open auction and a bidder places a bid within the last **15** seconds of an auction, the bot will extend the auction for another **30** seconds until no more bids are placed. This is to prevent last second sniping.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png)
 
 # Duplicate Bids (Silent Auctions Only)
 
-If there are two or more highest bids at the end of a silent auction, Dragon Bot will random **1-1000** between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three players bid **20 DKP**, and player 1 wins the roll, player 1 pays **20 DKP**).
+If there are two or more highest bids at the end of a silent auction, Dragon Bot will random **1-1000** between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three bidders bid **20 DKP**, and bidder 1 wins the roll, bidder 1 pays **20 DKP**).
 
 # Declare Winner
 
@@ -68,4 +68,4 @@ When the auction timer runs out, the bot finds the highest bidder and declares t
 
 If **DKP** is enabled the bot will automatically add the item to the **DKP** database.  If any errors occurred inserting the item, it will also log them with the item in the auction-winners channel. 
 
-If **Dual DKP** is enabled, Dragon Bot will subtract from the **BOX** **DKP** pool if a player wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a players **MAIN** **DKP** pool.
+If **Dual DKP** is enabled, Dragon Bot will subtract from the **BOX** **DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN** **DKP** pool.
