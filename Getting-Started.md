@@ -16,6 +16,6 @@ After you have selected a game, it's now time to populate your roster.  You can 
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.jpg)
 
-If all goes well, Dragon Bot will add any members that were not in the roster previously.  From here you can use the `/roster menu` command to bring up the the roster menu if you wish to change member classes for sorting.
+If all goes well, Dragon Bot will add any members that were not in the roster previously.  From here you can use the `/config` command and select the `Roster` menu if you wish to change member classes for sorting.
 
 That's it! Your roster is created and you are ready to start creating auctions and events.  Refer to the auction and event wikis to get started.
