@@ -7,6 +7,8 @@ You can select a database from the drop down menu list to restore it, create up 
 
 To create a manual save point, click the **Restore Point** button.  There are three total labelled **1-3**.  Clicking the button with a database selected will create a backup of that database.  If there is already a backup saved for that restore point button, the new backup will overwrite the old one.
 
-When you restore a database, Dragon Bot will save your current database before overwriting it in case there is a mistake.  You can then select this restoration point from the top of the drop down menu list.  **Note that any new actions that create a new restore point will overwrite the old one.**
+When you restore a database, Dragon Bot will save your current database before overwriting it in case there is a mistake.  You can then select this restoration point from the top of the drop down menu list.  
+
+**Note that any new actions that create a new restore point will overwrite the old one.**
 
 Dragon Bot lists backups in this order:  **1** restore point, **3** manual backup points, **20** automatic saved states.
