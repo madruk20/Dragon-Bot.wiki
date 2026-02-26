@@ -5,7 +5,7 @@ This command displays the backup menu for your **currently selected DKP** databa
 
 **Once 20 backups have been created, Dragon Bot will overwrite the oldest saved database with the newest backup.**
 
-You can select a database from the drop down menu list to restore it, create up to **3** additional manual backups, or create a copy of your database to download.  Discord limits file sizes to **8 MB** without Nitro.  If your database is over **8 MB** Dragon Bot will not upload a copy of your database.
+You can select a database from the drop down menu list to restore it, create up to **3** additional manual backups, or create a copy of your database to download.  Discord limits file upload size to **8 MB** without Nitro.  If your database is over **8 MB** Dragon Bot will not upload a copy of your database.
 
 To create a manual save point, click the **Restore Point** button.  There are three total labelled **1-3**.  Clicking the button with a database selected will create a backup of that database.  If there is already a backup saved for that restore point button, the new backup will overwrite the old one.
 
