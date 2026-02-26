@@ -5,7 +5,7 @@
 - [Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)
 - [Auction Archives](https://github.com/madruk20/Dragon-Bot/wiki/Auction-Archives)
 - [Events](https://github.com/madruk20/Dragon-Bot/wiki/Events)
-- [Configuration Menu](https://github.com/madruk20/Dragon-Bot/wiki/Configuration-Menu)
+- [Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)
 - [DKP Menu](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu)
 - [Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)
 - [Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)
