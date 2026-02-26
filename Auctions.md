@@ -18,7 +18,7 @@ Dragon Bot will create a category labeled "Dragon Bot Auctions" if it doesn't ex
 
 For open auctions the auction header will update and display bids placed in real time. Dragon Bot will ignore any bids placed that are lower priority or lower bid than the current highest.
  
-For silent auctions the auction header will display ???? until the auction is over and the winner is declared.  If a bidder wishes to cancel their bid, they can click the **Cancel Bid** button.  Only one bid is allowed per item even if the bidder cancels their bid.
+For silent auctions the auction header will display **"?????"** until the auction is over and the winner is declared.  If a bidder wishes to cancel their bid, they can click the **Cancel Bid** button.  Only one bid is allowed per item even if the bidder cancels their bid.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png)
 
