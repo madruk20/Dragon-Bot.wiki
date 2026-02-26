@@ -1,6 +1,6 @@
 # Command
 
-`/config menu`
+`/config` and select the `Settings` sub menu
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_1.png)
 
