@@ -70,19 +70,32 @@ Click the **Dual DKP** button to enable an additional **DKP** pool for every cha
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_7.png)
 
-# Set Secondary Admin Role
+# Auction Options
 
-You can set an additional admin role for all admin commands using this option.  By default Dragon Bot will only allow the server owner to use admin commands.  Enter the name of the role you want applied and Dragon Bot will allow this role to use admin commands.  Set to "**None**" if you only want the server owner to use admin commands.
+Click the **Auction Options** button to display a menu for changing rules during an auction.
+
+## Minimum Bid
+
+Set a minimum floor on bids.  If the minimum bid is set to 10, Dragon Bot will not accept bids that aren't 10 or greater for the first initial bid on an item.
+
+## Maximum Bid
+
+Set a ceiling allowed on bids.  If the maximum bid is set to 20, dragon bot will not accept bids greater than 20 on an item.
+
+## Incremental Bid (Open Auctions Only)
+
+Set bid increments.  If the incremental bid is set to 5, Dragon Bot will only accept new bids that are 5 or greater than the current bid.
+
+## Minimum Attendance
+
+Set a minimum attendance.  If the minimum attendance is set to 70%, Dragon Bot will only accept bidders that have 70% attendance or higher.
+ 
+## Admin Role
+
+Set an additional admin role for all admin commands using this option.  By default Dragon Bot will only allow the server owner to use admin commands.  Enter the name of the role you want applied and Dragon Bot will allow this role to use admin commands.  Set to "**None**" if you only want the server owner to use admin commands.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_10.png)
 
-# Auction Options
-
-## Minimum Bid, Maximum Bid and Minimum Attendance
-
-Set a **Minimum Bid**, **Maximum Bid**, and **Minimum Attendance**.  If a bidder attempts to bid on an auction and does not meet these requirements, Dragon Bot will ignore their bid.  Set to **0** for Dragon Bot to skip these checks.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_8.png)
 
 # Database Size
 
