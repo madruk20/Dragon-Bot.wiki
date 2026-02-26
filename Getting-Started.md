@@ -1,6 +1,6 @@
 # Choose a Game
 
-When Dragon Bot first joins a server, DKP is disabled.  To enable DKP, use the `/config` command to bring up the configuration menu.  
+When Dragon Bot first joins a server, DKP is disabled.  To enable DKP, use the `/config` command and select the `settings` menu to bring up the configuration menu.  
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_1.jpg)
 
