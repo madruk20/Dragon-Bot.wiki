@@ -14,7 +14,7 @@ The auction can have a time limit of **1-5** minutes.  For this example we are c
 
 # Auction Window
 
-Dragon Bot will create a category labeled "Dragon Bot Auctions" if it doesn't exist.  Under the category it will create a text channel with the item name. Dragon Bot will then create an auction in the text channel.  An item tooltip with bid buttons will be displayed.
+Dragon Bot will create a category labeled "Dragon Bot Auctions" if it doesn't exist.  Under the category it will create a text channel with the item name. Dragon Bot will then create an auction in the text channel.  An item tooltip with bid buttons will be displayed.  Up to 15 auctions can be running at once, and bidders can switch between the text channels with the item they want to bid on.
 
 For open auctions the auction header will update and display bids placed in real time. Dragon Bot will ignore any bids placed that are lower priority or lower bid than the current highest.
  
