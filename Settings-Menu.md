@@ -92,7 +92,7 @@ Set a minimum attendance.  If the minimum attendance is set to 70%, Dragon Bot w
  
 ## Admin Role
 
-Set an additional admin role for all admin commands using this option.  By default Dragon Bot will only allow the server owner to use admin commands.  Enter the ID of the role you want applied and Dragon Bot will allow this role to use admin commands.  You can find the ID of a role by going to Discord server settings, select Role, click on the **...** button next to the desired role and select **Copy Role ID**.  Set to "**None**" if you only want the server owner to use admin commands.
+Set an additional admin role for all admin commands using this option.  By default Dragon Bot will only allow the server owner to use admin commands.  Enter the ID of the role you want applied and Dragon Bot will allow this role to use admin commands.  You can find the ID of a role by going to Discord server settings, select Role, click on the **"..."** button next to the desired role and select **Copy Role ID**.  Set to "**None**" if you only want the server owner to use admin commands.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_10.png)
 
