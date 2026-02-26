@@ -19,29 +19,29 @@ The configuration menu allows you to change the following options:
 - Minimum Attendance
 - Browse other Admin menus
 
-# Change Games
+# Select a Game
 
-Selecting a game will change the auctioneer function to that game (if available) and also changes to that games **DKP** database.  Each game has its own database to store records.  Information from one game to another is not transferred.  If a game is not available, you can select the **Default** option and Dragon Bot will create default auctions.
+Select a game from the 'Select a Game' drop down menu list. Each game has its own database to store character records.  Information from one game to another is not transferred.  If a game is not in the menu list, you can select the **Default** option and Dragon Bot will create default auctions.
 
 Select **GDKP** if you want to create a **GDKP** run.  Once selected, you can click the auctioneer toggle button to scroll through the different item tooltips available for the game you want to do a **GDKP** run.
 
-**GDKP** rules are slightly different during auctions.  Silent bidders pay the **FULL** amount of the highest bid when they win a silent auction.  A member of the **GDKP** run can use the `/pool` command to see the current total pool of items won and the total value to split.
+**GDKP** rules are slightly different during auctions.  Bidders pay the **FULL** amount of the highest bid when they win a silent auction.  A member of the **GDKP** run can use the `/pool` command to see the current total pool of items won and the total value to split.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_2.png)
 
-# Change Time Zone
+# Select a Time Zone
 
-You can change the time zone Dragon Bot uses for events and auctions.
+You can change the time zone Dragon Bot uses for events and auctions.  Select a time zone from the `Select a Time Zone` drop down menu list.  All timestamps will be converted to the new time zone.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_3.png)
 
-# Auctioneer Toggle
+# Change Auctioneer Type
 
-Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the **Auction Toggle** button to scroll through the different auctioneers available.  Note that if you switch to a game and it has an auctioneer function available, it will automatically switch to it.
+Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the **Auctioneer Type** button to change the 'Select a Game` menu list into the `Select an Auctioneer` menu list.  Selecting a game from the menu list will change the item database Dragon Bot uses to create item tooltips.  Note that if you switch to a game and it has an auctioneer function already available, it will automatically switch to it.  You can switch back to the game menu list by clicking the `Game Type` button.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_4.png)
 
-# Auction Type
+# Change Auction Type
 
 Click the **Auction Type** button to switch between open or silent auctions. 
 
