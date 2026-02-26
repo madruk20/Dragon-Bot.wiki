@@ -3,7 +3,7 @@
 
 This command can only be executed if the user is in a voice channel.  Dragon Bot uses this voice channel to keep track of eligible bidders.  Anyone in the voice channel with the user when the command was executed will be eligible to bid on the auction.
 
-Dragon Bot will accept partial item names and is case insensitive.  If the item is not found the bot will display a default auction. 
+Dragon Bot will accept partial item names and is case insensitive.  For convenience Dragon Bot also uses auto complete that the user can select instead of typing out the entire item name.  Some items may have the same name but different stats, and you can select the correct item by their item ID in the auto complete list.  If the item is not found the bot will display a default auction. 
 
 The auction can have a time limit of **1-5** minutes.  For this example we are creating an auction using the item from Everquest "Cloak of Flames" with a duration of **3** minutes.  
 
