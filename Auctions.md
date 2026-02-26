@@ -7,7 +7,7 @@ Dragon Bot will accept partial item names and is case insensitive.  For convenie
 
 The auction can have a time limit of **1-5** minutes.  For this example we are creating an auction using the item from Everquest "Cloak of Flames" with a duration of **3** minutes.  
 
-**Note that only players that were in the voice channel when the auction was created will be eligible to bid on the item.  This is to prevent outside bidding.**
+**Note that ONLY players that were in the voice channel when the auction was created will be eligible to bid on the item.  This is to prevent outside bidding.**
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_1.png)
 
