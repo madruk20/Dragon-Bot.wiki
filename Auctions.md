@@ -38,11 +38,11 @@ For silent auctions the bot will also give a notification on a successful bid vi
 
 # Bid Priority
 
-Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if someone is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** (restricted) bids.  If that player placed a **RESMAIN** bid for 20 DKP, and a different player placed a higher priority bid such as a **MAIN** bid for 12 DKP, the **MAIN** bid will overwrite the **RESMAIN** bid despite being a lower bid. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
+Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if someone is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** (restricted) bids.  If that player placed a **RESMAIN** bid for **20 DKP**, and a different player placed a higher priority bid such as a **MAIN** bid for **12 DKP**, the **MAIN** bid will overwrite the **RESMAIN** bid despite being a lower bid. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
 
 # Timer
 
-The bot updates the time left at 30 second intervals.  A warning emoji appears next to the item channel name if the auction has 30 seconds or less time left.
+The bot updates the time left at **30** second intervals.  A warning emoji appears next to the item channel name if the auction has **30** seconds or less time left.
 
 If it is an open auction and a user places a bid within the last **15** seconds of an auction, the bot will extend the auction for another **30** seconds until no more bids are placed. This is to prevent last second sniping.
 
@@ -50,7 +50,7 @@ If it is an open auction and a user places a bid within the last **15** seconds 
 
 # Duplicate Bids (Silent Auctions Only)
 
-If there are two or more highest bids at the end of a silent auction, Dragon Bot will random **1-1000** between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three players bid 20 **DKP**, and player 1 wins the roll, player 1 pays 20 **DKP**).
+If there are two or more highest bids at the end of a silent auction, Dragon Bot will random **1-1000** between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three players bid **20 DKP**, and player 1 wins the roll, player 1 pays **20 DKP**).
 
 # Declare Winner
 
