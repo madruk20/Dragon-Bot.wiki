@@ -68,4 +68,4 @@ When the auction timer runs out, the bot finds the highest bidder and declares t
 
 If **DKP** is enabled the bot will automatically add the item to the **DKP** database.  If any errors occurred inserting the item, it will also log them with the item in the auction-winners channel. 
 
-If **Dual DKP** is enabled, Dragon Bot will subtract from the **BOX** **DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN** **DKP** pool.
+If **Dual DKP** is enabled, Dragon Bot will subtract from the **BOX** **DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN** **DKP** pool regardless of bid priority.
