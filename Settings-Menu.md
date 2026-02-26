@@ -8,7 +8,7 @@ The configuration menu allows you to change the following options:
 
 - Change Games
 - Change Time Zone
-- Auctioneer Toggle
+- Auctioneer Type
 - Auction Type
 - Enforce DKP Checks
 - Toggle DKP
@@ -16,6 +16,7 @@ The configuration menu allows you to change the following options:
 - Set Secondary Admin Role
 - Minimum Bid
 - Maximum Bid
+- Incremental Bid (open auctions only)
 - Minimum Attendance
 - Browse other Admin menus
 
@@ -37,7 +38,7 @@ You can change the time zone Dragon Bot uses for events and auctions.  Select a 
 
 # Change Auctioneer Type
 
-Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the **Auctioneer Type** button to change the 'Select a Game` menu list into the `Select an Auctioneer` menu list.  Selecting a game from the menu list will change the item database Dragon Bot uses to create item tooltips.  Note that if you switch to a game and it has an auctioneer function already available, it will automatically switch to it.  You can switch back to the game menu list by clicking the `Game Type` button.
+Dragon Bot will create an item tooltip depending on the game selected to show item stats during auctions.  Here you can click the **Auctioneer Type** button to change the 'Select a Game` menu list into the `Select an Auctioneer` menu list.  Selecting a game from the menu list will change the item database Dragon Bot uses to create item tooltips.  Note that if you switch to a game and it has an auctioneer function already available, it will automatically switch to the correct auctioneer.  You can switch back to the game menu list by clicking the `Game Type` button.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_4.png)
 
@@ -57,15 +58,15 @@ If you want Dragon Bot to check if a character has the required **DKP** before a
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_5.png)
 
-# Toggle DKP
+# Enable/Disable DKP
 
-Click the **Toggle DKP** button to enable or disable **DKP**.  If it is enabled, Dragon Bot will automatically add items and calculate character **DKP** after an auction ends.
+Click the **Enable/Disable DKP** button to enable/disable **DKP**.  If it is enabled, Dragon Bot will automatically add items and calculate character **DKP** after an auction ends.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_6.png)
 
 # Dual DKP
 
-Click the **Dual DKP** button to enable a second **DKP** pool for every character in the roster.  When the `event` command is used **DKP** credit will be given to both pools.  During auctions if a player bids **BOX** or **RESBOX**, it will be subtracted from their secondary **BOX** **DKP** pool.  **Main** and **RESMAIN** bids will be subtracted from the primary **MAIN** **DKP** pool.
+Click the **Dual DKP** button to enable an additional **DKP** pool for every character in the roster.  When the `event` command is used **DKP** credit will be given to both pools.  During auctions if a player bids **BOX** or **RESBOX**, it will be subtracted from their secondary **BOX** **DKP** pool.  **MAIN** and **RESMAIN** bids will be subtracted from the primary **MAIN** **DKP** pool.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_7.png)
 
@@ -75,7 +76,9 @@ You can set an additional admin role for all admin commands using this option.  
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/config_10.png)
 
-# Minimum Bid, Maximum Bid and Minimum Attendance
+# Auction Options
+
+## Minimum Bid, Maximum Bid and Minimum Attendance
 
 Set a **Minimum Bid**, **Maximum Bid**, and **Minimum Attendance**.  If a bidder attempts to bid on an auction and does not meet these requirements, Dragon Bot will ignore their bid.  Set to **0** for Dragon Bot to skip these checks.
 
