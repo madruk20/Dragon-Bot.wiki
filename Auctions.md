@@ -32,6 +32,10 @@ Open and Silent auctions follow different rules for certain features:
 Use the following slash command while you are in a **Voice Channel**:
 `/auction <item_name> <duration>`
 
+> [!NOTE]
+> **Running without DKP:**
+> If **DKP** is **disabled** in your settings, the bot will **not** check a player's **DKP** balance during bidding. However, it will still enforce any active bid rules, such as **Minimum Bid**, **Maximum Bid**, or **Minimum Attendance**.
+
 * **Item Lookup:** Dragon Bot uses case-insensitive partial matching and **Auto-complete**. 
 * **Item IDs:** For items with the same name but different stats, you can select the correct item from its **Item ID** using the auto-complete feature.
 * **Duration:** Auction duration can be from **1 to 5 minutes**.
