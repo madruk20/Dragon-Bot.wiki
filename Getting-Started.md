@@ -8,7 +8,7 @@ Dragon Bot is a comprehensive points system manager for MMORPGs like *EverQuest*
 When Dragon Bot first joins your server, DKP features are **disabled** by default. To begin setup:
 
 1. Type `/config` in any text channel.
-2. Select the **Settings** menu from the dropdown.
+2. Select the 💻 **Settings** menu from the dropdown.
 
 ![Initial Setup](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_1.jpg)
 
