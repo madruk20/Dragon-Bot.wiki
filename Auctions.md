@@ -17,7 +17,7 @@ Use the following slash command while you are in a **Voice Channel**:
 
 ---
 
-### 🏛️ The Auction Environment
+### 🏛️ The Auction Window
 Dragon Bot automates the Discord interface to keep your main channels clean:
 1. **Category:** Creates a `Dragon Bot Auctions` category if it doesn't exist.
 2. **Temporary Channels:** Creates a dedicated text channel for *each* auction using the item name (up to **15** concurrent auctions) under the category.
