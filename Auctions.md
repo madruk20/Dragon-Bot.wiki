@@ -71,9 +71,13 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 * **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
 * **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the auction tooltip. Any bids placed violating bid rules will be rejected.
 
+---
+
 > [!NOTE]
 > **Running without DKP:**
 > If **DKP** or **Enforce DKP Checks** is **disabled** in your **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**, the bot will <u>**not**</u> check a player's **DKP** balance during bidding. However, it will still enforce any active bid rules, such as **Minimum Bid**, **Maximum Bid**, or **Minimum Attendance**.
+
+---
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
 
@@ -84,6 +88,8 @@ Depending on the auction type, Dragon Bot provides different feedback to ensure 
 * **🤫 Silent Auctions:** Because your bid is hidden from the public, the bot will send you a **Direct Message (DM)** to confirm your bid was successfully recorded.
 
 * **📢 Open Auctions:** The bot automatically filters invalid bids. It will ignore any bids that are of a **lower priority tier** or are **equal to/lower than** the current leading bid.
+
+---
 
 > [!TIP]
 > **Check your DMs!**
