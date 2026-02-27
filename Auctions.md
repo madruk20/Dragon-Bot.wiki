@@ -102,7 +102,7 @@ Depending on the auction type, Dragon Bot provides different feedback to ensure 
 ### ⏱️ Timer & Sniper Protection
 During the auction, Dragon Bot displays the time left and will give the following warnings:
 * **Yellow Alert:** A ⚠️ emoji appears by the channel name when **< 30s** remain for an auction.
-* **Anti-Sniping:** In Open Auctions, any bid placed in the final **15 seconds** extends the timer by another **30 seconds**. This continues until bidding stops.
+* **Anti-Sniping:** In 📢 **Open Auctions**, any bid placed in the final **15 seconds** extends the timer by another **30 seconds**. This continues until bidding stops.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png) 
 
