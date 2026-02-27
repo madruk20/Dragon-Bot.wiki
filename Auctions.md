@@ -24,7 +24,7 @@ Use the following slash command while you are in a **Voice Channel**:
 * **Item Lookup:** Dragon Bot uses case-insensitive partial matching and **Auto-complete**. 
 * **Item IDs:** If multiple items share the same name, select the correct one via its Unique ID in the list.
 * **Duration:** Auction duration can be from **1 to 5 minutes**.
-* **Bidding Pool:** Only players present in your Voice Channel at the moment the command is run are eligible to bid.  This is to prevent outside bidding.
+* **Bidding Pool:** Only players present in your **Voice Channel** at the moment the command is run are eligible to bid.  This is to prevent outside bidding.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_1.png) 
 
