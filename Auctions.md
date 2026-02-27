@@ -14,7 +14,7 @@ Dragon Bot offers two distinct auction modes to fit your guild's loot policy:
 
 ---
 
-### 🤫 Silent vs. Open Auctions
+### 🤫 Silent vs. 📢 Open Auctions
 Open and Silent auctions follow different rules for certain features:
 | Feature | Open Auction | Silent Auction |
 | :--- | :--- | :--- |
