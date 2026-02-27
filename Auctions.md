@@ -32,7 +32,7 @@ Open and Silent auctions follow different rules for certain features:
 Use the following slash command while you are in a **Voice Channel** to create an auction:
 `/auction <item_name> <duration>`
 
-* **Item Lookup:** Dragon Bot uses case-insensitive partial matching and **Auto-complete**. 
+* **Item Lookup:** Dragon Bot uses case-insensitive partial matching and auto-complete to find the correct item name. 
 * **Item IDs:** For items with the same name but different stats, you can select the correct item from its **Item ID** using the auto-complete feature.
 * **Duration:** Auction duration can be from **1 to 5 minutes**.
 * **Bidding Pool:** Only players present in your **Voice Channel** at the moment the command is run are eligible to bid.  This is to prevent outside bidding.
@@ -42,10 +42,10 @@ Use the following slash command while you are in a **Voice Channel** to create a
 ---
 
 ### 🏛️ The Auction Window
-Dragon Bot automates the Discord interface to keep your main channels clean:
+Dragon Bot automates the auction using its own categories and channels to keep your main channels clean:
 1. **Category:** Creates a `Dragon Bot Auctions` category if it doesn't exist.
 2. **Temporary Channels:** Creates a dedicated text channel for *each* auction using the item name (up to **15** concurrent auctions) under the category.
-3. **Create Auction Tooltip:** Creates an auction tooltip with bid buttons in the text channel and begins the timer.
+3. **Create Auction:** Creates an auction embed with an auction header, item tooltip and bid buttons in the text channel and begins the auction timer countdown.
 4. **Automatic Cleanup:** These text channels are deleted **30** seconds after an auction is ended.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png) 
