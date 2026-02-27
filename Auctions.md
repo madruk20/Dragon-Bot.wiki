@@ -58,6 +58,11 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
 
+> [!NOTE]
+> For **Silent Auctions**, the bot will send you a **Direct Message (DM)** to confirm your bid was successfully placed.
+
+![Silent Bid Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_7.png)
+
 ---
 
 ### ⏱️ Timer & Sniper Protection
