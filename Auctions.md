@@ -1,6 +1,16 @@
 # 💰 Running Auctions
 
-This system eliminates manual loot tracking. Once an administrator starts an auction, Dragon Bot takes over—processing bids, declaring winners, and automatically syncing costs to your DKP database so you can stay focused on the raid.
+Dragon Bot eliminates manual loot tracking by automating the entire auction. Once an administrator starts an auction, the bot takes over—processing bids, declaring winners, and instantly syncing costs to your DKP database so you can stay focused on the raid.
+
+---
+
+### ⚖️ Supported Auction Types
+
+Dragon Bot offers two distinct bidding modes to fit your guild's loot policy:
+
+* **🤫 Silent Auctions** Bids are hidden until the timer expires. Players are allowed only **one bid per item**, and the winner is declared only after the auction ends. This mode is ideal for blind-bid systems.
+
+* **📢 Open Auctions** Bids are updated in real-time, allowing players to react and outbid one another. The current highest bidder is displayed throughout the process, and **multiple bids** are permitted.
 
 ---
 
