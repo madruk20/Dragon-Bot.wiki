@@ -26,7 +26,7 @@ Open and Silent auctions follow different rules for certain features:
 ---
 
 > [!TIP]
-> You can toggle between **Open** and **Silent** auction modes at any time in the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
+> You can toggle between 📢 **Open** and 🤫 **Silent** auction modes at any time in the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
 
 ---
 
