@@ -99,10 +99,11 @@ During the auction, Dragon Bot displays the time left and will give the followin
 ### 🏆 Winning & Automation
 When the auction is over, the bot performs the following:
 1. **Update Auction Status:** Updates the text channel to display a ✅ for a winning auction, and ❌ if there were no bidders.  Silent Auctions display the winner if any in the auction header.
-2. **Declaration:** Posts the winner and cost in the `#auction-winners` channel, or logs there were no bids.
-3. **Database Update:** If **DKP** is **enabled**, it automatically deducts the item cost from the player's relevant **DKP** pool.
+2. **Declaration:** Logs the winner in the `#auction-winners` channel, or logs there were no bids.
+3. **Database Update:** If **DKP** is **enabled**, it automatically deducts the item cost from the player's relevant **DKP** pool and adds the item to the players item list.
 4. **Dual DKP:** If **enabled**, Dragon Bot will subtract from the **BOX DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN DKP** pool regardless of bid priority.
 5. **Error Logging:** Any database issues are flagged directly in the winner's post for Admin review.
+6. **Archive:** Creates an archive of the auction that can be viewed using the `/archive` command in case of disputes.
 
 ![Winner Declaration](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
 
