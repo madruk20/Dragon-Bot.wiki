@@ -69,7 +69,7 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 * **The Overwrite Rule:** If a **MAIN** bids **10 DKP** and a **RESMAIN** bids **50 DKP**, the **MAIN** bid wins.
 * **Smart Input:** Leaving the bid priority blank in the bid window defaults to **MAIN**.
 * **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
-* **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the auction tooltip. Any bids placed violating bid rules will be rejected.
+* **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the `auction embed`. Any bids placed violating bid rules will be rejected.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
 
