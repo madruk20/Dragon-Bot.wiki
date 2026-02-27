@@ -80,7 +80,7 @@ Depending on the auction type, Dragon Bot provides different feedback to ensure 
 
 > [!TIP]
 > **Check your DMs!**
-> Ensure you have "Allow Direct Messages from server members" enabled in your Discord Privacy Settings to receive Silent Auction confirmations.
+> Ensure you have "Allow Direct Messages from server members" enabled in your Discord Privacy Settings to receive bid confirmations or warnings.
 
 ![Silent Bid Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_7.png)
 
