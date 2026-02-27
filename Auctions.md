@@ -8,9 +8,9 @@ Dragon Bot eliminates manual loot tracking by automating the entire auction. Onc
 
 Dragon Bot offers two distinct bidding modes to fit your guild's loot policy:
 
-* **🤫 Silent Auctions** Bids are hidden until the timer expires. Players are allowed only **one bid per item**, and the winner is declared only after the auction ends. This mode is ideal for blind-bid systems.
+* **🤫 Silent Auctions:** Bids are hidden until the timer expires. Players are allowed only **one bid per item**, and the winner is declared only after the auction ends. This mode is ideal for blind-bid systems.
 
-* **📢 Open Auctions** Bids are updated in real-time, allowing players to react and outbid one another. The current highest bidder is displayed throughout the process, and **multiple bids** are permitted.
+* **📢 Open Auctions:** Bids are updated in real-time, allowing players to react and outbid one another. The current highest bidder is displayed throughout the process, and **multiple bids** are permitted.
 
 > [!TIP]
 > You can toggle between **Open** and **Silent** auction modes at any time in the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
