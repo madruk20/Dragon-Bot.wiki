@@ -17,7 +17,7 @@ Inside the Settings menu, you need to define how the bot interacts with your spe
 
 > [!TIP]
 > **Only using the Auction System?**
-> If you only want to use Dragon Bot for running auctions and do not need the points/DKP management system, you only need to **Select a Game** and a **Timezone**. Leave DKP disabled and refer to **[Auction](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)** for creating auctions.
+> If you only want to use Dragon Bot for running auctions and do not need the points/DKP management system, you only need to **Select a Game** and a **Timezone**. Leave DKP disabled and refer to **[Auction](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)** for creating auctions.  
 
 * **Select a Game:** Select a game from the `Select a Game` menu drop down list.  This will create your guild database and populate it with the default classes for the game.  Dragon Bot will also automatically choose the correct auctioneer that displays item stats during auctions if available.  
 * **Custom Games:** If your game isn't listed, choose **Default**; you can manually create classes later in the Roster menu.
