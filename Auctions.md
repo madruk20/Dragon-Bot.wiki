@@ -17,6 +17,17 @@ Dragon Bot offers two distinct bidding modes to fit your guild's loot policy:
 
 ---
 
+### 🤫 Silent vs. Open Auctions
+Open and Silent auctions follow different rules for certain features:
+| Feature | Open Auction | Silent Auction |
+| :--- | :--- | :--- |
+| **Visibility** | Real-time updates in the auction header. | Displays `?????` until the end. |
+| **Cancel Bid** | Not available. | Available via **Cancel Bid** button.  Only one bid allowed per auction. |
+| **Winner Pays** | The current highest bid amount. | **Second Highest Bid + 1**. |
+| **Tie-Breaker** | N/A (Last bidder wins). | Automatic **1-1000 random roll** between duplicate bidders. Winner pays the highest bid. |
+
+---
+
 ### 🚀 Starting an Auction
 Use the following slash command while you are in a **Voice Channel**:
 `/auction <item_name> <duration>`
@@ -41,7 +52,7 @@ Dragon Bot automates the Discord interface to keep your main channels clean:
 
 ---
 
-### ⚖️ Bid Priority & Logic
+### ⚖️ Placing a Bid
 Dragon Bot uses a tiered priority system for bidding. **A higher priority tier always wins over a lower tier, regardless of the DKP amount.**
 Clicking the **Place Bid** button brings up a bid window where the bidder can place their bid and bid priority:
 
@@ -52,7 +63,8 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 | **RESMAIN** | Restricted Main (e.g., Recruits/Trials). |
 | **RESBOX** | Restricted Alt (Lowest Priority). |
 
-* **The Overwrite Rule:** If a **MAIN** bids 10 DKP and a **RESMAIN** bids 50 DKP, the **MAIN** bid wins.
+* **Bidder Stats:** The bid window will display the players current **DKP** pools as well as **attendance**, if applicable.
+* **The Overwrite Rule:** If a **MAIN** bids **10 DKP** and a **RESMAIN** bids **50 DKP**, the **MAIN** bid wins.
 * **Smart Input:** Leaving the priority blank defaults to **MAIN**.
 * **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
 * **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the auction tooltip. 
@@ -72,17 +84,6 @@ During the auction, Dragon Bot displays the time left and will give the followin
 * **Anti-Sniping:** In Open Auctions, any bid placed in the final **15 seconds** extends the timer by another **30 seconds**. This continues until bidding stops.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png) 
-
----
-
-### 🤫 Silent vs. Open Auctions
-Open and Silent auctions follow different rules for certain features:
-| Feature | Open Auction | Silent Auction |
-| :--- | :--- | :--- |
-| **Visibility** | Real-time updates in the auction header. | Displays `?????` until the end. |
-| **Cancel Bid** | Not available. | Available via **Cancel Bid** button.  Only one bid allowed per auction. |
-| **Winner Pays** | The current highest bid amount. | **Second Highest Bid + 1**. |
-| **Tie-Breaker** | N/A (Last bidder wins). | Automatic **1-1000 Random** roll between duplicate bidders. Winner pays the highest bid. |
 
 ---
 
