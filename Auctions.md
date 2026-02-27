@@ -68,10 +68,11 @@ Open and Silent auctions follow different rules for certain features:
 
 ### 🏆 Winning & Automation
 When the auction is over, the bot performs the following:
-1. **Declaration:** Posts the winner and cost in the `#auction-winners` channel.
-2. **Database Update:** If DKP is enabled, it automatically deducts the cost from the player's balance.
-3. **Dual DKP:** If enabled, Dragon Bot will subtract from the **BOX DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN DKP** pool regardless of bid priority.
-4. **Error Logging:** Any database issues are flagged directly in the winner's post for Admin review.
+1. Updates the text channel to display a ✅ for a winning auction, and ❌ if there were no bidders.
+2. **Declaration:** Posts the winner and cost in the `#auction-winners` channel, or logs there were no bids.
+3. **Database Update:** If DKP is enabled, it automatically deducts the item cost from the player's relevant **DKP** pool.
+4. **Dual DKP:** If enabled, Dragon Bot will subtract from the **BOX DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN DKP** pool regardless of bid priority.
+5. **Error Logging:** Any database issues are flagged directly in the winner's post for Admin review.
 
 ![Winner Declaration](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
 
