@@ -6,7 +6,7 @@ Dragon Bot eliminates manual loot tracking by automating the entire auction proc
 
 ### ⚖️ Supported Auction Types
 
-Dragon Bot offers two distinct bidding modes to fit your guild's loot policy:
+Dragon Bot offers two distinct auction modes to fit your guild's loot policy:
 
 * **🤫 Silent Auctions:** Bids are hidden until the timer expires. Players are allowed only **one bid per item**, and the winner is declared only after the auction ends. This mode is ideal for blind-bid systems.
 
@@ -33,7 +33,7 @@ Use the following slash command while you are in a **Voice Channel**:
 `/auction <item_name> <duration>`
 
 * **Item Lookup:** Dragon Bot uses case-insensitive partial matching and **Auto-complete**. 
-* **Item IDs:** If multiple items share the same name, select the correct one via its Unique ID in the list.
+* **Item IDs:** For items with the same name but different stats, you can select the correct item from its **Item ID** using the auto-complete feature.
 * **Duration:** Auction duration can be from **1 to 5 minutes**.
 * **Bidding Pool:** Only players present in your **Voice Channel** at the moment the command is run are eligible to bid.  This is to prevent outside bidding.
 
