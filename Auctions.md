@@ -1,6 +1,6 @@
 # 💰 Running Auctions
 
-This system organizes auctions 
+This system eliminates manual loot tracking. Once an administrator starts an auction, Dragon Bot takes over—processing bids, declaring winners, and automatically syncing costs to your DKP database so you can stay focused on the raid.
 
 ---
 
@@ -51,9 +51,9 @@ Open and Silent auctions follow different rules for certain features:
 | Feature | Open Auction | Silent Auction |
 | :--- | :--- | :--- |
 | **Visibility** | Real-time updates in the auction header. | Displays `?????` until the end. |
-| **Cancel Bid** | Not available. | Available via **Cancel Bid** button. |
-| **Winner Pays** | The current highest bid amount. | **Second Price + 1** (Vickrey style). |
-| **Tie-Breaker** | N/A (Last bidder wins). | Automatic **1-1000 Random** roll between duplicate bidders. |
+| **Cancel Bid** | Not available. | Available via **Cancel Bid** button.  Only one bid allowed per auction. |
+| **Winner Pays** | The current highest bid amount. | **Second Highest Bid + 1**. |
+| **Tie-Breaker** | N/A (Last bidder wins). | Automatic **1-1000 Random** roll between duplicate bidders. Winner pays the highest bid. |
 
 ---
 
