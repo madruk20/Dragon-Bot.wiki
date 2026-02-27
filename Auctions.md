@@ -74,3 +74,5 @@ When the auction is over, the bot performs the following:
 4. **Error Logging:** Any database issues are flagged directly in the winner's post for Admin review.
 
 ![Winner Declaration](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_6.png) 
