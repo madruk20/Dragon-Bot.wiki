@@ -29,12 +29,8 @@ Open and Silent auctions follow different rules for certain features:
 ---
 
 ### 🚀 Starting an Auction
-Use the following slash command while you are in a **Voice Channel**:
+Use the following slash command while you are in a **Voice Channel** to create an auction:
 `/auction <item_name> <duration>`
-
-> [!NOTE]
-> **Running without DKP:**
-> If **DKP** is **disabled** in your settings, the bot will **not** check a player's **DKP** balance during bidding. However, it will still enforce any active bid rules, such as **Minimum Bid**, **Maximum Bid**, or **Minimum Attendance**.
 
 * **Item Lookup:** Dragon Bot uses case-insensitive partial matching and **Auto-complete**. 
 * **Item IDs:** For items with the same name but different stats, you can select the correct item from its **Item ID** using the auto-complete feature.
@@ -72,6 +68,10 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 * **Smart Input:** Leaving the bid priority blank in the bid window defaults to **MAIN**.
 * **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
 * **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the auction tooltip. Any bids placed violating bid rules will be rejected.
+
+> [!NOTE]
+> **Running without DKP:**
+> If **DKP** or **Enforce DKP Checks** is **disabled** in your **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**, the bot will <u>**not**</u> check a player's **DKP** balance during bidding. However, it will still enforce any active bid rules, such as **Minimum Bid**, **Maximum Bid**, or **Minimum Attendance**.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
 
