@@ -67,7 +67,7 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 ---
 
 ### ⏱️ Timer & Sniper Protection
-During the auction, Dragon Bot keeps track of the time left and will give the following warnings:
+During the auction, Dragon Bot displays the time left and will give the following warnings:
 * **Yellow Alert:** A ⚠️ emoji appears by the channel name when **< 30s** remain for an auction.
 * **Anti-Sniping:** In Open Auctions, any bid placed in the final **15 seconds** extends the timer by another **30 seconds**. This continues until bidding stops.
 
