@@ -76,13 +76,14 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 Depending on the auction type, Dragon Bot provides different feedback to ensure your bid is valid:
 
 * **🤫 Silent Auctions:** Because your bid is hidden from the public, the bot will send you a **Direct Message (DM)** to confirm your bid was successfully recorded.
+
 * **📢 Open Auctions:** The bot automatically filters invalid bids. It will ignore any bids that are of a **lower priority tier** or are **equal to/lower than** the current leading bid.
 
 > [!TIP]
 > **Check your DMs!**
 > Ensure you have "Allow Direct Messages from server members" enabled in your Discord Privacy Settings to receive bid confirmations or warnings.
-
-![Silent Bid Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_7.png)
+>
+> ![Silent Bid Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_7.png)
 
 ---
 
