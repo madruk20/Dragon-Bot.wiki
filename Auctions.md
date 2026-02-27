@@ -65,14 +65,22 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 
 * **Bidder Stats:** The bid window will display the players current **DKP** pools as well as **attendance**, if applicable.
 * **The Overwrite Rule:** If a **MAIN** bids **10 DKP** and a **RESMAIN** bids **50 DKP**, the **MAIN** bid wins.
-* **Smart Input:** Leaving the priority blank defaults to **MAIN**.
+* **Smart Input:** Leaving the bid priority blank in the bid window defaults to **MAIN**.
 * **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
-* **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the auction tooltip. 
+* **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the auction tooltip. Any bids placed violating bid rules will be rejected.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
 
-> [!NOTE]
-> For **Silent Auctions**, the bot will send you a **Direct Message (DM)** to confirm your bid was successfully placed.
+### 📩 Bid Feedback & Validation
+
+Depending on the auction type, Dragon Bot provides different feedback to ensure your bid is valid:
+
+* **🤫 Silent Auctions:** Because your bid is hidden from the public, the bot will send you a **Direct Message (DM)** to confirm your bid was successfully recorded.
+* **📢 Open Auctions:** The bot automatically filters invalid bids. It will ignore any bids that are of a **lower priority tier** or are **equal to/lower than** the current leading bid.
+
+> [!TIP]
+> **Check your DMs!**
+> Ensure you have "Allow Direct Messages from server members" enabled in your Discord Privacy Settings to receive Silent Auction confirmations.
 
 ![Silent Bid Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_7.png)
 
