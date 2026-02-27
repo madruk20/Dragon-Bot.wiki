@@ -55,6 +55,7 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 * **The Overwrite Rule:** If a **MAIN** bids 10 DKP and a **RESMAIN** bids 50 DKP, the **MAIN** bid wins.
 * **Smart Input:** Leaving the priority blank defaults to **MAIN**.
 * **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
+* **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the auction tooltip. 
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
 
@@ -89,8 +90,8 @@ Open and Silent auctions follow different rules for certain features:
 When the auction is over, the bot performs the following:
 1. **Update Auction Status:** Updates the text channel to display a ✅ for a winning auction, and ❌ if there were no bidders.  Silent Auctions display the winner if any in the auction header.
 2. **Declaration:** Posts the winner and cost in the `#auction-winners` channel, or logs there were no bids.
-3. **Database Update:** If DKP is enabled, it automatically deducts the item cost from the player's relevant **DKP** pool.
-4. **Dual DKP:** If enabled, Dragon Bot will subtract from the **BOX DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN DKP** pool regardless of bid priority.
+3. **Database Update:** If **DKP** is **enabled**, it automatically deducts the item cost from the player's relevant **DKP** pool.
+4. **Dual DKP:** If **enabled**, Dragon Bot will subtract from the **BOX DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN DKP** pool regardless of bid priority.
 5. **Error Logging:** Any database issues are flagged directly in the winner's post for Admin review.
 
 ![Winner Declaration](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
