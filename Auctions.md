@@ -22,7 +22,7 @@ Dragon Bot automates the Discord interface to keep your main channels clean:
 1. **Category:** Creates a `Dragon Bot Auctions` category if it doesn't exist.
 2. **Temporary Channels:** Creates a dedicated text channel for *each* auction using the item name (up to **15** concurrent auctions) under the category.
 3. **Create Auction Tooltip:** Creates an auction tooltip with bid buttons in the text channel and begins the timer.
-4. **Automatic Cleanup:** These text channels are deleted **30** seconds after a winner is declared.
+4. **Automatic Cleanup:** These text channels are deleted **30** seconds after an auction is ended.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png) 
 
