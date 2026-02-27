@@ -25,7 +25,7 @@ Once the game is configured, you need to add your members. Dragon Bot makes this
 
 1. Gather your guild members into a **Voice Channel**.
 2. Execute the `/recruit` command.
-3. The bot will scan the channel and add everyone using their **Discord Nickname** with a default class.
+3. The bot will scan the channel for eligible members and add everyone using their **Discord Nickname** with a default class.
 
 > [!CAUTION]
 > Ensure everyone has their desired character name as their Discord Nickname **BEFORE** running `/recruit`.
