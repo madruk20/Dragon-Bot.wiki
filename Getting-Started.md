@@ -1,21 +1,44 @@
-# Choose a Game
+# 🏁 Getting Started with Dragon Bot
 
-When Dragon Bot first joins a server, DKP is disabled.  To enable DKP, use the `/config` command and select the `Settings` menu.  
+Dragon Bot is a comprehensive points system manager for MMORPGs like *EverQuest* and *World of Warcraft*. It handles auctions, events, and point tracking entirely within Discord—no external website required.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_1.jpg)
+---
 
-Here you can select a game from the `Select a Game` menu drop down list.  Dragon Bot will automatically select the correct auctioneer that will display item stats during auctions and will create the game character classes (Warrior, Cleric, etc) that can be assigned in the `Roster` menu.  If the game doesn't exist in the drop down menu list, you can also choose the **Default** option and create custom classes in the `Roster` menu.
+### 👋 1. Initialization
+When Dragon Bot first joins your server, DKP features are **disabled** by default. To begin setup:
 
-From here you can also modify certain auction rules such as maximum bid, minimum bid, and minimum attendance.  For now, if you need a further explanation of the `Settings` menu refer to the `Settings` wiki.  Click the **Enable DKP** button to enable DKP for your server and set any options you want.  Set the timezone the bot will operate in by selecting the time zone from the `Select a Time Zone` drop down menu list.  All timestamps will be converted to this time zone.
+1. Type `/config` in any text channel.
+2. Select the **Settings** menu from the dropdown.
 
-# Create Roster
+![Initial Setup](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_1.jpg)
 
-After you have selected a game, it's now time to populate your roster.  You can do this by gathering the members of your guild into a voice channel and executing the `/recruit` command.  Dragon Bot will then scan the voice channel for any eligible members and add them to the roster using their Discord nicknames.  Everyone added will have a default class set.
+### 🎮 2. Configure Your Game
+Inside the Settings menu, you need to define how the bot interacts with your specific game:
 
-- **Make sure everyone has the nicknames you want set for the guild roster BEFORE you execute this command!**
+* **Select a Game:** Select a game from the `Select a Game` menu drop down list.  This will create your guild database and populate it with the default classes for the game.  Dragon Bot will also automatically choose the correct auctioneer that displays item stats during auctions if available.  
+* **Custom Games:** If your game isn't listed, choose **Default**; you can manually create classes later in the Roster menu.
+* **Timezone:** Select a timezone from the `Select a Time Zone` dropdown. All auction and event timestamps will sync to this setting.
+* **Enable DKP:** Once your auction rules (min/max/inc bids, attendance) are set, click the **Enable DKP** button to activate the bot's core features.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.jpg)
+### 👥 3. Create Your Roster
+Once the game is configured, you need to add your members. Dragon Bot makes this easy by pulling from voice channels.
 
-From here you can use the `/config` command and select the `Roster` menu if you wish to change the default class assigned to everyone.
+1. Gather your guild members into a **Voice Channel**.
+2. Execute the `/recruit` command.
+3. The bot will scan the channel and add everyone using their **Discord Nickname** with a default class.
 
-That's it! Your roster is created and you are ready to start creating auctions and events.  Refer to the auction and event wikis to get started.
+> [!CAUTION]
+> **Check Nicknames First!**
+> Ensure everyone has their desired character name as their Discord Nickname **BEFORE** running `/recruit`.
+
+![Recruit Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.jpg)
+
+### 🛠️ 4. Fine-Tuning
+If you need to change a member's class or name after recruiting:
+* Use `/config` ➡️ **Roster Menu**.
+
+---
+
+**Next Steps:**
+* 💰 Learn how to run your first **[Auction](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)**.
+* 📅 Schedule your first **[Event](https://github.com/madruk20/Dragon-Bot/wiki/Events)**.
