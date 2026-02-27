@@ -28,7 +28,6 @@ Once the game is configured, you need to add your members. Dragon Bot makes this
 3. The bot will scan the channel and add everyone using their **Discord Nickname** with a default class.
 
 > [!CAUTION]
-> **Check Nicknames First!**
 > Ensure everyone has their desired character name as their Discord Nickname **BEFORE** running `/recruit`.
 
 ![Recruit Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.jpg)
