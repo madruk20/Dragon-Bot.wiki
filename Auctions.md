@@ -1,74 +1,67 @@
-# Command
-`/auction <item name> <1-5 minutes>`
+# 💰 Running Auctions
 
-This command creates an auction displaying an item tooltip and bid buttons. The user enters the item name and the duration of the auction desired.  This command can only be executed if the user is in a voice channel.  Dragon Bot uses this voice channel to keep track of eligible bidders.  Anyone in the voice channel with the user when the command was executed will be eligible to bid on the auction.
+This system organizes auctions 
 
-Dragon Bot will accept partial item names and is case insensitive.  For convenience Dragon Bot also uses auto complete that the user can select instead of typing out the entire item name.  Some items may have the same name but different stats, and you can select the correct item by their item ID in the auto complete list.  If the item is not found the bot will display a default auction. 
+---
 
-The auction can have a time limit of **1-5** minutes.  For this example we are creating an auction using the item "Cloak of Flames" from the game Everquest with a duration of **3** minutes.  
+### 🚀 Starting an Auction
+Use the following slash command while you are in a **Voice Channel**:
+`/auction <item_name> <duration>`
 
-> [!CAUTION]
-> **Note that ONLY players that were in the voice channel when the auction was created will be eligible to bid on the item.  This is to prevent outside bidding.**
+* **Item Lookup:** Dragon Bot uses case-insensitive partial matching and **Auto-complete**. 
+* **Item IDs:** If multiple items share the same name, select the correct one via its Unique ID in the list.
+* **Duration:** Auction duration can be from **1 to 5 minutes**.
+* **Bidding Pool:** Only players present in your Voice Channel at the moment the command is run are eligible to bid.  This is to prevent outside bidding.
 
+---
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_1.png)
+### 🏛️ The Auction Environment
+Dragon Bot automates the Discord interface to keep your main channels clean:
+1. **Category:** Creates a `Dragon Bot Auctions` category if it doesn't exist.
+2. **Temporary Channels:** Creates a dedicated text channel for *each* item (up to 15 concurrent auctions) under the category.
+3. **Automatic Cleanup:** These channels are deleted 30 seconds after a winner is declared.
 
+---
 
-# Auction Window
+### ⚖️ Bid Priority & Logic
+Dragon Bot uses a tiered priority system for bidding. **A higher priority tier always wins over a lower tier, regardless of the DKP amount.**
 
-Dragon Bot will create a category labeled "Dragon Bot Auctions" if it doesn't exist.  Under the category it will create a text channel with the item name. Dragon Bot will then create an auction in the text channel.  An item tooltip with bid buttons will be displayed.  Up to **15** auctions can be running at once, and bidders can switch between the text channels with the item they want to bid on.
+| Priority Tier | Description |
+| :--- | :--- |
+| **MAIN** | Primary characters (Highest Priority). |
+| **BOX** | Alt/Box characters. |
+| **RESMAIN** | Restricted Main (e.g., Recruits/Trials). |
+| **RESBOX** | Restricted Alt (Lowest Priority). |
 
-For open auctions the auction header will update and display bids placed in real time. Dragon Bot will ignore any bids placed that are lower priority or lower bid than the current highest.
- 
-For silent auctions the auction header will display **"?????"** until the auction is over and the winner is declared.  If a bidder wishes to cancel their bid, they can click the **Cancel Bid** button.  Only one bid is allowed per item even if the bidder cancels their bid.
+* **The Overwrite Rule:** If a **MAIN** bids 10 DKP and a **RESMAIN** bids 50 DKP, the **MAIN** bid wins.
+* **Smart Input:** Leaving the priority blank defaults to **MAIN**.
+* **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png)
+---
 
-# Bid Window
+### ⏱️ Timer & Sniper Protection
+During the auction, Dragon Bot keeps track of the time left and will give the following warnings:
+* **Yellow Alert:** A ⚠️ emoji appears by the channel name when **< 30s** remain for an auction.
+* **Anti-Sniping:** In Open Auctions, any bid placed in the final **15 seconds** extends the timer by another **30 seconds**. This continues until bidding stops.
 
-When a user clicks the **Place Bid** button, a pop up window is displayed where the user can place their bid and bid priority.  
+---
 
-Dragon Bot will also accept numbers in k and m notation.  For example if you want to type 1000 in shorthand, you can type 1k.  This also works if you want to shorthand a million such as 1.5m.  Decimals only work with k and m notation, otherwise the bid must be a positive integer.
+### 🤫 Silent vs. Open Auctions
+Open and Silent auctions follow different rules for certain features:
+| Feature | Open Auction | Silent Auction |
+| :--- | :--- | :--- |
+| **Visibility** | Real-time updates in the auction header. | Displays `?????` until the end. |
+| **Cancel Bid** | Not available. | Available via **Cancel Bid** button. |
+| **Winner Pays** | The current highest bid amount. | **Second Price + 1** (Vickrey style). |
+| **Tie-Breaker** | N/A (Last bidder wins). | Automatic **1-1000 Random** roll between duplicate bidders. |
 
-If any auction modifications exist such as minimum bid, maximum bid or attendance, Dragon Bot will notify the bidder if they violate these rules.  For convenience, these bid rules are displayed at the bottom of the auction item tooltip.
+---
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png)
+### 🏆 Winning & Automation
+When the auction is over, the bot performs the following:
+1. **Declaration:** Posts the winner and cost in the `#auction-winners` channel.
+2. **Database Update:** If DKP is enabled, it automatically deducts the cost from the player's balance.
+3. **Dual DKP:** If enabled, **BOX/RESBOX** wins are deducted from the "Box Pool"; all others pull from the "Main Pool."
+4. **Error Logging:** Any database issues are flagged directly in the winner's post for Admin review.
 
-For silent auctions the bot will also give a notification on a successful bid via DM.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_7.png)
-
-# Bid Priority
-
-Auctions have 4 tiers of priority: **MAIN** > **BOX** > **RESMAIN** > **RESBOX**, with **MAIN** being the highest priority and **RESBOX** being the lowest.  If a higher priority bid is placed, other tiers below it will be unable to bid any further.  For example if a bidder is restricted due to being a new recruit, the admin can restrict them to only placing **RESMAIN** (restricted main) bids.  If that bidder placed a **RESMAIN** bid for **20 DKP**, and a different bidder placed a higher priority bid such as a **MAIN** bid for **12 DKP**, the **MAIN** bid will overwrite the **RESMAIN** bid despite being a lower bid. Leaving the bid type blank will automatically place a **MAIN** bid for convenience.
-
-# Timer
-
-The bot updates the auction time left status with the item tooltip.  A warning emoji appears next to the item channel name if the auction has **30** seconds or less time left.
-
-If it is an open auction and a bidder places a bid within the last **15** seconds of an auction, the bot will extend the auction for another **30** seconds until no more bids are placed. This is to prevent last second sniping.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png)
-
-# Duplicate Bids (Silent Auctions Only)
-
-If there are two or more highest bids at the end of a silent auction, Dragon Bot will random **1-1000** between the bidders.  The bidder with the highest roll will win the item and pay the full amount they bid. (Example: If three bidders bid **20 DKP**, and bidder 1 wins the roll, bidder 1 pays **20 DKP**).
-
-# Declare Winner
-
-When the auction timer runs out, the bot finds the highest bidder and declares the winner in the `auction-winners` text channel.  If the `auction-winners` text channel doesn't exist, Dragon Bot will create it under the `Dragon Bot Auctions` category.  The auction text channel created under the `Dragon Bot Auctions` category for the auction is deleted 30 seconds after declaring the winner.
-
-> [!TIP]
-> **Winners for open auctions pay the current highest bid.**
->
-> **Winners for silent auctions pay second highest bid + 1 DKP, or 1 DKP if they were the only bidder.** 
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_6.png)
-
-# Insert Item and Write to Auction Log
-
-If **DKP** is enabled the bot will automatically add the item to the **DKP** database and subtract the item **DKP** cost from the winner.  If any errors occurred inserting the item, it will also log them with the item in the auction-winners channel. 
-
-If **Dual DKP** is enabled, Dragon Bot will subtract from the **BOX** **DKP** pool if a bidder wins with a **BOX** or **RESBOX** bid priority,  otherwise all items won are counted against a bidders **MAIN** **DKP** pool regardless of bid priority.
+![Winner Declaration](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
