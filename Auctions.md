@@ -12,6 +12,9 @@ Dragon Bot offers two distinct bidding modes to fit your guild's loot policy:
 
 * **📢 Open Auctions** Bids are updated in real-time, allowing players to react and outbid one another. The current highest bidder is displayed throughout the process, and **multiple bids** are permitted.
 
+> [!TIP]
+> You can toggle between **Open** and **Silent** auction modes at any time in the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
+
 ---
 
 ### 🚀 Starting an Auction
