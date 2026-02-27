@@ -1,6 +1,6 @@
 # 💰 Running Auctions
 
-Dragon Bot eliminates manual loot tracking by automating the entire auction. Once an administrator starts an auction, the bot takes over—processing bids, declaring winners, and instantly syncing costs to your DKP database so you can stay focused on the raid.
+Dragon Bot eliminates manual loot tracking by automating the entire auction process. Once an administrator starts an auction, the bot takes over—processing bids, declaring winners, and instantly syncing costs to your DKP database so you can stay focused on the raid.
 
 ---
 
