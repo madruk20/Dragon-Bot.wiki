@@ -1,12 +1,17 @@
-Dragon Bot requires the following Discord permissions to use all of its functions:
+# ⚙️ Permissions Requirements
 
-- Attach Files: For creating backups of dkp databases.
-- Manage Channels: For creating and deleting text channels for auctions.
-- View Channels: For bot checking if auction-winners and auction category exists.
-- Manage Messages: For editing messages.
-- Send Messages: For sending messages.
-- Use External Emojis: For custom auction emojis.
-- Use External Stickers: For custom auction stickers.
-- Use Slash Commands: For slash commands.
-- Use Voice Activity: For keeping track of players in a voice channel for auctions and events.
+Dragon Bot requires the following permissions:
 
+### 📢 Messaging & UI
+* **Send Messages:** Allows the bot to post auction updates and DKP info.
+* **Manage Messages:** Required to edit existing messages.
+* **Use Slash Commands:** Required for using the `/` menu interface.
+* **Use External Emojis/Stickers:** Required to render custom auction UI elements.
+
+### 🛠️ Server Management
+* **Manage Channels:** Allows the bot to create/delete temporary channels for auctions.
+* **View Channels:** Required to verify auction categories and winner channels.
+
+### 📦 Utilities & Data
+* **Attach Files:** Used to export your database for manual backups.
+* **Voice Activity:** Used for voice channel specific slash commands.
