@@ -16,7 +16,7 @@ Dragon Bot offers two distinct auction modes to fit your guild's loot policy:
 
 ### 🤫 Silent vs. 📢 Open Auctions
 Open and Silent auctions follow different rules for certain features:
-| Feature | Open Auction | Silent Auction |
+| Feature | 📢 Open Auction | 🤫 Silent Auction |
 | :--- | :--- | :--- |
 | **Visibility** | Real-time updates in the auction header. | Displays `?????` in the auction header until the auction is ended. |
 | **Cancel Bid** | Not available. | Available via **Cancel Bid** button.  Only one bid allowed per auction. |
