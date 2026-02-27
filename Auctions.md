@@ -13,6 +13,8 @@ Use the following slash command while you are in a **Voice Channel**:
 * **Duration:** Auction duration can be from **1 to 5 minutes**.
 * **Bidding Pool:** Only players present in your Voice Channel at the moment the command is run are eligible to bid.  This is to prevent outside bidding.
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_1.png) 
+
 ---
 
 ### 🏛️ The Auction Environment
@@ -21,10 +23,13 @@ Dragon Bot automates the Discord interface to keep your main channels clean:
 2. **Temporary Channels:** Creates a dedicated text channel for *each* item (up to 15 concurrent auctions) under the category.
 3. **Automatic Cleanup:** These channels are deleted 30 seconds after a winner is declared.
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_2.png) 
+
 ---
 
 ### ⚖️ Bid Priority & Logic
 Dragon Bot uses a tiered priority system for bidding. **A higher priority tier always wins over a lower tier, regardless of the DKP amount.**
+Clicking the **Place Bid** button brings up a bid window where the bidder can place their bid and bid priority:
 
 | Priority Tier | Description |
 | :--- | :--- |
@@ -37,12 +42,16 @@ Dragon Bot uses a tiered priority system for bidding. **A higher priority tier a
 * **Smart Input:** Leaving the priority blank defaults to **MAIN**.
 * **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
+
 ---
 
 ### ⏱️ Timer & Sniper Protection
 During the auction, Dragon Bot keeps track of the time left and will give the following warnings:
 * **Yellow Alert:** A ⚠️ emoji appears by the channel name when **< 30s** remain for an auction.
 * **Anti-Sniping:** In Open Auctions, any bid placed in the final **15 seconds** extends the timer by another **30 seconds**. This continues until bidding stops.
+
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png) 
 
 ---
 
