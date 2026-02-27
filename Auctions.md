@@ -70,7 +70,7 @@ Open and Silent auctions follow different rules for certain features:
 When the auction is over, the bot performs the following:
 1. **Declaration:** Posts the winner and cost in the `#auction-winners` channel.
 2. **Database Update:** If DKP is enabled, it automatically deducts the cost from the player's balance.
-3. **Dual DKP:** If enabled, **BOX/RESBOX** wins are deducted from the "Box Pool"; all others pull from the "Main Pool."
+3. **Dual DKP:** If enabled, **BOX/RESBOX** wins are deducted from the **BOX DKP Pool**; all others pull from the **MAIN DKP Pool**."
 4. **Error Logging:** Any database issues are flagged directly in the winner's post for Admin review.
 
 ![Winner Declaration](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
