@@ -15,9 +15,13 @@ When Dragon Bot first joins your server, DKP features are **disabled** by defaul
 ### 🎮 2. Configure Your Game
 Inside the Settings menu, you need to define how the bot interacts with your specific game:
 
+---
+
 > [!TIP]
 > **Only using the Auction System?**
 > If you only want to use Dragon Bot for running auctions and do not need the points/DKP management system, you only need to **Select a Game** and a **Timezone**. Leave DKP **disabled** and refer to **[Auction](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)** for creating auctions.  
+
+---
 
 * **Select a Game:** Select a game from the `Select a Game` menu drop down list.  This will create your guild database and populate it with the default classes for the game.  Dragon Bot will also automatically choose the correct auctioneer that displays item stats during auctions if available.  
 * **Custom Games:** If your game isn't listed, choose **Default**; you can manually create classes later in the Roster menu.
@@ -31,10 +35,14 @@ Once the game is configured, you need to add your members. Dragon Bot makes this
 2. Execute the `/recruit` command.
 3. The bot will scan the channel for eligible members and add everyone using their **Discord Nickname** with a default class.
 
+![Recruit Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.jpg)
+
+---
+
 > [!CAUTION]
 > Ensure everyone has their desired character name as their Discord Nickname **BEFORE** running `/recruit`.
 
-![Recruit Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.jpg)
+---
 
 ### 🛠️ 4. Fine-Tuning
 If you need to change a member's class or name after recruiting:
