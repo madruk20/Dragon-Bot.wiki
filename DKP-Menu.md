@@ -5,7 +5,7 @@ The `/dkp` command is the primary interface for players to view their standing, 
 ---
 
 ### 👤 Character Status Sheets
-By default, executing `/dkp` opens your own status sheet. You can also select any other member from the **Character Menu** to view their profile.
+By default, executing `/dkp` opens your own status sheet. You can also select any other member from the **Character Menu** to view their profile or type their name directly with the dkp command, e.g. `/dkp <character_name>`
 
 **What’s inside the Status Sheet:**
 * **DKP Overview:**
