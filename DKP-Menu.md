@@ -54,7 +54,7 @@ Once a character is selected, use the buttons to dive into their specific histor
 
 ### 👤 The Character Menu - Selecting a Character
 The **Character Menu** drop down list allows you to view every character in the roster:
-* **Character List:** Selecting a character allows you to view stats such as Events, Items, and Adjustments for that character.
+* **Character List:** Selecting a character allows you to view stats such as Events, Items, and Adjustments for that character using the corresponding buttons.
 * **Master Events:** Selecting Master Events allows you to view all recorded events.
 
 ![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_5.png)
