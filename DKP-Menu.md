@@ -67,6 +67,8 @@ The **Item Menu** drop down list allows you to view items won and the total item
 * **Sorting & Filters:** Use the **Item Filter** button to sort by:
     * `Latest Won` / `Item Type` / `Alphabetical`.
 
+---
+
 > [!TIP]
 > **Deep History Search**
 > Use the **Change Date** button to look back at specific months or years. 
