@@ -77,7 +77,7 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 
 > [!NOTE]
 > **Running without DKP:**
-> If **DKP** or **Enforce DKP Checks** is **disabled** in your **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**, the bot will <u>**not**</u> check a player's **DKP** balance during bidding. However, it will still enforce any active bid rules, such as **minimum bid**, **maximum bid**, or **minimum attendance**.
+> If **DKP** or **Enforce DKP Checks** is **disabled** in your **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**, the bot will <u>**not**</u> check a player's **DKP** balance during bidding. However, it will still enforce any active bid rules such as **minimum bid**, **maximum bid**, or **minimum attendance**.
 
 ---
 
