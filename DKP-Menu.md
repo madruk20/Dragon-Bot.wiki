@@ -22,7 +22,7 @@ By default, executing `/dkp` opens your own status sheet. You can also select an
 ---
 
 ### 📂 Navigating the Menus and Buttons
-The DKP Menu uses a navigation menu system to help you sort through large rosters and long histories. Depending on what you are viewing, use the corresponding buttons:
+The **DKP Menu** uses a navigation menu system to help you sort through large rosters and long histories. Depending on what you are viewing, use the corresponding buttons:
 
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Items, Events, Classes, Items, Roster or Adjustments**.
 * 🛡️ **◀ Class/Class ▶:** Use these to cycle through the list of **Classes**.
