@@ -84,5 +84,3 @@ These views provide "Master" data that isn't tied to a specific player:
 * **📋 Roster List:** A master list of every character.  Select from the **Class Menu**.
 * **❌ Inactive List:** A list of every inactive character.  Select from the **Class Menu**. 
 * **💰 Item Pool:** Shows a global summary of every item won and the total DKP value circulated in the guild.  Select from the **Items Menu**.
-
-![Global Records](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_10.png)
