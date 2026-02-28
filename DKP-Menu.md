@@ -75,8 +75,8 @@ The Item menu drop down list allows you to view items won and the total item poo
 ### 🌎 Global Records
 These views provide "Master" data that isn't tied to a specific player:
 
-* **📜 Master Events:** Displays the official raid record used for attendance calculations.  Select from the Character menu.
-* **📦 Roster List:** A master list of every character.  Select from the Class menu. 
-* **💰 Item Pool:** Shows a global summary of every item won and the total DKP value circulated in the guild.  Select from the Items menu.
+* **📜 Master Events:** Displays the official raid record used for attendance calculations.  Select from the **Character Menu**.
+* **📦 Roster List:** A master list of every character.  Select from the **Class Menu**. 
+* **💰 Item Pool:** Shows a global summary of every item won and the total DKP value circulated in the guild.  Select from the **Items Menu**.
 
 ![Global Records](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_10.png)
