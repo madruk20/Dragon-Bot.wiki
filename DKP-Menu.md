@@ -55,6 +55,8 @@ The **Character Menu** drop down list allows you to view every character in the 
 * **Character List:** Selecting a character allows you to view stats such as Events, Items, and Adjustments for that character.
 * **Master Events:** Selecting Master Events allows you to view all recorded events.
 
+![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_5.png)
+
 ### 📋 The Class Menu - Roster & Filtering
 The **Class Menu** drop down list allows you to view roster specific items: 
 
