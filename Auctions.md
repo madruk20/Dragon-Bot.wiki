@@ -127,6 +127,6 @@ When the auction is over, the bot performs the following:
 
 Automation is great until someone bids on the wrong item or a winner is declared in error. If you need to manually intervene after an auction has closed:
 
-* **To Remove an Item:** If an item was assigned to the wrong player, use the **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)** to delete the entry. This will automatically refund the DKP to the player.
-* **To Manually Add an Item:** If you need to award an item without running a full auction, the **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)** allows you to manually insert an item record for any player.  Alternatively, for quickly adding an item without referencing the menu you can also use the `/add item <item_name> <value> <character_name> <pool>` command.
+* **To Remove an Item:** If an item was assigned to the wrong player, use the **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)** to delete the entry. This will automatically refund the **DKP** to the player.
+* **To Add an Item:** If you need to award an item without running a full auction, the **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)** allows you to manually insert an item record for any player.  Alternatively, for quickly adding an item without referencing the menu you can also use the `/add item <item_name> <value> <character_name> <pool>` command.
 * **DKP Corrections:** For simple point adjustments unrelated to a specific item, refer to the **[Adjustments Menu](https://github.com/madruk20/Dragon-Bot/wiki/Adjustments)**.
