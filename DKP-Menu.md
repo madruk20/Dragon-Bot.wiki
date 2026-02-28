@@ -48,7 +48,7 @@ Once a character is selected, use the buttons to dive into their specific histor
 ---
 
 ### 📋 The Class Menu - Roster & Filtering
-The Class menu drop down list allows you to view roster specific items: 
+The **Class Menu** drop down list allows you to view roster specific items: 
 
 * **Roster List:** View the entire active roster in alphabetical order by default.
 * **Class Filtering:** View all members of a specific class (e.g., all Clerics).
@@ -57,7 +57,7 @@ The Class menu drop down list allows you to view roster specific items:
     * `Top DKP` / `Top Attendance` / `Date Joined` / `Name`.
 
 ### 💎 The Item Menu - Item Pool & Filtering
-The Item menu drop down list allows you to view items won and the total item pool:
+The **Item Menu** drop down list allows you to view items won and the total item pool:
 
 * **Item Pool:** View the entire item list of won items and the total DKP pool.
 * **Item Filtering:** Selecting an item from the menu drop down will display a list of auction winners.
