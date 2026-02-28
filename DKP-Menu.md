@@ -72,6 +72,8 @@ The **Item Menu** drop down list allows you to view items won and the total item
 * **Sorting & Filters:** Use the **Item Filter** button to sort by:
     * `Latest Won` / `Item Type` / `Alphabetical`.
 
+![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_3.png)
+
 ---
 
 > [!TIP]
