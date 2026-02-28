@@ -9,7 +9,7 @@ By default, executing `/dkp` opens your own status sheet. You can also select an
 
 **What’s inside the Status Sheet:**
 * **DKP Overview:**
-    * `Current`: Total spendable **DKP** (Earned, Spent, Adjustments).
+    * `Current`: Total spendable **DKP** (Earned - Spent + Adjustments).
     * `Earned`: Total **DKP** gained from event attendance.
     * `Spent`: Total **DKP** used in auctions.
     * `Adjustments`: Manual point changes (bonuses/penalties).
