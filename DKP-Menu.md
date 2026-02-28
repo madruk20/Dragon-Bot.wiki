@@ -63,8 +63,8 @@ The **Character Menu** drop down list allows you to view every character in the 
 The **Class Menu** drop down list allows you to view roster specific items: 
 
 * **Roster List:** View the entire active roster in alphabetical order by default.
-* **Class Filtering:** View all members of a specific class (e.g., all Clerics).
 * **Inactive List:** View players who have been moved to the inactive roster.
+* **Class Filtering:** View all members of a specific class (e.g., all Clerics).
 * **Sorting & Filters:** Use the **Roster Filter** button to sort by:
     * `Top DKP` / `Top Attendance` / `Date Joined` / `Name`.
 
