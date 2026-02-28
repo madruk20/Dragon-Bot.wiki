@@ -87,7 +87,7 @@ Depending on the auction type, Dragon Bot provides different feedback to ensure 
 
 * **🤫 Silent Auctions:** Because your bid is hidden from the public, the bot will send you a **Direct Message (DM)** to confirm your bid was successfully recorded.
 
-* **📢 Open Auctions:** The bot automatically filters invalid bids. It will ignore any bids that are of a **lower priority tier** or are **equal to/lower than** the current leading bid.
+* **📢 Open Auctions:** The bot automatically filters invalid bids. It will ignore any bids that are of a **lower priority tier** or are **equal to/lower than** the current leading bid.  If the bid is accepted the new highest bid, name of the bidder and bid priority will be displayed in the auction header.
 
 ---
 
