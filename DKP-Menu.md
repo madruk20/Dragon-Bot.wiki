@@ -41,7 +41,7 @@ The DKP Menu uses a navigation menu system to help you sort through large roster
 ---
 
 ### 📂 Historical Logs
-Once a character is selected, use the buttons to dive into their specific history.
+Once a character is selected, use the buttons to dive into their specific history:
 
 * **💎 Items:** A chronological list of all items won by the character and the price paid.
 * **⚖️ Adjustments:** A log of manual **DKP** changes with reasons/notes.
