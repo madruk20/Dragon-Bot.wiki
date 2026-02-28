@@ -21,14 +21,17 @@ By default, executing `/dkp` opens your own status sheet. You can also select an
 
 ---
 
-### 📂 Navigating the Menus
-The DKP Menu uses a navigation system to help you sort through large rosters and long histories. Depending on what you are viewing, use the corresponding buttons:
+### 📂 Navigating the Menus and Buttons
+The DKP Menu uses a navigation menu system to help you sort through large rosters and long histories. Depending on what you are viewing, use the corresponding buttons:
 
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Items, Events, Classes, Items, Roster or Adjustments**.
 * 🛡️ **◀ Class/Class ▶:** Use these to cycle through the list of **Classes**.
 * 💰 **◀ Item/Item ▶:** Use these to cycle through the list of **Items**.
 * 👥 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * ⚙️ **Class List/Item List:** Use these to change the menu drop down list to either **Classes** or **Items**.
+* 👤 **Character Menu**: Drop down menu list of all characters in the roster.
+* 📦 **Item Menu**: Drop down menu list of all auctioned items.
+* ⚔️ **Class Menu**: Drop down menu list of all character classes.
 
 ---
 
@@ -76,7 +79,8 @@ The **Item Menu** drop down list allows you to view items won and the total item
 These views provide "Master" data that isn't tied to a specific player:
 
 * **📜 Master Events:** Displays the official raid record used for attendance calculations.  Select from the **Character Menu**.
-* **📦 Roster List:** A master list of every character.  Select from the **Class Menu**. 
+* **📋 Roster List:** A master list of every character.  Select from the **Class Menu**.
+* **❌ Inactive List:** A list of every inactive character.  Select from the **Class Menu**. 
 * **💰 Item Pool:** Shows a global summary of every item won and the total DKP value circulated in the guild.  Select from the **Items Menu**.
 
 ![Global Records](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_10.png)
