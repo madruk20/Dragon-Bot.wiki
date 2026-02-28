@@ -64,6 +64,8 @@ The **Class Menu** drop down list allows you to view roster specific items:
 * **Sorting & Filters:** Use the **Roster Filter** button to sort by:
     * `Top DKP` / `Top Attendance` / `Date Joined` / `Name`.
 
+![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_4.png)
+
 ### 💎 The Item Menu - Item Pool & Filtering
 The **Item Menu** drop down list allows you to view items won and the total item pool:
 
