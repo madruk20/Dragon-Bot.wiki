@@ -8,14 +8,15 @@ The `/dkp` command is the primary interface for players to view their standing, 
 By default, executing `/dkp` opens your own status sheet. You can also select any other member from the **Character Menu** to view their profile or type their name directly with the dkp command, e.g. `/dkp <character_name>`
 
 **What’s inside the Status Sheet:**
-* **DKP Overview:**
-    * `Current`: Total spendable **DKP** (Earned - Spent + Adjustments).
-    * `Earned`: Total **DKP** gained from event attendance.
-    * `Spent`: Total **DKP** used in auctions.
-    * `Adjustments`: Manual point changes (bonuses/penalties).
-* **Attendance:** Rolling calculations for **30, 60, and 90-day** periods, plus lifetime stats.
-* **History:** Quick view of the `Last Item` obtained and `Last Event` attended.
-* **Metadata:** Join date, active status, and Dual-DKP (Box) settings.
+* `Name`: Character Discord Nickname (Discord Name)
+* `Class`: Character Class
+* `Current`: Total spendable **DKP** (Earned - Spent + Adjustments).
+* `Earned`: Total **DKP** gained from event attendance.
+* `Spent`: Total **DKP** used in auctions.
+* `Adjustments`: Manual point changes (bonuses/penalties).
+* `Attendance`: Rolling calculations for **30, 60, and 90-day** periods, plus lifetime stats.
+* `History`: Quick view of the `Last Item` obtained and `Last Event` attended.
+* `Metadata`: Join date, active status, and Dual-DKP (Box) settings.
 
 ![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_2.png)
 
