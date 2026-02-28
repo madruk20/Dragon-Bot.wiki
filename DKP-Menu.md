@@ -21,8 +21,22 @@ By default, executing `/dkp` opens your own status sheet. You can also select an
 
 ---
 
+### 📂 Navigating the Menus
+The DKP Menu uses a navigation system to help you sort through large rosters and long histories. Depending on what you are viewing, use the corresponding buttons:
+
+* 📄 **List (Next/Prev):** Use these to flip through multiple pages of **Items, Events, Classes, Items, Roster or Adjustments**.
+* 🛡️ **Class/Item (Next/Prev):** Use these to cycle through the alphabetical list of **Classes** or **Items**.
+* 👥 **Name (Next/Prev):** Use these to cycle through the alphabetical list of Characters.
+
+---
+
+> [!TIP]
+> **Stuck on Page 1?** > If a button is disabled (greyed out), it means there are no further pages or entries in that specific direction.
+
+---
+
 ### 📂 Historical Logs
-Once a character is selected, use the buttons to dive into their specific history. Use the ⬅️ **Previous** and **Next** ➡️ buttons to navigate through multiple pages.
+Once a character is selected, use the buttons to dive into their specific history.
 
 * **💎 Items:** A chronological list of all items won by the character and the price paid.
 * **⚖️ Adjustments:** A log of manual **DKP** changes with reasons/notes.
@@ -31,13 +45,22 @@ Once a character is selected, use the buttons to dive into their specific histor
 
 ---
 
-### 📋 Roster & Filtering
-The **Class List** and **Roster List** options allow you to view the guild at scale. 
+### 📋 The Class Menu - Roster & Filtering
+The Class menu drop down list allows you to view roster specific items: 
 
+* **Roster List:** View the entire active roster in alphabetical order by default.
 * **Class Filtering:** View all members of a specific class (e.g., all Clerics).
 * **Inactive List:** View players who have been moved to the inactive roster.
 * **Sorting & Filters:** Use the **Roster Filter** button to sort by:
     * `Top DKP` / `Top Attendance` / `Date Joined` / `Name`.
+
+### 💎 The Item Menu - Item Pool & Filtering
+The Item menu drop down list allows you to view items won and the total item pool:
+
+* **Item Pool:** View the entire item list of won items and the total DKP pool.
+* **Item Filtering:** Selecting an item from the menu drop down will display a list of auction winners.
+* **Sorting & Filters:** Use the **Item Filter** button to sort by:
+    * `Latest Won` / `Item Type` / `Alphabetical`.
 
 > [!TIP]
 > **Deep History Search**
