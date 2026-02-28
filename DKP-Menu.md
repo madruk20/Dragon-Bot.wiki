@@ -27,9 +27,9 @@ The DKP Menu uses a navigation menu system to help you sort through large roster
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Items, Events, Classes, Items, Roster or Adjustments**.
 * 🛡️ **◀ Class/Class ▶:** Use these to cycle through the list of **Classes**.
 * 💰 **◀ Item/Item ▶:** Use these to cycle through the list of **Items**.
-* 👥 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
+* 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * ⚙️ **Class List/Item List:** Use these to change the menu drop down list to either **Classes** or **Items**.
-* 👤 **Character Menu**: Drop down menu list of all characters in the roster.
+* 👥 **Character Menu**: Drop down menu list of all characters in the roster.
 * 📦 **Item Menu**: Drop down menu list of all auctioned items.
 * ⚔️ **Class Menu**: Drop down menu list of all character classes.
 
