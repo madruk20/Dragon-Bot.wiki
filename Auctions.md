@@ -6,7 +6,7 @@ Dragon Bot eliminates manual loot tracking by automating the entire auction proc
 
 ### ⚖️ Supported Auction Types
 
-Dragon Bot offers two distinct auction modes to fit your guild's loot policy:
+Dragon Bot offers two distinct auction modes:
 
 * **🤫 Silent Auctions:** Bids are hidden until the timer expires. Players are allowed only **one bid per item**, and the winner is declared only after the auction ends. This mode is ideal for blind-bid systems.
 
