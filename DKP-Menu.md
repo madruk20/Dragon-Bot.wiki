@@ -52,7 +52,7 @@ Once a character is selected, use the buttons to dive into their specific histor
 
 ---
 
-### 👤 The Character Menu - Character Management
+### 👤 The Character Menu - Selecting a Character
 The **Character Menu** drop down list allows you to view every character in the roster:
 * **Character List:** Selecting a character allows you to view stats such as Events, Items, and Adjustments for that character.
 * **Master Events:** Selecting Master Events allows you to view all recorded events.
