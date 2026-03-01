@@ -71,7 +71,7 @@ Clicking the **Place Bid** button brings up a bid window where the bidder can pl
 * **Shorthand:** Use `k` and `m` (e.g., `1.5k` for 1500, `1m` for 1,000,000).
 * **Notifications:** If any auction modifications exist such as **minimum bid**, **maximum bid** or **attendance**, Dragon Bot will notify the bidder via **DM** _once_ if they violate these rules.  These bid rules are displayed at the bottom of the `auction embed`. Any bids placed violating bid rules will be rejected.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png) 
 
 ---
 
@@ -104,7 +104,7 @@ During the auction, Dragon Bot displays the time left and will give the followin
 * **Yellow Alert:** A ⚠️ emoji appears by the channel name when **< 30s** remain for an auction.
 * **Anti-Sniping:** In 📢 **Open Auctions**, any bid placed in the final **15 seconds** extends the timer by another **30 seconds**. This continues until bidding stops.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_3.png) 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_4.png) 
 
 ---
 
@@ -119,7 +119,7 @@ When the auction is over, the bot performs the following:
 
 ![Winner Declaration](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_6.png) 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png) 
 
 ---
 
