@@ -2,6 +2,8 @@
 
 The Settings Menu is the central hub for configuring how Dragon Bot operates. Access this menu by typing `/config` and selecting the **Settings** tab.
 
+![Initial Setup](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.png)
+
 ---
 
 ### 🌐 Global Setup
