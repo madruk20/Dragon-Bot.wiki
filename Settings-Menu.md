@@ -51,4 +51,4 @@ for more information.
 
 ### 🗄️ System & Navigation
 * **Database Size:** Displays your current usage. The limit is **10MB**, which is more than enough for years of standard guild data.
-* **Quick Tabs:** Use the buttons at the bottom to jump directly to the **Adjusts**, **Items**, **Events**, or **Roster** admin panels.
+* **Quick Tabs:** Use the **Adjusts**, **Items**, **Events**, or **Roster** buttons to navigate to their admin panels.
