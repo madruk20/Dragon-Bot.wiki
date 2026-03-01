@@ -20,7 +20,7 @@ Open and Silent auctions follow different rules for certain features:
 | :--- | :--- | :--- |
 | **Visibility** | Real-time updates in the auction header. | Displays `?????` in the auction header until the auction is ended. |
 | **Cancel Bid** | Not available. | Available via **Cancel Bid** button.  Only one bid allowed per auction. |
-| **Winner Pays** | The current **highest bid**. | **Second highest bid + 1**, or **1** if there is only one bidder (can be changed in settings with minimum bid). |
+| **Winner Pays** | The **highest bid**. | **Second highest bid + 1**, or **1** if there is only one bidder (can be changed in settings with minimum bid). |
 | **Tie-Breakers** | N/A (Last bidder wins). | Automatic **1-1000 random roll** between duplicate bidders. Winner pays the **highest bid**. |
 
 ---
