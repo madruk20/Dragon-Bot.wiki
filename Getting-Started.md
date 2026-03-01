@@ -10,7 +10,9 @@ When Dragon Bot first joins your server, DKP features are **disabled** by defaul
 1. Type `/config` in any text channel.
 2. Select the 💻 **Settings** menu from the dropdown.
 
-![Initial Setup](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_1.jpg)
+![Initial Setup](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_1.png)
+
+![Initial Setup](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.png)
 
 ### 🎮 2. Configure Your Game
 Inside the Settings menu, you need to define how the bot interacts with your specific game:
@@ -28,6 +30,8 @@ Inside the Settings menu, you need to define how the bot interacts with your spe
 * **Timezone:** Select a timezone from the `Select a Time Zone` dropdown. All auction and event timestamps will sync to this setting.
 * **Enable DKP:** Once your auction rules (min/max/inc bids, attendance) are set, click the **Enable DKP** button to activate the bot's core features.  Refer to the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)** for more in depth information.
 
+![Initial Setup](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_3.png)
+
 ### 👥 3. Create Your Roster
 Once the game is configured, you need to add your members. Dragon Bot makes this easy by pulling from voice channels.
 
@@ -35,7 +39,9 @@ Once the game is configured, you need to add your members. Dragon Bot makes this
 2. Execute the `/recruit` command.
 3. The bot will scan the channel for eligible members and add everyone using their **Discord Nickname** with a default class.
 
-![Recruit Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/getting_started_2.jpg)
+![Recruit Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/recruit_1.png)
+
+![Recruit Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/recruit_2.png)
 
 ---
 
