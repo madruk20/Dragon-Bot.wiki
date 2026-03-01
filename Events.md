@@ -28,7 +28,7 @@ Sometimes a player misses the "tick" because they were zoning, or you are runnin
 ` /add event <event_id> `
 
 * **Why use this?** This adds the player to the specific event record without creating a duplicate "Master Event," keeping your attendance percentages accurate.
-* **Finding the ID:** The **Event ID** is found in the initial confirmation message or can be looked up in the **Events Menu**.
+* **Finding the ID:** The **Event ID** is found in the initial confirmation message or can be looked up in the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events)**.
 
 ---
 
