@@ -8,10 +8,10 @@ The `/event` system is used to award DKP "ticks" to all eligible members current
 To award DKP to everyone in your current Voice Channel:
 ` /event <event_name> <dkp_value> `
 
-* **Voice Requirement:** You **must** be in a Voice Channel to execute this command. 
+* **Voice Requirement:** You **must** be in a **Voice Channel** to execute this command. 
 * **Eligibility:** Only members already in the **Roster** will receive credit. Inactive members or guests will be ignored.
 * **Confirmation:** Dragon Bot will post a confirmation window listing every member who successfully received credit.
-* **Create Record:** Dragon Bot creates a Master Event record and adds all eligible members to the Event.
+* **Create Record:** Dragon Bot creates a **Master Event** record and adds all eligible members to the event.
 
 ![Event Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_2.png)
 
@@ -27,7 +27,7 @@ Sometimes a player misses the "tick" because they were zoning, or you are runnin
 
 ` /add event <event_id> `
 
-* **Why use this?** This adds the player to the specific event record without creating a duplicate "Master Event," keeping your attendance percentages accurate.
+* **Why use this?** This adds the player to the specific event record without creating a duplicate **Master Event**, keeping your attendance percentages accurate.
 * **Finding the ID:** The **Event ID** is found in the initial confirmation message or can be looked up in the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events)**.
 
 ---
