@@ -35,7 +35,7 @@ Sometimes a player misses the "tick" because they were afk, or you are running s
 ### 🛠️ Advanced Event Management
 If you need to do more than just add a player, navigate to `/config` ➡️ **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events)**.
 
-From the Events Menu, you can:
+From the **Events Menu**, you can:
 * **✏️ Delete Event:** Delete a past event.
 * **❌ Remove Player:** Delete a player from an event.
 * **✅ Add Player:** Add a player to an event.
