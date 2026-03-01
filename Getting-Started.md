@@ -58,4 +58,4 @@ If you need to change a member's class or name after recruiting:
 
 **Next Steps:**
 * 💰 Learn how to run your first **[Auction](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)**.
-* 📅 Schedule your first **[Event](https://github.com/madruk20/Dragon-Bot/wiki/Events)**.
+* 📅 Create your first **[Event](https://github.com/madruk20/Dragon-Bot/wiki/Events)**.
