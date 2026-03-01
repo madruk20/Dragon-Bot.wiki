@@ -23,7 +23,7 @@ To award DKP to everyone in your current Voice Channel:
 ---
 
 ### ➕ Adding Individual Players
-Sometimes a player misses the "tick" because they were zoning, or you are running split raids in separate channels. Use the following command to add a single player to an *existing* event:
+Sometimes a player misses the "tick" because they were afk, or you are running split raids in separate channels. Use the following command in a **Voice Channel** to add a single player or group to an *existing* event:
 
 ` /add event <event_id> `
 
