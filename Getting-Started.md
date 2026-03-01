@@ -21,7 +21,7 @@ Inside the Settings menu, you need to define how the bot interacts with your spe
 
 > [!TIP]
 > **Only using the Auction System?**
-> If you only want to use Dragon Bot for running auctions and do not need the points/DKP management system, you only need to **Select a Game** and a **Timezone**. Leave DKP **disabled** and refer to **[Auction](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)** for creating auctions.  
+> If you only want to use Dragon Bot for running auctions and do not need the points/DKP management system, you only need to **Select a Game** and a **Timezone**. Leave DKP **disabled** and refer to **[Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Auctions)** for creating auctions.  
 
 ---
 
