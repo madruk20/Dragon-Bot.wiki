@@ -21,11 +21,11 @@ These settings define your environment and the core "mode" of the bot.
 ### ⚖️ Auction & Bidding Logic
 Define how your loot council or bidding system functions.
 
-* **Auction Type:** Toggle between **Silent** (Secret bids; winner pays 2nd price + 1) or **Open** (Public bidding; winner pays top price).
-* **Auctioneer Type:** Manually change which game database the bot uses for item tooltips without changing your DKP database.
+* **Auction Type:** Toggle between **Silent** (Blind bidding; winner pays second highest bid + 1) or **Open** (Public bidding; winner pays top price).
+* **Auctioneer Type:** Manually change which game database the bot uses for item tooltips.
 * **Enforce DKP Checks:** * When **ON**, the bot will block players from bidding more than they currently own.
     * When **OFF**, players can bid any amount regardless of their balance.
-* **Dual DKP:** Enable this to create and track a secondary **BOX** point pool alongside the **MAIN** pool for all members.  Dragon Bot will deduct from this pool for **BOX** and **RESBOX** priority auction winners.  You can manually disabled member **BOX** pools in the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
+* **Dual DKP:** Enable this to create and track a secondary **BOX** point pool alongside the **MAIN** pool for all members.  Dragon Bot will deduct from this pool for **BOX** and **RESBOX** priority auction winners.  You can manually disable member **BOX** pools in the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
 
 ---
 
@@ -34,9 +34,9 @@ Click the **Auction Options** button to fine-tune your bidding restrictions.
 
 | Option | Function |
 | :--- | :--- |
-| **Minimum Bid** | Sets the starting floor (e.g., items start at 10 DKP). |
-| **Maximum Bid** | Sets a hard ceiling (e.g., no item can cost more than 100). |
-| **Incremental Bid** | (Open Only) Players must outbid the lead by at least this much. |
+| **Minimum Bid** | Sets the starting floor (e.g., items start at 3 DKP). |
+| **Maximum Bid** | Sets a hard ceiling (e.g., no item can cost more than 25 DKP). |
+| **Incremental Bid** | (Open Auctions Only) Players must outbid the lead by at least this much. |
 | **Min. Attendance** | Blocks bidders who fall below your guild's attendance % requirement. |
 
 ---
@@ -45,7 +45,8 @@ Click the **Auction Options** button to fine-tune your bidding restrictions.
 When **GDKP** is selected in the Game Menu, the bot shifts into "Gold DKP" mode:
 * **Silent Auction Logic:** Unlike standard DKP, silent GDKP winners pay their **FULL** bid amount.
 * **Pool Tracking:** Members can use `/pool` to see the total gold accumulated for the raid split.
-
+* **Separate Database:** GDKP uses its own database for auctions and item tracking.  Refer to **[GDKP](https://github.com/madruk20/Dragon-Bot/wiki/GDKP)**
+for more information.
 ---
 
 ### 🗄️ System & Navigation
