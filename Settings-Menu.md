@@ -14,7 +14,7 @@ These settings define your environment and the core "mode" of the bot.
 * **Select an Auctioneer:** Select the game item tooltips to be displayed during auctions. 
 * **Select a Time Zone:** All auction and event timestamps will sync to this selection.
 * **Enable/Disable DKP:** * **Enabled ✅:** The bot handles the full lifecycle (auctions ➡️ database entry ➡️ balance deduction).
-    * **Disabled ❌:** The bot acts as an auction timer only.
+    * **Disabled ❌:** The bot assumes you are only going to use it for auctions.
 
 ---
 
