@@ -119,7 +119,7 @@ When the auction is over, the bot performs the following:
 
 ![Winner Declaration](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png)
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_5.png) 
+![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/auction_6.png) 
 
 ---
 
