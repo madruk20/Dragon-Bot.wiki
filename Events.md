@@ -33,7 +33,7 @@ Sometimes a player misses the "tick" because they were zoning, or you are runnin
 ---
 
 ### 🛠️ Advanced Event Management
-If you need to do more than just add a player, navigate to `/config` ➡️ **Events Menu**.
+If you need to do more than just add a player, navigate to `/config` ➡️ **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events)**.
 
 From the Events Menu, you can:
 * **✏️ Delete Event:** Delete a past event.
