@@ -45,7 +45,7 @@ From the Events Menu, you can:
 
 > [!TIP]
 > **Dual DKP Note**
-> If **Dual DKP** is enabled in your settings, running a single `/event` command will automatically award the DKP value to **both** the Main and Box DKP pools for all eligible characters.
+> If **Dual DKP** is enabled in your settings, running a single `/event` command will automatically award the DKP value to **both** the **MAIN** and **BOX** DKP pools for all eligible characters.
 
 ---
 
