@@ -14,7 +14,6 @@ These settings define your environment and the core "mode" of the bot.
 * **Select a Time Zone:** All auction and event timestamps will sync to this selection.
 * **Enable/Disable DKP:** * **Enabled ✅:** The bot handles the full lifecycle (auctions ➡️ database entry ➡️ balance deduction).
     * **Disabled ❌:** The bot acts as an auction timer only.
-* **Admin Role:** By default, only the **Server Owner** can run admin commands. Paste a **Role ID** here to grant another role full access to the bot.
 
 ---
 
@@ -30,7 +29,7 @@ Define how your loot council or bidding system functions.
 ---
 
 ### 📏 Auction Rules & Options
-Click the **Auction Options** button to fine-tune your bidding restrictions.
+Click the **Auction Options** button to fine-tune your bidding restrictions and grant permissions.
 
 | Option | Function |
 | :--- | :--- |
@@ -38,6 +37,7 @@ Click the **Auction Options** button to fine-tune your bidding restrictions.
 | **Maximum Bid** | Sets a hard ceiling (e.g., no item can cost more than 25 DKP). |
 | **Incremental Bid** | (Open Auctions Only) Players must outbid the lead by at least this much. |
 | **Min. Attendance** | Blocks bidders who fall below your guild's attendance % requirement. |
+| **Admin Role** | Paste a **Role ID** here to grant another role full access to the bot. |
 
 ---
 
