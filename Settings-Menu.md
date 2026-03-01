@@ -50,6 +50,7 @@ for more information.
 ---
 
 ### 🗄️ System & Navigation
+* **Quick Tabs:** Use the **Adjusts**, **Items**, **Events**, or **Roster** buttons to navigate to their admin panels.
 * **Database Size:** Displays your current usage. The limit is **10MB**, which is more than enough for years of standard guild data.
 * **Time Zone:** Displays the current time zone set.
-* **Quick Tabs:** Use the **Adjusts**, **Items**, **Events**, or **Roster** buttons to navigate to their admin panels.
+* **Admin Role:** Displays the name of the role granted admin permissions.
