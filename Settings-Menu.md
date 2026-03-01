@@ -29,7 +29,7 @@ Define how your loot council or bidding system functions.
 ---
 
 > [!CAUTION]
-> Once Dual DKP is enabled, Dragon Bot will deduct ANY items labelled as BOX or RESBOX from the players secondary BOX DKP pool.  It is advised to decide whether you want a secondary pool **BEFORE** you start running events and auctions. 
+> Once **Dual DKP** is enabled, Dragon Bot will deduct ANY items labelled as **BOX** or **RESBOX** from the players secondary **BOX DKP** pool.  It is advised to decide whether you want a secondary pool **BEFORE** you start running events and auctions. 
 
 ---
 
