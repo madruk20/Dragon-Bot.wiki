@@ -15,6 +15,8 @@ To award DKP to everyone in your current Voice Channel:
 
 ![Event Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_1.png)
 
+![Event Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_2.png)
+
 ---
 
 >[!TIP]
