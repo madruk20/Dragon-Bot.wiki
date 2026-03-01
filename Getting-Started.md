@@ -26,7 +26,7 @@ Inside the Settings menu, you need to define how the bot interacts with your spe
 ---
 
 * **Select a Game:** Select a game from the `Select a Game` menu drop down list.  This will create your guild database and populate it with the default classes for the game.  Dragon Bot will also automatically choose the correct auctioneer that displays item stats during auctions if available.  
-* **Custom Games:** If your game isn't listed, choose **Default**; you can manually create classes later in the Roster menu.
+* **Custom Games:** If your game isn't listed, choose **Default**; you can manually create classes later in the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
 * **Timezone:** Select a timezone from the `Select a Time Zone` dropdown. All auction and event timestamps will sync to this setting.
 * **Enable DKP:** Once your auction rules (min/max/inc bids, attendance) are set, click the **Enable DKP** button to activate the bot's core features.  Refer to the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)** for more in depth information.
 
