@@ -23,7 +23,7 @@ Define how your loot council or bidding system functions.
 * **Auctioneer Type:** Manually change which game database the bot uses for item tooltips without changing your DKP database.
 * **Enforce DKP Checks:** * When **ON**, the bot will block players from bidding more than they currently own.
     * When **OFF**, players can bid any amount regardless of their balance.
-* **Dual DKP:** Enable this to create and track a secondary BOX point pool alongside the MAIN pool for all members.  Dragon Bot will deduct from this pool for BOX and RESBOX priority auction winners.  You can manually disabled member BOX pools in the Roster Menu.
+* **Dual DKP:** Enable this to create and track a secondary **BOX** point pool alongside the **MAIN** pool for all members.  Dragon Bot will deduct from this pool for **BOX** and **RESBOX** priority auction winners.  You can manually disabled member **BOX** pools in the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
 
 ---
 
