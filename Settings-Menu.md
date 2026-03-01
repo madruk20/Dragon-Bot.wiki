@@ -48,7 +48,7 @@ Click the **Auction Options** button to fine-tune your bidding restrictions and 
 ---
 
 ### 💰 GDKP Mode
-When **GDKP** is selected in the Game Menu, the bot shifts into "Gold DKP" mode:
+When **GDKP** is selected in the **Game Menu**, the bot shifts into "Gold DKP" mode:
 * **Silent Auction Logic:** Unlike standard DKP, silent GDKP winners pay their **FULL** bid amount.
 * **Pool Tracking:** Members can use `/pool` to see the total gold accumulated for the raid split.
 * **Separate Database:** GDKP uses its own database for auctions and item tracking.  Refer to **[GDKP](https://github.com/madruk20/Dragon-Bot/wiki/GDKP)**
