@@ -13,7 +13,7 @@ To award DKP to everyone in your current Voice Channel:
 * **Confirmation:** Dragon Bot will post a confirmation window listing every member who successfully received credit.
 * **Create Record:** Dragon Bot creates a **Master Event** record and adds all eligible members to the event.
 
-![Event Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_2.png)
+![Event Confirmation](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_1.png)
 
 ---
 
