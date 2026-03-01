@@ -1,6 +1,6 @@
 # 📅 Managing Events & Attendance
 
-The `/event` system is used to award DKP "ticks" to all eligible members currently in your voice channel. This also serves as the primary data source for calculating attendance percentages.  Dragon Bot uses the Master Event record against a players Event record to calculate attendance.
+The `/event` command is used to award DKP "ticks" to all eligible members currently in your voice channel. This also serves as the primary data source for calculating attendance percentages.  Dragon Bot uses the Master Event record against a players Event record to calculate attendance.
 
 ---
 
