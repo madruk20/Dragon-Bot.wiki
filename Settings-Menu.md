@@ -21,10 +21,15 @@ These settings define your environment and the core "mode" of the bot.
 Define how your loot council or bidding system functions.
 
 * **Auction Type:** Toggle between **Silent** (Blind bidding; winner pays second highest bid + 1) or **Open** (Public bidding; winner pays top price).
-* **Auctioneer Type:** Manually change which game database the bot uses for item tooltips.
+* **Auctioneer Type/Game Type:** Toggle between the Game and Auctioneer menu drop down list.  By default this button is disabled if the current game selected has an auctioneer associated with it.
 * **Enforce DKP Checks:** * When **ON**, the bot will block players from bidding more than they currently own.
     * When **OFF**, players can bid any amount regardless of their balance.
 * **Dual DKP:** Enable this to create and track a secondary **BOX** point pool alongside the **MAIN** pool for all members.  Dragon Bot will deduct from this pool for **BOX** and **RESBOX** priority auction winners.  You can manually disable member **BOX** pools in the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
+
+---
+
+> [!CAUTION]
+> Once Dual DKP is enabled, Dragon Bot will deduct ANY items labelled as BOX or RESBOX from the players secondary BOX DKP pool.  It is advised to decide whether you want a secondary pool **BEFORE** you start running events and auctions. 
 
 ---
 
