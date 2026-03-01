@@ -29,7 +29,7 @@ Sometimes a player misses the "tick" because they were afk, or you are running s
 
 ` /add event <event_id> `
 
-* **Why use this?** This adds the player to the specific event record without creating a duplicate **Master Event**, keeping your attendance percentages accurate.
+* **Why use this?** This adds the player to the specific event record without creating a duplicate **Master Event**, keeping your attendance percentages accurate.  Dragon Bot will ignore players that already have the event or are not in the roster.
 * **Finding the ID:** The **Event ID** is found in the initial confirmation message or can be looked up in the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events)**.
 
 ---
