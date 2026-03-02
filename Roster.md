@@ -50,4 +50,4 @@ Use these tools to define your raid class composition.
 | **MLE** | Melee | **RNG** | Ranged |
 * **❌ Delete Character Class:** Removes a class from the **Class Menu** list.
     * *Requirement:* You cannot delete a class if it is currently assigned to any player in the roster.  Dragon Bot keeps the **Warrior** class as a default class and cannot be deleted.
-* **🔄 Change Character Class:** To reassign a player, select their **Name**, select the new **Class**, and click **Change Class**.
+* **🔄 Change Character Class:** To reassign a player class, select their **Name**, select the new **Class**, and click **Change Class**.
