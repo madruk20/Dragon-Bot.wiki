@@ -10,12 +10,24 @@ The Adjustments Menu is used to manually modify DKP balances. This is typically 
 
 ---
 
-### 👤 Individual Adjustments
-Select a character from the dropdown to view their specific history of bonuses and penalties.
+### 📋 Viewing & Navigation
+* ⚖️ **Adjusts:** Select to navigate to the **[Adjustments Menu](https://github.com/madruk20/Dragon-Bot/wiki/Adjustments)**.
+* 💰 **Items:** Select to navigate to the **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)**.
+* 📝 **Events:** Select to navigate to the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)**.
+* 👥 **Roster:** Select to navigate to the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
+* 🛠️ **Config:** Select to navigate to the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
+* 📜 **◀ Adjust/Adjust ▶:** With a character selected, use these to flip through the list of adjustments.
+* 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
+* 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Master Adjustments**.
+* ⚔️ **Adjustment Menu:** Drop down menu list of all character adjustments.
+* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
+* **📜 Master Adjustments:** Displays all adjustments in the master record.  Select from the **Character Menu**.
+
+---
 
 #### **➕ Adding an Adjustment**
-1. Select a character and click **Add Adjust**.
-2. Enter the **Name** (max 15 characters) and the **Value** (integers or percentages).
+1. Select a character from the **Characters Menu** and click **Add Adjust**.
+2. Enter the **Description** (max 15 characters) and the **Value** (integers or percentages).
 3. Specify the **Adjust Type** to target specific DKP pools:
     * **Leave Blank:** Applies to the **MAIN** DKP pool only.
     * **Type `BOX`:** Applies to the **BOX** (Alt) DKP pool only.
@@ -28,7 +40,7 @@ Select a character from the dropdown to view their specific history of bonuses a
 > * *Note:* Percentages are **always** treated as a reduction (Decay) and are rounded up.
 
 #### **🗑️ Deleting an Adjustment**
-1. Select the character and locate the specific adjustment in the list.
+1. Select the character from the **Character Menu** and locate the specific adjustment in the list.
 2. Click **Delete Adjust** to remove the entry and revert the DKP change.
 
 ---
@@ -47,17 +59,3 @@ Use the **Change Date** button to audit older adjustment cycles:
 
 * **Reset:** Set Month/Day to `0` to return to the current view.
 * **Monthly/Yearly Audit:** Filter by specific dates to review historical DKP movement.
-
----
-
-### 🔄 Admin Navigation
-Quickly jump to other management panels using the tabs at the bottom:
-* **Items** — Loot history and manual awards.
-* **Events** — Raid attendance records.
-* **Roster** — Character and class management.
-* **Config** — Main bot settings.
-
----
-
-### 🔗 Quick Navigation
-[🏠 Wiki Home](https://github.com/madruk20/Dragon-Bot/wiki/Home) | [📊 DKP Menu](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu) | [⚙️ Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)
