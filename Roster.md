@@ -49,7 +49,7 @@ toggling active status, toggle box status or delete the entire roster.
 
 ---
 
-### 🏷️ Class Configuration
+### ⚔️ Class Configuration
 Use these tools to define your roster class composition.
 
 * **➕ Add Character Class:** Create a custom class (max 15 letters).
