@@ -23,6 +23,7 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 * 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their status sheet.
 * **📜 Master Events:** Displays the official raid record used for attendance calculations.  Select from the **Character Menu**.
 
+---
 
 ### 👤 Individual Attendance (Character Events)
 By default, this menu shows **Attended Events**. Select a character to view their history, organized by the latest date.
