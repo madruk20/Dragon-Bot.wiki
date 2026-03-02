@@ -1,4 +1,4 @@
-# 💰 Items Menu
+# 💰 Items Admin Menu
 
 The Items Menu allows administrators to manually award loot, delete incorrect entries, and review a character's historical winnings. Access this menu via `/config` ➡️ **Items**.
 
