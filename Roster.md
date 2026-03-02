@@ -19,7 +19,8 @@ The Roster Menu is where you manage individual player records, character classes
 * 🛡️ **◀ Class/Class ▶:** Use these to cycle through the list of **Classes**.
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their status sheet.
-* ⚔️ **Class Menu**: Drop down menu list of all character classes.  Select a class and click **View List** to display a list of characters with the class.
+* ⚔️ **Class Menu**: Drop down menu list of all character classes.
+* ⚙️ **View List**: With a class selected, click this button to view a list of characters with the class.
 
 ---
 
