@@ -24,7 +24,7 @@ Use these options to keep your guild list up to date as members join, leave, or 
 
 * **✏️ Change Character Name:** Select a member and click **Change Name**. 
     * *Note:* Names are limited to 15 characters and must be letters only.
-    * *Identity Security:* To prevent confusion, the player's **real Discord name** is always displayed in parentheses next to their character name on the status sheet (visible via `/dkp`).
+    * *Identity Security:* To prevent confusion, the player's **real Discord name** is always displayed in parentheses next to their character name on the status sheet.
 * **🛡️ Toggle Active Status:** Click **Toggle Active** to move a player in or out of the active raiding pool. 
     * *Important:* Inactive characters **cannot** bid on items or earn DKP from events.
 * **📦 Toggle Box (Dual DKP):** Enables or disables the secondary DKP pool for alt/box characters.
