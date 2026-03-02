@@ -36,3 +36,8 @@ If your game uses custom roles or you are using **Default Mode**, use these tool
 * **📜 Roster List:** Generates a list of all active characters sorted by name. 
     * *Tip:* You can also filter this list by specific classes or view only **Inactive** members via the class dropdown.
 * **🔙 Admin Panel:** Click this to return to the main `/config` settings menu.
+* **📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Classes or Roster**.
+* **🛡️ **◀ Class/Class ▶:** Use these to cycle through the list of **Classes**.
+* **👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
+* **👥 **Character Menu**: Drop down menu list of all characters in the roster.
+* **⚔️ **Class Menu**: Drop down menu list of all character classes.
