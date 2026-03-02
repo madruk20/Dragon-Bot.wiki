@@ -1,6 +1,6 @@
 # ⚖️ Adjustments Menu
 
-The Adjustments Menu is used to manually modify DKP balances. This is typically used for sign-on bonuses, penalties, or "DKP Decay" to control inflation. Access this panel via `/config` ➡️ **Adjusts**.
+The Adjustments Menu is used to manually modify DKP balances. This is typically used for sign-on bonuses, penalties, or "DKP Decay" to control inflation. Access this panel via `/config` ➡️ **Adjustments**.
 
 ---
 
