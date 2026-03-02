@@ -27,8 +27,8 @@ Use these options to keep your guild list up to date as members join, leave, or 
     * *Important:* Inactive characters **cannot** bid on items or earn DKP from events.
 * **📦 Toggle Box (Dual DKP):** Enables or disables the secondary DKP pool for alt/box characters.
 * **🗑️ Delete Character:** Removes a selected player from the database. 
-* **👥 All Characters:** Selecting this from the **Character Menu** allows you to do certain action to every character in the roster such as
-toggling active status or toggle box status.  This also allows you to clear the entire roster.
+* **👥 All Characters:** Selecting this from the **Character Menu** allows you to do certain actions to every character in the roster such as
+toggling active status, toggle box status or delete the entire roster.
 
 > [!CAUTION]
 > **Wiping the Database**
