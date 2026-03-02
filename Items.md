@@ -17,7 +17,7 @@ The Items Menu allows administrators to manually award loot, delete incorrect en
 * 📄 **◀ Item/Item ▶:** With a character selected, use these to flip through the list of **Items** won.
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * ⚔️ **Item Menu:** Drop down menu list of all character items.
-* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their status sheet.
+* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
 
 
 ### 📦 Managing Character Items
