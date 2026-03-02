@@ -45,6 +45,16 @@ The **DKP Menu** uses a navigation menu system to help you sort through large ro
 
 ---
 
+### 🌎 Global Records
+These views provide "Master" data that isn't tied to a specific player:
+
+* **📜 Master Events:** Displays the official raid record used for attendance calculations.  Select from the **Character Menu**.
+* **📋 Roster List:** A master list of every character.  Select from the **Class Menu**.
+* **👻 Inactive List:** A list of every inactive character.  Select from the **Class Menu**. 
+* **💰 Item Pool:** Shows a global summary of every item won and the total DKP value circulated in the guild.  Select from the **Items Menu**.
+
+---
+
 ### 📂 Historical Logs
 Once a character is selected, use the buttons to dive into their specific history:
 
@@ -93,11 +103,3 @@ The **Item Menu** drop down list allows you to view items won and the total item
 > * Select just a **Year** to see the latest results for that entire year.
 
 ---
-
-### 🌎 Global Records
-These views provide "Master" data that isn't tied to a specific player:
-
-* **📜 Master Events:** Displays the official raid record used for attendance calculations.  Select from the **Character Menu**.
-* **📋 Roster List:** A master list of every character.  Select from the **Class Menu**.
-* **👻 Inactive List:** A list of every inactive character.  Select from the **Class Menu**. 
-* **💰 Item Pool:** Shows a global summary of every item won and the total DKP value circulated in the guild.  Select from the **Items Menu**.
