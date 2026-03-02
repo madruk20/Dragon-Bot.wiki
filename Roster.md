@@ -1,73 +1,43 @@
-# Command
+# 👥 Roster Menu
 
-`/config > roster tab`
+The Roster Menu is where you manage individual player records, character classes, and active statuses. Access this by typing `/config` and selecting the **Roster** tab.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_1.png)
+---
 
-The roster menu allows you to change the following options:
+### 👤 Member Management
+Use these options to keep your guild list up to date as members join, leave, or change names.
 
-- Change Character Name
-- Delete Character
-- Add Character Class
-- Delete Character Class
-- Change Character Class
-- Toggle Character Box
-- Toggle Character Active
-- Roster List
-- Browse other Admin Menus
+* **✏️ Change Character Name:** Select a member and click **Change Name**. 
+    * *Note:* Names are limited to 15 characters and must be letters only.
+* **🛡️ Toggle Active Status:** Click **Toggle Active** to move a player in or out of the active raiding pool. 
+    * *Important:* Inactive characters **cannot** bid on items or earn DKP from events.
+* **📦 Toggle Box (Dual DKP):** Enables or disables the secondary DKP pool for alt/box characters.
+* **🗑️ Delete Character:** Removes a selected player from the database. 
 
-# Change Character Name
+> [!CAUTION]
+> **Wiping the Database**
+> Selecting **"All Characters"** and clicking **Delete Character** will completely reset the entire game database. This action is permanent and cannot be undone.
 
-Select a character and click the **Change Name** button.  Dragon Bot limits new names to 15 characters, and must be all letters.
+---
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_2.png)
+### 🏷️ Class Configuration
+If your game uses custom roles or you are using **Default Mode**, use these tools to define your raid composition.
 
-# Delete Character
+* **➕ Add Character Class:** Create a new class (max 15 letters).
+* **❌ Delete Character Class:** Removes a class from the bot. 
+    * *Requirement:* You cannot delete a class if it is currently assigned to any player in the roster.
+* **🔄 Change Character Class:** To reassign a player, select their **Name**, select the new **Class**, and click **Change Class**.
 
-Select a character and click the **Delete Character** button.  A confirmation box will pop up, type yes to confirm.  You can also select All Characters from the character list and delete every character from the roster 
+---
 
-(**Note: Selecting All Characters and clicking the Delete Character button completely resets the entire game database**).
+### 📋 Viewing & Navigation
+* **📜 Roster List:** Generates a list of all active characters sorted by name. 
+    * *Tip:* You can also filter this list by specific classes or view only **Inactive** members via the class dropdown.
+* **🔙 Admin Panel:** Click this to return to the main `/config` settings menu.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_3.png)
+![Roster Management](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_1.png)
 
-# Add Character Class
+---
 
-Click on the **Add Class** button to create new classes.  Dragon Bot limits new classes to 15 characters, and must be all letters.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_4.png)
-
-# Delete Character Class
-
-Select the class you wish to delete and click the **Delete Class** button.  No character in the roster can have the class before it can be deleted.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_5.png)
-
-# Change Character Class
-
-Select the name of the character you want to change classes from the character menu.  Select the class you want from the class menu.  Click on the **Change Class** button.  Dragon Bot will then change the characters class to the new one.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_6.png)
-
-# Toggle Character Box
-
-Click on the **Toggle Box** button to enable or disable dual dkp for this character.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_7.png)
-
-# Toggle Character Active
-
-Click on the **Toggle Active** button to enable or disable character active status.  A character that is not active will not earn DKP from events or be able to bid on items.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_8.png)
-
-# Roster List
-
-Click on the **Roster List** button to get a list of active characters sorted by name.  You can also select and sort by class and inactive from the class menu.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_9.png)
-
-# Browse other Admin Menus
-
-Click on the **Admin Panel** button to go back to the config panel.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_10.png)
+### 🔗 Quick Navigation
+[🏠 Wiki Home](https://github.com/madruk20/Dragon-Bot/wiki/Home) | [🏁 Getting Started](https://github.com/madruk20/Dragon-Bot/wiki/Getting-Started) | [⚙️ Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)
