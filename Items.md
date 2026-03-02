@@ -40,19 +40,3 @@ By default, Dragon Bot displays the most recent items. To look further back:
     * **Reset:** Set the Month or Day to `0` to return to the default view.
     * **Search by Month:** Select a Month and Year to see all items won in that period.
     * **Search by Year:** Select only a Year to see all results from that entire year.
-
----
-
-### 🔄 Admin Navigation
-Use the tabs at the bottom to quickly switch between other management panels:
-* **Adjusts** — For point bonuses or penalties.
-* **Events** — For raid attendance records.
-* **Roster** — For player and class management.
-* **Config** — To return to the main Settings menu.
-
-![Navigation Tabs](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/item_4.png)
-
----
-
-### 🔗 Quick Navigation
-[🏠 Wiki Home](https://github.com/madruk20/Dragon-Bot/wiki/Home) | [💰 Auctions](https://github.com/madruk20/Dragon-Bot/wiki/Auctions) | [⚙️ Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)
