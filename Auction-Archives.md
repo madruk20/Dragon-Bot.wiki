@@ -1,4 +1,5 @@
-# Command
+# 📁 Archives Menu
+
 `/archive`
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/archive_2.png)
