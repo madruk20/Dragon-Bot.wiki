@@ -31,8 +31,8 @@ By default, this menu shows **Attended Events**. Select a character to view thei
 
 * **🗑️ Removing an Event:** If a player was given credit by mistake, select the event and click **Delete Event**.
 * **➕ Adding a Missing Event:** 1. Click the **Events Type** button to switch the mode to **Missing Events**.
-    2. The list will now show events that the player *did not* attend.
-    3. Select the desired event and click **Add Event** to award them credit.
+    2. Select the event from the updated list (this now shows only events the player is missing).
+    3. Click the **Add Event** button to award them credit.
 
 ![Attendance Management](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_3.png)
 
