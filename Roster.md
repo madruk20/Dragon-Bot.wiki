@@ -7,9 +7,9 @@ The Roster Menu is where you manage individual player records, character classes
 ---
 
 ### 📋 Viewing & Navigation
-* **📜 Roster List:** Generates a list of all active characters sorted by name. 
-    * *Tip:* You can also filter this list by specific classes or view only **Inactive** members via the class dropdown.
 * **🔙 Admin Panel:** Click this to return to the main `/config` settings menu.
+* **📜 Roster List:** Generates a list of all active characters sorted by name. Select from the **Class Menu**.
+* **👻 Inactive List:** A list of every inactive character.  Select from the **Class Menu**. 
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Classes or Roster**.
 * 🛡️ **◀ Class/Class ▶:** Use these to cycle through the list of **Classes**.
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
