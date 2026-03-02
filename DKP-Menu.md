@@ -38,7 +38,7 @@ The **DKP Menu** uses a navigation menu system to help you sort through large ro
 * 💰 **◀ Item/Item ▶:** Use these to cycle through the list of **Items**.
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * ⚙️ **Class List/Item List:** Use these to change the menu drop down list to **Class Menu** or **Item Menu**.
-* 👥 **Character Menu**: Drop down menu list of all characters in the roster.  Selecting a name will automatically display their status sheet.
+* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
 * 📦 **Item Menu**: Drop down menu list of all auctioned items.  Selecting an item will automatically display a list of all auction winners.
 * ⚔️ **Class Menu**: Drop down menu list of all character classes. Selecting a class will automatically display all characters with the class.
 
