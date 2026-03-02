@@ -1,61 +1,63 @@
-# Command
+# ⚖️ Adjustments Menu
 
-`/config > Adjusts tab`
+The Adjustments Menu is used to manually modify DKP balances. This is typically used for sign-on bonuses, penalties, or "DKP Decay" to control inflation. Access this panel via `/config` ➡️ **Adjusts**.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_1.png)
+---
 
-The adjustments menu allows you to change the following options:
+> [!TIP]
+> **Instant Lookup**
+> Use the optional `character` parameter when running `/config` to jump directly to a specific player's adjustment history.
 
-- Character Adjustments
-- Master Adjustments
-- Change Date
-- Browse other Admin Menus
+---
 
-# Character Adjustments
+### 👤 Individual Adjustments
+Select a character from the dropdown to view their specific history of bonuses and penalties.
 
-Character adjustments allow you to modify character **DKP** individually or as a group.  This is generally used to apply points bonuses (such as a sign on bonus) or apply points decay (to control inflation).
+#### **➕ Adding an Adjustment**
+1. Select a character and click **Add Adjust**.
+2. Enter the **Name** (max 15 characters) and the **Value** (integers or percentages).
+3. Specify the **Adjust Type** to target specific DKP pools:
+    * **Leave Blank:** Applies to the **MAIN** DKP pool only.
+    * **Type `BOX`:** Applies to the **BOX** (Alt) DKP pool only.
+    * **Type `ALL`:** Applies the adjustment to **both** pools simultaneously.
 
-## Add Adjustment
+> [!IMPORTANT]
+> **Negative Values & Percentages**
+> * **Flat Reductions:** Enter as a negative number (e.g., `-15`).
+> * **Percentage Decay:** Enter as a percentage (e.g., `10%`). 
+> * *Note:* Percentages are **always** treated as a reduction (Decay) and are rounded up.
 
-To add an adjustment, select a character from the character menu and click the **Add Adjust** button.  A window will pop up where you can enter the adjustment name (limited to 15 characters), adjust value (integers only), and adjust type.  
+#### **🗑️ Deleting an Adjustment**
+1. Select the character and locate the specific adjustment in the list.
+2. Click **Delete Adjust** to remove the entry and revert the DKP change.
 
-- If the adjustment is for **MAIN** **DKP** pool only, leave the adjust type blank.  
+---
 
-- If it is an adjustment to the characters **BOX** **DKP** pool only, type **BOX**. 
+### 🌍 Master Adjustments (Global Changes)
+To view or apply changes to the **entire roster**, select **Master Adjustments** from the Character Menu.
 
-- If it is an adjustment to both **DKP** pools, type **ALL**.  
+* **📢 Global Bonuses/Decay:** Adding an adjustment while **Master Adjustments** is selected will apply that change to *every character* in the database.
+* **🗑️ Global Deletion:** Deleting a Master Adjustment removes the record from the global log **and** reverses the DKP change for every affected character.
+* **📜 Record Format:** `[Description] — [Value] — [Character/Target] — [Date]`
 
-- For negative adjustments, you will need to enter the number as a **negative** (for example, -15).
+---
 
-- Dragon Bot also accepts **percentage** entries.  Note that these are **ALWAYS** considered negative whether you enter it as a negative or not.  To enter a percentage adjustment type in the percent you want (1-100) followed by the % symbol (for example 10%).  Dragon Bot will then calculate the percentage of the characters dkp (rounded up) and enter the adjustment (Example: Player 1 has 100 **DKP**, admin creates a 10% adjustment, Player 1's newly adjusted **DKP** is now 90).
+### 🗓️ Date Filtering & Navigation
+Use the **Change Date** button to audit older adjustment cycles:
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_2.png)
+* **Reset:** Set Month/Day to `0` to return to the current view.
+* **Monthly/Yearly Audit:** Filter by specific dates to review historical DKP movement.
 
-## Delete Adjustment
+---
 
-Selecting a character from the character menu will bring up a list of adjustments for that character.  To delete an adjustment, select the adjustment from the list and click the **Delete Adjust** button.
+### 🔄 Admin Navigation
+Quickly jump to other management panels using the tabs at the bottom:
+* **Items** — Loot history and manual awards.
+* **Events** — Raid attendance records.
+* **Roster** — Character and class management.
+* **Config** — Main bot settings.
 
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_3.png)
+---
 
-# Master Adjustments
-
-Dragon Bot keeps a master record of all adjustments.  To view this list, select **Master Adjustments** from the **Character Menu** list.  
-
-Adjustment records in the menu list are organized in the following order: 
-`<adjust_description>-<dkp value>-<character name or ALL CHARACTERS / adjustment type (MAIN/BOX/ALL)>-<date of adjustment>`. 
-By default the bot will display the latest adjustments.
-
-
-Adding an adjustment to **Master Adjustments** will apply the adjustment to *ALL* characters in the roster.  To delete a master adjustment, select the adjustment from the adjustments menu and click the **Delete Adjust** button.  This will delete the adjustment from the master record as well as any character adjustments tied to it.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_4.png)
-
-# Change Date
-
-If you wish to look deeper into the database beyond the latest date, you can change the dates using the **Change Date** button. If you want to go back to default settings, you can set the month or day to **0**. If just a month and year is selected, Dragon Bot will bring up all results for that month. If just the year is selected, Dragon Bot will bring up the latest results for that year.
-
-# Browse other Admin Menus
-
-Click on the **Items**, **Events**, **Roster** or **Configuration** tabs to bring up their admin menus.
-
-![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_5.png)
+### 🔗 Quick Navigation
+[🏠 Wiki Home](https://github.com/madruk20/Dragon-Bot/wiki/Home) | [📊 DKP Menu](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu) | [⚙️ Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)
