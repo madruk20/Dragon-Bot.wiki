@@ -16,6 +16,7 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 * 📝 **Events:** Select to navigate to the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)**.
 * 👥 **Roster:** Select to navigate to the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
 * 🛠️ **Config:** Select to navigate to the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
+* ⚙️ **Event Type:** Toggle between **Events** and **Missing Events** menu lists.
 * 📜 **◀ Event/Event ▶:** With a character selected, use these to flip through the list of **Events** attended.
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Master Events**.
@@ -29,7 +30,7 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 By default, this menu shows **Attended Events**. Select a character to view their history, organized by the latest date.
 
 * **🗑️ Removing an Event:** If a player was given credit by mistake, select the event and click **Delete Event**.
-* **➕ Adding a Missing Event:** 1. Click the **Events Toggle** button to switch the mode to **Missing Events**.
+* **➕ Adding a Missing Event:** 1. Click the **Events Type** button to switch the mode to **Missing Events**.
     2. The list will now show events that the player *did not* attend.
     3. Select the desired event and click **Add Event** to award them credit.
 
