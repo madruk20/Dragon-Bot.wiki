@@ -32,7 +32,7 @@ Use these options to keep your guild list up to date as members join, leave, or 
     * *Identity Security:* To prevent confusion, the player's **real Discord name** is always displayed in parentheses next to their character name on the status sheet.
 * **🛡️ Toggle Active Status:** Click **Toggle Active** to move a player in or out of the active raiding pool. 
     * *Important:* Inactive characters **cannot** bid on items or earn DKP from events.
-* **📦 Toggle Box (Dual DKP):** Enables or disables the secondary DKP pool for alt/box characters.
+* **📦 Toggle Box (Dual DKP):** Enables or disables the secondary DKP pool for alt/box characters.  This button is disabled if **Dual DKP** is **disabled** in the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**
 * **🗑️ Delete Character:** Removes a selected player from the database. 
 * **👥 All Characters:** Selecting this from the **Character Menu** allows you to do certain actions to every character in the roster such as
 toggling active status, toggle box status or delete the entire roster.
