@@ -43,6 +43,12 @@ By default, this menu shows **Attended Events**. Select a character to view thei
 
 ---
 
+[!NOTE]
+> You can also add an event to character by **Event ID**.  Use the `/add event <event_id>` command in a voice channel to add
+the event to every character in the channel.
+
+---
+
 ### 🌍 Master Event Records
 To manage the guild-wide raid history, select **Master Events** from the Character dropdown list.
 
