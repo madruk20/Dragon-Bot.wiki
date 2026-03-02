@@ -40,7 +40,7 @@ The Adjustments Menu is used to manually modify DKP balances. This is typically 
 > * *Note:* Percentages are **always** treated as a reduction (Decay) and are rounded up.
 
 #### **🗑️ Deleting an Adjustment**
-1. Select the character from the **Character Menu** and locate the specific adjustment in the list.
+1. Select the character from the **Character Menu** and select the specific adjustment in the **Adjustment Menu** list.
 2. Click **Delete Adjust** to remove the entry and revert the DKP change.
 
 ---
