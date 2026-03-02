@@ -66,7 +66,7 @@ Once a character is selected, use the buttons to dive into their specific histor
 * **⚖️ Adjustments:** A log of manual **DKP** changes with reasons/notes.
 * **📅 Events:** A record of all raid events the character attended.
 * **❌ Missing Events:** Lists master events the player did *not* attend (useful for verifying attendance).
-* **👤 Status:** Displays selected character status sheet.
+* **👤 Status:** Displays selected character **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
 
 ---
 
