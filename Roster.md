@@ -2,6 +2,8 @@
 
 The Roster Menu is where you manage individual player records, character classes, and active statuses. Access this by typing `/config` and selecting the **Roster** tab.
 
+![Roster Management](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_1.png)
+
 ---
 
 ### 👤 Member Management
@@ -34,10 +36,3 @@ If your game uses custom roles or you are using **Default Mode**, use these tool
 * **📜 Roster List:** Generates a list of all active characters sorted by name. 
     * *Tip:* You can also filter this list by specific classes or view only **Inactive** members via the class dropdown.
 * **🔙 Admin Panel:** Click this to return to the main `/config` settings menu.
-
-![Roster Management](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_1.png)
-
----
-
-### 🔗 Quick Navigation
-[🏠 Wiki Home](https://github.com/madruk20/Dragon-Bot/wiki/Home) | [🏁 Getting Started](https://github.com/madruk20/Dragon-Bot/wiki/Getting-Started) | [⚙️ Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)
