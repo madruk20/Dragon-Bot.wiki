@@ -8,6 +8,17 @@ The Items Menu allows administrators to manually award loot, delete incorrect en
 
 ---
 
+### 📋 Viewing & Navigation
+* **🔙 Admin Panel:** Click this to return to the main `/config` settings menu.
+* 📄 **◀ Item/Item ▶:** With a character selected, use these to flip through the list of **Items**.
+* 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
+* ⚔️ **Item Menu:** Drop down menu list of all character items.
+* ⚖️ **Adjusts:** Select to navigate to the **[Adjustments Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
+* 💰 **Items:** Select to navigate to the **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
+* 📝 **Events:** Select to navigate to the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu).
+* 👥 **Roster:** Select to navigate to the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster-Menu).
+* 🛠️ **Config:** Select to navigate to the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
+
 ### 📦 Managing Character Items
 Select a character from the dropdown (or use the search parameter) to view their full history of won items. Use the **List Prev/Next** buttons to navigate through multiple pages.
 
