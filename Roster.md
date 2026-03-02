@@ -32,6 +32,8 @@ Use these options to keep your guild list up to date as members join, leave, or 
 * **👥 All Characters:** Selecting this from the **Character Menu** allows you to do certain actions to every character in the roster such as
 toggling active status, toggle box status or delete the entire roster.
 
+---
+
 > [!CAUTION]
 > **Wiping the Database**
 > Selecting **"All Characters"** and clicking **Delete Character** will completely reset the entire game database. This action is permanent and cannot be undone.
