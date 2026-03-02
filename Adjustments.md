@@ -54,6 +54,24 @@ To view or apply changes to the **entire roster**, select **Master Adjustments**
 
 ---
 
+### 🎙️ Voice Channel Adjustments
+If you want to quickly apply a bonus or penalty to everyone currently in your Voice Channel, you can bypass the menu using this command:
+
+` /add adjust <description> <value> <pool> `
+
+* **Voice Requirement:** You **must** be in a Voice Channel to execute this command.
+* **Automatic Targeting:** Dragon Bot will scan your current channel and apply the adjustment to **every character** found in the roster.
+* **Pool Options:** * Type **MAIN** (or leave blank) for the primary pool.
+    * Type **BOX** for the secondary pool.
+    * Type **ALL** to hit both pools simultaneously.
+* **Confirmation:** The bot will post a list of all members who successfully received the adjustment.
+
+> [!TIP]
+> **Perfect for "On-the-Fly" Bonuses**
+> Use this for things like "First Kill Bonuses" or "On-Time Rewards" where everyone in the raid deserves the same adjustment instantly.
+
+---
+
 ### 🗓️ Date Filtering & Navigation
 Use the **Change Date** button to audit older adjustment cycles:
 
