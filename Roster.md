@@ -21,7 +21,7 @@ The Roster Menu is where you manage individual player records, character classes
 * 🛡️ **◀ Class/Class ▶:** Use these to cycle through the list of **Classes**.
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * ⚔️ **Class Menu**: Drop down menu list of all character classes.
-* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their status sheet.
+* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
 * **📜 Roster List:** Generates a list of all active characters sorted by name. Select from the **Class Menu**.
 * **👻 Inactive List:** A list of every inactive character.  Select from the **Class Menu**. 
 * **👥 All Characters:** Selects every character in the roster.  Select from the **Character Menu**.
