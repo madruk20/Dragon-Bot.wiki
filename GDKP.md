@@ -18,7 +18,7 @@ Before the first boss drops loot, you must populate the temporary GDKP roster:
 
 * **Command:** `/recruit`
 * **Requirement:** All participants must be in the **same Voice Channel** as the Admin. 
-* **Effect:** This adds all present members to the GDKP database, making them eligible to bid.
+* **Effect:** This adds all present members to the GDKP database, making them eligible to bid.  You can add more players as they come in using the `/recruit` command at any time.
 
 ---
 
