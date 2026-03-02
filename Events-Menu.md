@@ -27,7 +27,7 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 ---
 
 ### 👤 Individual Attendance (Character Events)
-By default, this menu shows **Attended Events**. Select a character to view their history, organized by the latest date.
+By default, this menu shows **Attended Events**. Select a character from the **Character Menu** to view their history, organized by the latest date.
 
 * **🗑️ Removing an Event:**
 > 1. Select a character from the menu.
