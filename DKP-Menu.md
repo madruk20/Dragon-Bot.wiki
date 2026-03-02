@@ -2,9 +2,13 @@
 
 The `/dkp` command is the primary interface for players to view their standing, history, and the overall guild roster. It is a dynamic, multi-page menu that requires no external website.
 
+---
+
 > [!TIP]
 > **Instant Lookup**
 > You can skip the dropdown menu! When running `/dkp`, use the optional `character name` parameter to type a name directly. Dragon Bot will open the DKP Menu with that specific player already selected.
+
+---
 
 ![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_2.png)
 
