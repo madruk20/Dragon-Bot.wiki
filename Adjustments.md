@@ -66,6 +66,8 @@ If you want to quickly apply a bonus or penalty to everyone currently in your Vo
     * Type **ALL** to hit both pools simultaneously.
 * **Confirmation:** The bot will post a list of all members who successfully received the adjustment.
 
+---
+
 > [!TIP]
 > **Perfect for "On-the-Fly" Bonuses**
 > Use this for things like "First Kill Bonuses" or "On-Time Rewards" where everyone in the raid deserves the same adjustment instantly.
