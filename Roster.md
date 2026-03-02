@@ -41,13 +41,12 @@ Use these tools to define your raid class composition.
 
 * **➕ Add Character Class:** Create a custom class (max 15 letters).
     * **Archetypes:** When creating a class, you can assign an **Archetype** to help categorize the role.
-    * **Requirement:** To delete a class, no characters in the roster can currently be assigned to it.
 
 | Archetype | Description | Archetype | Description |
 | :--- | :--- | :--- | :--- |
 | **TNK** | Tank | **CST** | Caster |
 | **HLR** | Healer | **SUP** | Support |
 | **MLE** | Melee | **RNG** | Ranged |
-* **❌ Delete Character Class:** Removes a class from the bot. 
-    * *Requirement:* You cannot delete a class if it is currently assigned to any player in the roster.
+* **❌ Delete Character Class:** Removes a class from the **Class Menu** list.
+    * *Requirement:* You cannot delete a class if it is currently assigned to any player in the roster.  Dragon Bot keeps the **Warrior** class as a default class and cannot be deleted.
 * **🔄 Change Character Class:** To reassign a player, select their **Name**, select the new **Class**, and click **Change Class**.
