@@ -35,9 +35,17 @@ Use these options to keep your guild list up to date as members join, leave, or 
 ---
 
 ### 🏷️ Class Configuration
-If your game uses custom roles or you are using **Default Mode**, use these tools to define your raid composition.
+Use these tools to define your raid class composition.
 
-* **➕ Add Character Class:** Create a new class (max 15 letters).
+* **➕ Add Character Class:** Create a custom class (max 15 letters).
+    * **Archetypes:** When creating a class, you can assign an **Archetype** to help categorize the role.
+    * **Requirement:** To delete a class, no characters in the roster can currently be assigned to it.
+
+| Archetype | Description | Archetype | Description |
+| :--- | :--- | :--- | :--- |
+| **TNK** | Tank | **CST** | Caster |
+| **HLR** | Healer | **SUP** | Support |
+| **MLE** | Melee | **RNG** | Ranged |
 * **❌ Delete Character Class:** Removes a class from the bot. 
     * *Requirement:* You cannot delete a class if it is currently assigned to any player in the roster.
 * **🔄 Change Character Class:** To reassign a player, select their **Name**, select the new **Class**, and click **Change Class**.
