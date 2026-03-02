@@ -35,7 +35,7 @@ By default, this menu shows **Attended Events**. Select a character to view thei
 > 3. Click **Delete Event** to remove credit.
 
 * **➕ Adding a Missing Event:** 
-> 1. Click the **Events Type** button to switch to **Missing Events**.
+> 1. Click the **Event Type** button to switch to **Missing Events**.
 > 2. Select the event from the updated list.
 > 3. Click the **Add Event** button to award credit.
 
