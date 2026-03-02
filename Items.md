@@ -14,7 +14,7 @@ The Items Menu allows administrators to manually award loot, delete incorrect en
 * 📝 **Events:** Select to navigate to the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)**.
 * 👥 **Roster:** Select to navigate to the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
 * 🛠️ **Config:** Select to navigate to the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
-* 📄 **◀ Item/Item ▶:** With a character selected, use these to flip through the list of **Items**.
+* 📄 **◀ Item/Item ▶:** With a character selected, use these to flip through the list of **Items** won.
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * ⚔️ **Item Menu:** Drop down menu list of all character items.
 * 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their status sheet.
