@@ -1,4 +1,4 @@
-# 📁 The Archives Menu
+# 📁 Archives Menu
 
 Use the `/archive` command to bring view logs of past auctions.
 
