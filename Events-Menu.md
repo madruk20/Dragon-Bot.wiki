@@ -30,14 +30,14 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 By default, this menu shows **Attended Events**. Select a character to view their history, organized by the latest date.
 
 * **🗑️ Removing an Event:**
-    1. Select a character from the menu.
-    2. Select the specific event from the list.
-    3. Click **Delete Event** to remove credit.
+> 1. Select a character from the menu.
+> 2. Select the specific event from the list.
+> 3. Click **Delete Event** to remove credit.
 
 * **➕ Adding a Missing Event:** 
-    1. Click the **Events Type** button to switch the mode to **Missing Events**.
-    2. Select the event from the updated list.
-    3. Click the **Add Event** button to award credit.
+> 1. Click the **Events Type** button to switch to **Missing Events**.
+> 2. Select the event from the updated list.
+> 3. Click the **Add Event** button to award credit.
 
 ![Attendance Management](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_3.png)
 
