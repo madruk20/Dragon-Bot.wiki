@@ -2,11 +2,25 @@
 
 The Events Menu is used to correct attendance mistakes, add missing raiders to past ticks, or remove events entirely. Access this panel via `/config` ➡️ **Events**.
 
+---
+
 > [!TIP]
 > **Instant Lookup**
 > Skip the scrolling! Use the optional `character` parameter when running `/config` to jump directly to a specific player's attendance record.
 
 ---
+
+### 📋 Viewing & Navigation
+* ⚖️ **Adjusts:** Select to navigate to the **[Adjustments Menu](https://github.com/madruk20/Dragon-Bot/wiki/Adjustments)**.
+* 💰 **Items:** Select to navigate to the **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)**.
+* 📝 **Events:** Select to navigate to the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)**.
+* 👥 **Roster:** Select to navigate to the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
+* 🛠️ **Config:** Select to navigate to the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
+* 📄 **◀ Event/Event ▶:** With a character selected, use these to flip through the list of **Events** attended.
+* 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
+* ⚔️ **Event Menu:** Drop down menu list of all character items.
+* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their status sheet.
+
 
 ### 👤 Individual Attendance (Character Events)
 By default, this menu shows **Attended Events**. Select a character to view their history, organized by the latest date.
@@ -35,17 +49,3 @@ Use the **Change Date** button to audit older raid cycles:
 * **Reset:** Set Month/Day to `0` to return to the default (current) view.
 * **Monthly Audit:** Select Month + Year to see every raid tick from that specific month.
 * **Yearly Audit:** Select only a Year to see the latest results from that entire year.
-
----
-
-### 🔄 Admin Navigation
-Quickly jump to other management panels using the tabs at the bottom:
-* **Adjusts** — Manual DKP bonuses/penalties.
-* **Items** — Loot history and manual awards.
-* **Roster** — Character and class management.
-* **Config** — Main bot settings.
-
----
-
-### 🔗 Quick Navigation
-[🏠 Wiki Home](https://github.com/madruk20/Dragon-Bot/wiki/Home) | [📅 Event Command](https://github.com/madruk20/Dragon-Bot/wiki/Events) | [⚙️ Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)
