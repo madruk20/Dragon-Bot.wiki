@@ -46,7 +46,7 @@ toggling active status, toggle box status or delete the entire roster.
 ---
 
 ### 🏷️ Class Configuration
-Use these tools to define your raid class composition.
+Use these tools to define your roster class composition.
 
 * **➕ Add Character Class:** Create a custom class (max 15 letters).
     * **Archetypes:** When creating a class, you can assign an **Archetype** to help categorize the role.
