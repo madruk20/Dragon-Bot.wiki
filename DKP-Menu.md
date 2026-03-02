@@ -6,6 +6,8 @@ The `/dkp` command is the primary interface for players to view their standing, 
 > **Instant Lookup**
 > You can skip the dropdown menu! When running `/dkp`, use the optional `character name` parameter to type a name directly. Dragon Bot will open the DKP Menu with that specific player already selected.
 
+![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_2.png)
+
 ---
 
 ### 👤 Character Status Sheets
@@ -21,8 +23,6 @@ By default, executing `/dkp` opens your own status sheet. You can also select an
 * `Attendance`: Rolling calculations for **30, 60, and 90-day** periods, plus lifetime stats.
 * `History`: Quick view of the `Last Item` obtained and `Last Event` attended.
 * `Metadata`: Join date, active status, and Dual-DKP (Box) settings.
-
-![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_2.png)
 
 ---
 
