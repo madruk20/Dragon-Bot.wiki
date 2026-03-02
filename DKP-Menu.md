@@ -30,7 +30,7 @@ By default, executing `/dkp` opens your own status sheet. You can also select an
 
 ---
 
-### 📂 Navigating the Menus and Buttons
+### 📋 Navigating the Menus and Buttons
 The **DKP Menu** uses a navigation menu system to help you sort through large rosters and long histories. Depending on what you are viewing, use the corresponding buttons:
 
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Items, Events, Classes, Items, Roster or Adjustments**.
@@ -77,7 +77,7 @@ The **Character Menu** drop down list allows you to view every character in the 
 
 ![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_5.png)
 
-### 📋 The Class Menu - Roster & Filtering
+### ⚔️ The Class Menu - Roster & Filtering
 The **Class Menu** drop down list allows you to view roster specific items: 
 
 * **Roster List:** View the entire active roster in alphabetical order by default.
@@ -88,7 +88,7 @@ The **Class Menu** drop down list allows you to view roster specific items:
 
 ![Character Sheet](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/dkp_4.png)
 
-### 💎 The Item Menu - Item Pool & Filtering
+### 💰 The Item Menu - Item Pool & Filtering
 The **Item Menu** drop down list allows you to view items won and the total item pool:
 
 * **Item Pool:** View the entire item list of won items and the total DKP pool.
