@@ -21,7 +21,7 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Master Events**.
 * ⚔️ **Attended/Missing Event Menu:** Drop down menu list of all character events/missing events.
-* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their **[Status Sheet]https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
+* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
 * **📜 Master Events:** Displays the official raid record used for attendance calculations.  Select from the **Character Menu**.
 
 ---
