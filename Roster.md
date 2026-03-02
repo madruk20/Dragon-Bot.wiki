@@ -41,7 +41,7 @@ toggling active status, toggle box status or delete the entire roster.
 
 > [!CAUTION]
 > **Wiping the Database**
-> Selecting **"All Characters"** and clicking **Delete Character** will completely reset the entire game database.  Refer to **[Backup](https://github.com/madruk20/Dragon-Bot/wiki/Backup)** if you need to restore a deleted database.
+> Selecting **"All Characters"** and clicking **Delete Character** will completely reset the entire game database.  Refer to **[Backup Menu](https://github.com/madruk20/Dragon-Bot/wiki/Backup)** if you need to restore a deleted database.
 
 ---
 
