@@ -44,6 +44,7 @@ To manage the guild-wide raid history, select **Master Events** from the Charact
 * **🛡️ Deleting a Master Record:** Selecting an event here and clicking **Delete Event** will remove that record for **EVERYONE** in the guild. 
 * **⚠️ Automatic Cleanup:** When a Master Event is deleted, Dragon Bot automatically wipes all associated individual character credits and recalculates attendance percentages.
 * **Creation Rule:** New Master Events can only be created using the `/event` command; they cannot be manually "inserted" from this menu.
+* **Master Event Selection:** Selecting a master event displays a list of all characters associated with the event.  You can scroll through the list using the **◀ List/List ▶** buttons.
 
 ---
 
