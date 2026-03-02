@@ -2,7 +2,9 @@
 
 The Roster Menu is where you manage individual player records, character classes, and active statuses. Access this by typing `/config` and selecting the **Roster** tab.
 
-![Roster Management](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/roster_menu_1.png)
+> [!TIP]
+> **Instant Lookup**
+> You can skip the dropdown menu! When running `/config`, use the optional `character name` parameter to type a name directly. Dragon Bot will open the Roster Menu with that specific player already selected.
 
 ---
 
