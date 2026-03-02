@@ -16,11 +16,12 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 * 📝 **Events:** Select to navigate to the **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)**.
 * 👥 **Roster:** Select to navigate to the **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)**.
 * 🛠️ **Config:** Select to navigate to the **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)**.
-* 📄 **◀ Event/Event ▶:** With a character selected, use these to flip through the list of **Events** attended.
+* 📜 **◀ Event/Event ▶:** With a character selected, use these to flip through the list of **Events** attended.
 * 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Master Events**.
 * ⚔️ **Event Menu:** Drop down menu list of all character items.
 * 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their status sheet.
+* **📜 Master Events:** Displays the official raid record used for attendance calculations.  Select from the **Character Menu**.
 
 
 ### 👤 Individual Attendance (Character Events)
