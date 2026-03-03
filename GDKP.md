@@ -29,6 +29,8 @@ GDKP auctions function similarly to standard DKP, with a few critical logic chan
 * **No Balance Checks:** The bot will **not** check a player's DKP balance, as it assumes bidding is done with in-game currency.
 * **The Pool Command:** At any time, Admins or Members can type `/pool` to view the total accumulated gold and a list of all items won.
 
+---
+
 > [!TIP]
 > **Alternative Pool View**
 > You can also view the total pool via the `/dkp` menu:
