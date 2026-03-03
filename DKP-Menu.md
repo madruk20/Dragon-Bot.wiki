@@ -49,11 +49,14 @@ The **DKP Menu** uses a navigation menu system to help you sort through large ro
 
 ---
 
-### 🖥️ What's Displayed in the DKP Menu
-* `Character`: Name of the character selected.
-* `Class/Item List`: Name of the currently selected class or item list.
-* `Date Filter`: Date filter applied to search results.
-* `Roster Filter`: Roster filter currently being applied to search results.
+### 📂 Historical Logs
+Once a character is selected, use the buttons to dive into their specific history:
+
+* **💎 Items:** A chronological list of all items won by the character and the price paid.
+* **⚖️ Adjustments:** A log of manual **DKP** changes with reasons/notes.
+* **📅 Events:** A record of all raid events the character attended.
+* **❌ Missing Events:** Lists master events the player did *not* attend (useful for verifying attendance).
+* **👤 Status:** Displays selected character **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
 
 ---
 
@@ -67,14 +70,11 @@ These views provide "Master" data that isn't tied to a specific player:
 
 ---
 
-### 📂 Historical Logs
-Once a character is selected, use the buttons to dive into their specific history:
-
-* **💎 Items:** A chronological list of all items won by the character and the price paid.
-* **⚖️ Adjustments:** A log of manual **DKP** changes with reasons/notes.
-* **📅 Events:** A record of all raid events the character attended.
-* **❌ Missing Events:** Lists master events the player did *not* attend (useful for verifying attendance).
-* **👤 Status:** Displays selected character **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
+### 🖥️ What's Displayed in the DKP Menu
+* `Character`: Name of the character selected.
+* `Class/Item List`: Name of the currently selected class or item list.
+* `Date Filter`: Date filter applied to search results.
+* `Roster Filter`: Roster filter currently being applied to search results.
 
 ---
 
