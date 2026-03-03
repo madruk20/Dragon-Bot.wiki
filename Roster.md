@@ -21,7 +21,7 @@ The Roster Menu uses three specialized sets of buttons to help you cycle through
 | :--- | :--- |
 | **List (◀/▶)** | Flips through **multiple pages** of the current roster list (e.g., Page 1 of 5). |
 | **Class (◀/▶)** | Cycles through the different class pages. |
-| **Name (◀/▶)** | Cycles through the alphabetical list characters. |
+| **Name (◀/▶)** | Cycles through the alphabetical list of characters. |
 
 ---
 
