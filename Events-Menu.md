@@ -28,6 +28,14 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 
 ---
 
+### 🖥️ What's Displayed in the Events Menu
+* `Character`: Name of the character selected.
+* `Event`: Name of the selected event.
+* `Date Filter`: Date filter applied to search results.
+* `Event Type`: Displays if event is an **Attended Event** or a **Missing Event**.
+
+---
+
 ### 👤 Individual Attendance (Character Events)
 By default, this menu shows **Attended Events**. Select a character from the **Character Menu** to view their history, organized by the latest date.
 
