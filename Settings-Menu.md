@@ -10,6 +10,11 @@ The Settings Menu is the central hub for configuring how Dragon Bot operates. Ac
 * **Quick Tabs:** Use the **Adjusts**, **Items**, **Events**, or **Roster** buttons to navigate to their admin panels.
 * **Game/Auctioneer Menu:** Select a game database or item tooltip generator.
 * **Time Zone Menu:** Select a time zone.
+* **Enable/Disable DKP Buttons:** Enables or disables DKP features.
+* **Check DKP Button:** Will check player DKP during auctions.
+* **Dual DKP Button:** Activates a secondary DKP pool for every player in the roster.
+* **Auction Options:** Displays a pop up window to configure auction bid restrictions and admin access.
+* **Auction Type:** Toggles the Game/Auctioneer Menu.
 
 ---
 
