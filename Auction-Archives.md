@@ -22,7 +22,7 @@ Select an archive to view the auction log.
 ### 🖥️ What's Displayed in the Archive Menu
 * `Winner`: Name of the auction winner, priority, and DKP cost.
 * `Type`: Auction format (OPEN or SILENT).
-* `Date`: Date of auction
+* `Date`: Date of auction.
 * `Main Bids`: Lists bids placed with **MAIN** priority.
 * `Box Bids`: Lists bids placed with **BOX** priority.
 * `ResMain Bids`: Lists bids placed with **RESMAIN** priority.
