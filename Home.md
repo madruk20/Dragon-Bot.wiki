@@ -16,7 +16,7 @@
 ### 📋 Administrative Tools
 * 🛠️ **[Settings Menu](https://github.com/madruk20/Dragon-Bot/wiki/Settings-Menu)** — Configuration settings.
 * 👥 **[Roster Menu](https://github.com/madruk20/Dragon-Bot/wiki/Roster)** — Managing player roster.
-* 💰 **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)** — Creating and editing player items.
+* 💰 **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items-Menu)** — Creating and editing player items.
 * 📝 **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)** — Creating and editing player events.
 * ⚖️ **[Adjustments Menu](https://github.com/madruk20/Dragon-Bot/wiki/Adjustments)** — Manually editing player points.
 * 💾 **[Backup Menu](https://github.com/madruk20/Dragon-Bot/wiki/Backup)** — Backup guild data.
