@@ -14,17 +14,36 @@ The Roster Menu is where you manage individual player records, character classes
 
 ---
 
-### 📋 Navigation
-* ⚙️ **View List**: With a class selected, click this button to view a list of characters with the class.
-* **🔙 Admin Panel:** Click this to return to the main `/config` settings menu.
-* 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Classes or Roster**.
-* 🛡️ **◀ Class/Class ▶:** Use these to cycle through the list of **Classes**.
-* 👤 **◀ Name/Name ▶:** Use these to cycle through the list of **Characters**.
-* ⚔️ **Class Menu**: Drop down menu list of all character classes.
-* 👥 **Character Menu**: Drop down menu list of all characters in the roster. Selecting a name will automatically display their **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
-* **📜 Roster List:** Generates a list of all active characters sorted by name. Select from the **Class Menu**.
-* **👻 Inactive List:** A list of every inactive character.  Select from the **Class Menu**. 
-* **👥 All Characters:** Selects every character in the roster.  Select from the **Character Menu**.
+### 🕹️ Navigation
+The Roster Menu uses three specialized sets of buttons to help you cycle through large databases quickly. 
+
+| Button Set | Emoji | Function |
+| :--- | :--- | :--- |
+| **List (Prev/Next)** | 📄 | Flips through **multiple pages** of the current list (e.g., Page 1 of 5). |
+| **Class (Prev/Next)** | 🛡️ | Cycles through the different **Class Groupings** (e.g., jumping from Cleric to Warrior). |
+| **Name (Prev/Next)** | 👤 | Cycles through the alphabetical list of **Individual Characters**. |
+
+---
+
+### 📋 Selection & Viewing Tools
+* 🛡️ **Class Menu:** Dropdown to select a specific class for filtering or editing.
+* 👥 **Character Menu:** Dropdown to select a specific player. Selecting a name opens their **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
+* 👥 **All Characters:** Select this in the **Character Menu** to target the **entire roster** for mass actions.
+* 📜 **Roster List:** Generates a list of all **Active** characters based on your **Class Menu** selection.
+* 👻 **Inactive List:** Generates a list of every **Inactive** character based on your **Class Menu** selection.
+* 📋 **View List:** Displays a list of all characters currently assigned to the selected class.
+
+---
+
+### ⚡ Character & Class Actions
+* 👤 **Change Name:** Rename the currently selected character (Max 15 letters).
+* 🔄 **Change Class:** Reassigns the selected character to the selected class.
+* ✅ **Toggle Active:** Switch a character between **Active** (can bid/earn) and **Inactive**.
+* 💎 **Toggle Dual:** Enable or disable the secondary **BOX** DKP pool for the character.
+* ⚠️ **Delete Character:** Removes the selected character (or the **entire roster** if "All Characters" is selected).
+* ✨ **Add Class:** Opens a window to create a new custom class and assign an archetype.
+* 🗑️ **Delete Class:** Removes the selected class (Only if no characters are assigned to it).
+* 🔙 **Admin Panel:** Returns you to the main `/config` settings hub.
 
 ---
 
