@@ -29,7 +29,7 @@ The Roster Menu uses three specialized sets of buttons to help you cycle through
 * 🛡️ **Class Menu:** Dropdown to select a specific class for filtering or editing.
 * 👥 **Character Menu:** Dropdown to select a specific player. Selecting a name opens their **[Status Sheet](https://github.com/madruk20/Dragon-Bot/wiki/DKP-Menu#-character-status-sheets)**.
 * 👥 **All Characters:** Select this in the **Character Menu** to target the **entire roster** for mass actions.
-* 📜 **Roster List:** Generates a list of all **Active** characters based on your **Class Menu** selection.
+* 📜 **Roster List:** Generates a list of all **Active** characters.
 * 👻 **Inactive List:** Generates a list of every **Inactive** character based on your **Class Menu** selection.
 * 📋 **View List:** Displays a list of all characters currently assigned to the selected class.
 
