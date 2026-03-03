@@ -76,6 +76,18 @@ If you want to quickly apply a bonus or penalty to everyone currently in your Vo
 
 ---
 
+### 📜 Understanding Adjustment Records
+When viewing history, adjustments use shorthand tags to track the source and type of transaction:
+
+* **Pools:** `MAIN`, `BOX`, or `ALL`.
+* **Types:** `(+)` for additions, `(-)` for reductions, and `(-X%)` for percentage decay.
+* **Source:** The parentheses indicate the **Admin Name**, **MASTER** (all characters), or **(VOICE)** if executed via command.
+
+> **Example:** `MAIN (-10%) (MADRUK)` means Admin MADRUK applied a 10% decay to the Main DKP pool.
+> **Example:** `MAIN (+) (VOICE)` means a bonus given from a voice channel.
+> **Example:** `ALL (-) (MASTER)` means all dkp pools for every character in the roster were given a DKP reduction.
+---
+
 ### 🗓️ Date Filtering & Navigation
 Use the **Change Date** button to audit older adjustment cycles:
 
