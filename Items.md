@@ -23,6 +23,14 @@ The Items Menu allows administrators to manually award loot, delete incorrect en
 
 ---
 
+### 🖥️ What's Displayed in the Items Menu
+* `Character`: Name of the selected character.
+* `Item`: Name of the item selected.
+* `Date Filter`: Item filter applied to search results.
+* `Item Type`: DKP pool item was deducted from.
+
+---
+
 ### 📦 Managing Character Items
 Select a character from the dropdown (or use the search parameter) to view their full history of won items. Use the **List Prev/Next** buttons to navigate through multiple pages.
 
