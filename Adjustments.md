@@ -8,6 +8,8 @@ The Adjustments Menu is used to manually modify DKP balances. This is typically 
 > **Instant Lookup**
 > Use the optional `character` parameter when running `/config` to jump directly to a specific player's adjustment history.
 
+![Adjustment Menu](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/adjust_1.png)
+
 ---
 
 ### 📋 Viewing & Navigation
