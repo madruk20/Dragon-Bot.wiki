@@ -8,6 +8,8 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 > **Instant Lookup**
 > Skip the scrolling! Use the optional `character` parameter when running `/config` to jump directly to a specific player's attendance record.
 
+![Event Menu](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_1.png)
+
 ---
 
 ### 📋 Viewing & Navigation
@@ -38,8 +40,6 @@ By default, this menu shows **Attended Events**. Select a character from the **C
 > 1. Click the **Event Type** button to switch to **Missing Events**.
 > 2. Select the event from the updated list.
 > 3. Click the **Add Event** button to award credit.
-
-![Attendance Management](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_3.png)
 
 ---
 
