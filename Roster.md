@@ -19,9 +19,9 @@ The Roster Menu uses three specialized sets of buttons to help you cycle through
 
 | Button Set | Function |
 | :--- | :--- |
-| **List (Prev/Next)** | Flips through **multiple pages** of the current roster list (e.g., Page 1 of 5). |
-| **Class (Prev/Next)** | Cycles through the different class pages. |
-| **Name (Prev/Next)** | Cycles through the alphabetical list characters. |
+| **List (◀/▶)** | Flips through **multiple pages** of the current roster list (e.g., Page 1 of 5). |
+| **Class (◀/▶)** | Cycles through the different class pages. |
+| **Name (◀/▶)** | Cycles through the alphabetical list characters. |
 
 ---
 
