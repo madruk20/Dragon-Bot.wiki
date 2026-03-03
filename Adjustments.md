@@ -77,15 +77,25 @@ If you want to quickly apply a bonus or penalty to everyone currently in your Vo
 ---
 
 ### 📜 Understanding Adjustment Records
-When viewing history, adjustments use shorthand tags to track the source and type of transaction:
+When viewing a character's history, adjustments use shorthand tags to track the source and type of transaction.
 
-* **Pools:** `MAIN`, `BOX`, or `ALL`.
-* **Types:** `(+)` for additions, `(-)` for reductions, and `(-X%)` for percentage decay.
-* **Source:** The parentheses indicate the **Admin Name**, **MASTER** (all characters), or **(VOICE)** if executed via command.
+| Record Example | Meaning |
+| :--- | :--- |
+| **MAIN (+)** `(MADRUK)` | Admin **MADRUK** gave a direct **Addition** to the Main pool of a single character. |
+| **MAIN (-10%)** `(MADRUK)` | Admin **MADRUK** applied a **10% Decay** to the Main pool. |
+| **MAIN (+)** `(VOICE)` | Points were added via a **Voice Channel** command. |
+| **ALL (-)** `(MASTER)` | A **Global Reduction** was applied to both pools for the entire roster. |
+| **BOX (-)** `(MADRUK)` | Admin **MADRUK** manually **Reduced** the secondary (Box) pool of a single character. |
 
-> **Example:** `MAIN (-10%) (MADRUK)` means Admin MADRUK applied a 10% decay to the Main DKP pool.
-> **Example:** `MAIN (+) (VOICE)` means a bonus given from a voice channel.
-> **Example:** `ALL (-) (MASTER)` means all dkp pools for every character in the roster were given a DKP reduction.
+#### **Key Indicators:**
+* **Pools:** `MAIN` (Primary), `BOX` (Secondary/Alt), or `ALL` (Both).
+* **Math:** `(+)` for additions, `(-)` for reductions, and `(-X%)` for percentage-based decay.
+* **Source:** The name in parentheses is the **Admin** who performed the action. 
+    * **(VOICE)** indicates a `/add adjust` command from a voice channel.
+    * **(MASTER)** indicates a global change applied via the **Master Adjustments** menu.
+    * **(ADMIN NAME)** indicates the discord name of the admin who applied the adjustment.
+
+
 ---
 
 ### 🗓️ Date Filtering & Navigation
