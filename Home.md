@@ -19,4 +19,4 @@
 * 💰 **[Items Menu](https://github.com/madruk20/Dragon-Bot/wiki/Items)** — Creating and editing player items.
 * 📝 **[Events Menu](https://github.com/madruk20/Dragon-Bot/wiki/Events-Menu)** — Creating and editing player events.
 * ⚖️ **[Adjustments Menu](https://github.com/madruk20/Dragon-Bot/wiki/Adjustments)** — Manually editing player points.
-* 💾 **[Backup](https://github.com/madruk20/Dragon-Bot/wiki/Backup)** — Backup guild data.
+* 💾 **[Backup Menu](https://github.com/madruk20/Dragon-Bot/wiki/Backup)** — Backup guild data.
