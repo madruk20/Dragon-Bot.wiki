@@ -50,6 +50,6 @@ Dragon Bot manages backups in the **Backup Menu** drop down menu list in the fol
 3. Dragon Bot will move your current 🟢 **LIVE** database to the ♻️ **Undo Restore Point** slot (top of the list) and replace it with the selected backup.
 
 #### **Downloading your Database**
-You can generate a physical copy of your **LIVE** database to keep on your own PC.
+You can generate a physical copy of your 🟢 **LIVE** database to keep on your own PC.
 * **Format:** Clicking the **Copy** button generates a file for you to save.
 * **Limit:** Discord limits uploads to **10 MB** (non-Nitro). If your database exceeds this size, the bot cannot upload the file.
