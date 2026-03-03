@@ -13,7 +13,8 @@ Dragon Bot includes a backup system to safeguard DKP data. Access the backup men
 ### 📋 Navigating the Backup Menu
 The backup system uses a simple menu to select backups to copy or restore.
 * 📜 **Backup Menu:** Lists the currently saved backups.
-* 🔄 **Restore Button:** Use this with a backup selected to restore the backup.
+* 📍 **Restore Point Buttons:** Use this with a backup selected to save the backup to that slot.
+* 🔄 **Restore Button**: Restores the currently selected database to be the new **LIVE** database.
 * 💾 **Copy Button:** Use this to create a downloadable backup of your current **LIVE** database.
 
 ---
