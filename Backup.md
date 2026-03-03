@@ -19,7 +19,7 @@ The backup system uses a simple menu to select backups to copy or restore.
 
 ---
 
-### 🖥️ What's Displayed in the Backup Menu
+### 🖥️ What's Displayed in the DKP Menu
 * `Database`: Game type of the current database.
 * `Time Zone`: Current time zone the bot is synced to.
 * `DB Size`: Total size of database in megabytes.
