@@ -2,9 +2,13 @@
 
 Dragon Bot includes a backup system to safeguard DKP data. Access the backup menu by typing `/backup`.
 
+---
+
 > [!IMPORTANT]
 > **Database Scope**
 > Backups are specific to your **currently selected game** in the Settings Menu. Dragon Bot does **not** perform backups for GDKP databases or empty rosters.
+
+---
 
 ![Backup Menu](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/backup_1.png)
 
