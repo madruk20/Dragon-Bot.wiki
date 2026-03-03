@@ -6,6 +6,8 @@ The Items Menu allows administrators to manually award loot, delete incorrect en
 > **Instant Lookup**
 > When running `/config`, use the optional `character` parameter to type a name directly. The Items Menu will open with that specific player's loot history already loaded.
 
+![Item Menu](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/item_1.png)
+
 ---
 
 ### 📋 Viewing & Navigation
@@ -28,8 +30,6 @@ Select a character from the dropdown (or use the search parameter) to view their
     * **Item Types:** Leaving this blank defaults to **MAIN**. If you are using Dual DKP, type **BOX** to deduct from the character's secondary pool.
 * **🗑️ Deleting an Item:** If an item was awarded in error, select it from the list and click **Delete Item**. 
     * *Note:* Deleting an item will automatically refund the DKP cost to the player's balance.
-
-![Item Management](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/item_3.png)
 
 ---
 
