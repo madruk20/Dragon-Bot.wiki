@@ -18,10 +18,10 @@ The Roster Menu is where you manage individual player records, character classes
 The Roster Menu uses three specialized sets of buttons to help you cycle through large databases quickly. 
 
 | Button Set | Emoji | Function |
-| :--- | :--- | :--- |
-| **List (Prev/Next)** | 📄 | Flips through **multiple pages** of the current roster list (e.g., Page 1 of 5). |
-| **Class (Prev/Next)** | 🛡️ | Cycles through the different class pages. |
-| **Name (Prev/Next)** | 👤 | Cycles through the alphabetical list characters. |
+| :--- | :--- |
+| **List (Prev/Next)** | Flips through **multiple pages** of the current roster list (e.g., Page 1 of 5). |
+| **Class (Prev/Next)** | Cycles through the different class pages. |
+| **Name (Prev/Next)** | Cycles through the alphabetical list characters. |
 
 ---
 
