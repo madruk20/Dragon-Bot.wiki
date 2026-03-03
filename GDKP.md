@@ -52,6 +52,10 @@ Because GDKP is usually session-based, you must clear the database before your n
 2. Select **All Characters** from the `Select a Character` dropdown.
 3. Click the **Delete Character** button.
 
+---
+
 > [!CAUTION]
 > **Verify Your Database!**
 > Ensure you have the **GDKP Database** selected in the Settings Menu before clicking Delete. You do not want to accidentally wipe your main Guild DKP roster!
+
+---
