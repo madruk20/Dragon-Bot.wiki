@@ -19,9 +19,9 @@ The Roster Menu uses three specialized sets of buttons to help you cycle through
 
 | Button Set | Emoji | Function |
 | :--- | :--- | :--- |
-| **List (Prev/Next)** | 📄 | Flips through **multiple pages** of the current list (e.g., Page 1 of 5). |
-| **Class (Prev/Next)** | 🛡️ | Cycles through the different **Class Groupings** (e.g., jumping from Cleric to Warrior). |
-| **Name (Prev/Next)** | 👤 | Cycles through the alphabetical list of **Individual Characters**. |
+| **List (Prev/Next)** | 📄 | Flips through **multiple pages** of the current roster list (e.g., Page 1 of 5). |
+| **Class (Prev/Next)** | 🛡️ | Cycles through the different class pages. |
+| **Name (Prev/Next)** | 👤 | Cycles through the alphabetical list characters. |
 
 ---
 
