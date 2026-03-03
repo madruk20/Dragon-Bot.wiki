@@ -1,6 +1,6 @@
 # 📁 Archives Menu
 
-Use the `/archive` command to bring view logs of past auctions.
+Use the `/archive` command to view logs of past auctions.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/archive_2.png)
 
