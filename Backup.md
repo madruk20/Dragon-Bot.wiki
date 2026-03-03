@@ -18,7 +18,7 @@ The backup system uses a simple menu to select backups to copy or restore.
 
 ### 🛡️ Tiers of Data Protection
 
-Dragon Bot manages three distinct types of backups in the following order:
+Dragon Bot manages backups in the **Backup Menu** drop down menu list in the following order:
 
 1. **🟢 Live Database:** The current active database,
 2. **♻️ The Undo Restore Point (1 Slot):** Every time you restore an old backup, Dragon Bot saves your *current* state first. If the restoration was a mistake, you can immediately jump back.
