@@ -27,6 +27,14 @@ The Adjustments Menu is used to manually modify DKP balances. This is typically 
 
 ---
 
+### 🖥️ What's Displayed in the Adjustments Menu
+* `Character`: Name of the character selected.
+* `Adjustment`: Name of the selected adjustment.
+* `Date Filter`: Date filter applied to search results.
+* `Adjust Type`: Displays the source of the adjustment.
+
+---
+
 #### **➕ Adding an Adjustment**
 1. Select a character from the **Characters Menu** and click **Add Adjust**.
 2. Enter the **Description** (max 15 characters) and the **Value** (integers or percentages).
