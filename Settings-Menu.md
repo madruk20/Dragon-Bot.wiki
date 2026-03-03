@@ -8,9 +8,8 @@ The Settings Menu is the central hub for configuring how Dragon Bot operates. Ac
 
 ### 🗄️ System & Navigation
 * **Quick Tabs:** Use the **Adjusts**, **Items**, **Events**, or **Roster** buttons to navigate to their admin panels.
-* **Database Size:** Displays your current usage. The limit is **10MB**, which is more than enough for years of standard guild data.
-* **Time Zone:** Displays the current time zone set.
-* **Admin Role:** Displays the name of the role granted admin permissions.
+* **Game/Auctioneer Menu:** Select a game database or item tooltip generator.
+* **Time Zone Menu:** Select a time zone.
 
 ---
 
