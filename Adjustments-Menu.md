@@ -100,7 +100,7 @@ When viewing a character's history, adjustments use shorthand tags to track the 
 | Record Example | Meaning |
 | :--- | :--- |
 | **MAIN (+)** `(MADRUK)` | Admin **MADRUK** gave a direct **Addition** to the Main pool of a single character. |
-| **MAIN (-10%)** `(MADRUK)` | Admin **MADRUK** applied a **10% Decay** to the Main pool. |
+| **MAIN (-10%)** `(MADRUK)` | Admin **MADRUK** applied a **10% Decay** to the Main pool of a single character. |
 | **MAIN (+)** `(VOICE)` | Points were added via a **Voice Channel** command. |
 | **ALL (-)** `(MASTER)` | A **Global Reduction** was applied to both pools for the entire roster. |
 | **BOX (-)** `(MADRUK)` | Admin **MADRUK** manually **Reduced** the secondary (Box) pool of a single character. |
