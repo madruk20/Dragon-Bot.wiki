@@ -8,6 +8,8 @@ The Events Menu is used to correct attendance mistakes, add missing raiders to p
 > **Instant Lookup**
 > Skip the scrolling! Use the optional `character` parameter when running `/config` to jump directly to a specific player's attendance record.
 
+---
+
 ![Event Menu](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/event_menu_1.png)
 
 ---
