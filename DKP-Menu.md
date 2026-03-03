@@ -49,6 +49,14 @@ The **DKP Menu** uses a navigation menu system to help you sort through large ro
 
 ---
 
+### 🖥️ What's Displayed in the DKP Menu
+* `Character`: Name of the character selected.
+* `Class/Item List`: Name of the currently selected class or item list.
+* `Date Filter`: Date filter applied to search results.
+* `Roster Filter`: Roster filter currently being applied to search results.
+
+---
+
 ### 🌎 Global Records
 These views provide "Master" data that isn't tied to a specific player:
 
