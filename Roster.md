@@ -14,7 +14,7 @@ The Roster Menu is where you manage individual player records, character classes
 
 ---
 
-### 📋 Viewing & Navigation
+### 📋 Navigation
 * ⚙️ **View List**: With a class selected, click this button to view a list of characters with the class.
 * **🔙 Admin Panel:** Click this to return to the main `/config` settings menu.
 * 📄 **◀ List/List ▶:** Use these to flip through multiple pages of **Classes or Roster**.
@@ -25,6 +25,14 @@ The Roster Menu is where you manage individual player records, character classes
 * **📜 Roster List:** Generates a list of all active characters sorted by name. Select from the **Class Menu**.
 * **👻 Inactive List:** A list of every inactive character.  Select from the **Class Menu**. 
 * **👥 All Characters:** Selects every character in the roster.  Select from the **Character Menu**.
+
+---
+
+### 🖥️ What's Displayed in the Roster Menu
+* `Character`: Name of the character selected.
+* `Class List Selected`: Name of the class selected.
+* `Active Status`: Displays if character is `active` or `inactive`.
+* `Dual DKP Status`: Displays if character has a secondary DKP pool enabled or disabled.
 
 ---
 
