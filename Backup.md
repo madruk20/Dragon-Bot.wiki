@@ -14,6 +14,12 @@ The backup system uses a simple menu to select backups to copy or restore.
 * 🔄 **Restore Button:** Use this with a backup selected to restore the backup.
 * 💾 **Copy Button:** Use this to create a downloadable backup of your current **LIVE** database.
 
+### What's Displayed in the Backup Menu
+* `Database`: Game type of the current database.
+* `Time Zone`: Current time zone the bot is synced to.
+* `DB Size`: Total size of database in megabytes.
+* `Selected Restore Point`: Currently selected database from the drop down menu list.
+
 ---
 
 ### 🛡️ Tiers of Data Protection
