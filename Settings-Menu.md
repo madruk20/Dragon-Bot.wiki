@@ -13,8 +13,8 @@ The Settings Menu is the central hub for configuring how Dragon Bot operates. Ac
 * **Enable/Disable DKP Buttons:** Enables or disables DKP features.
 * **Check DKP Button:** Will check player DKP during auctions.
 * **Dual DKP Button:** Activates a secondary DKP pool for every player in the roster.
-* **Auction Options:** Displays a pop up window to configure auction bid restrictions and admin access.
-* **Auction Type:** Toggles the Game/Auctioneer Menu.
+* **Auction Options Button:** Displays a pop up window to configure auction bid restrictions and admin access.
+* **Auction Type Button:** Toggles the Game/Auctioneer Menu.
 
 ---
 
