@@ -1,4 +1,4 @@
-# 🛠️ Settings Menu
+# 🛠️ Settings Admin Menu
 
 The Settings Menu is the central hub for configuring how Dragon Bot operates. Access this menu by typing `/config` and selecting the **Settings** tab.
 
