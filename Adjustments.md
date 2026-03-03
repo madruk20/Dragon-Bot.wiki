@@ -77,7 +77,15 @@ If you want to quickly apply a bonus or penalty to everyone currently in your Vo
 ---
 
 ### 📜 Understanding Adjustment Records
-When viewing a character's history, adjustments use shorthand tags to track the source and type of transaction.
+When viewing a character's history, adjustments use shorthand tags to track the source and type of transaction in the **Adjust Type** section.
+
+#### **Key Indicators:**
+* **Pools:** `MAIN` (Primary), `BOX` (Secondary/Alt), or `ALL` (Both).
+* **Math:** `(+)` for additions, `(-)` for reductions, and `(-X%)` for percentage-based decay.
+* **Source:** The name in parentheses is the **Admin** who performed the action. 
+    * **(VOICE)** indicates a `/add adjust` command from a voice channel.
+    * **(MASTER)** indicates a global change applied via the **Master Adjustments** menu.
+    * **(ADMIN NAME)** indicates the discord name of the admin who applied the adjustment.
 
 | Record Example | Meaning |
 | :--- | :--- |
@@ -87,13 +95,6 @@ When viewing a character's history, adjustments use shorthand tags to track the 
 | **ALL (-)** `(MASTER)` | A **Global Reduction** was applied to both pools for the entire roster. |
 | **BOX (-)** `(MADRUK)` | Admin **MADRUK** manually **Reduced** the secondary (Box) pool of a single character. |
 
-#### **Key Indicators:**
-* **Pools:** `MAIN` (Primary), `BOX` (Secondary/Alt), or `ALL` (Both).
-* **Math:** `(+)` for additions, `(-)` for reductions, and `(-X%)` for percentage-based decay.
-* **Source:** The name in parentheses is the **Admin** who performed the action. 
-    * **(VOICE)** indicates a `/add adjust` command from a voice channel.
-    * **(MASTER)** indicates a global change applied via the **Master Adjustments** menu.
-    * **(ADMIN NAME)** indicates the discord name of the admin who applied the adjustment.
 
 
 ---
