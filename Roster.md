@@ -1,4 +1,4 @@
-# 👥 Roster Menu
+# 👥 Roster Admin Menu
 
 The Roster Menu is where you manage individual player records, character classes, and active statuses. Access this by typing `/config` and selecting the **Roster** tab.
 
