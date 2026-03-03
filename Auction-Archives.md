@@ -12,6 +12,13 @@ Select an archive to view the auction log.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/archive_3.png)
 
+### 📋 Viewing & Navigation
+* **Previous/Next Buttons:** Cycle through the pages of archives.
+* **Archive Menu:** Drop down list of archives organized by latest.
+* **Download Full Log:** Generates a text file of the auction log.
+
+---
+
 ### 🖥️ What's Displayed in the Archive Menu
 * `Winner`: Name of the auction winner, priority, and DKP cost.
 * `Type`: Auction format (OPEN or SILENT).
