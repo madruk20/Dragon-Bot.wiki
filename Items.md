@@ -2,9 +2,13 @@
 
 The Items Menu allows administrators to manually award loot, delete incorrect entries, and review a character's historical winnings. Access this menu via `/config` ➡️ **Items**.
 
+---
+
 > [!TIP]
 > **Instant Lookup**
 > When running `/config`, use the optional `character` parameter to type a name directly. The Items Menu will open with that specific player's loot history already loaded.
+
+---
 
 ![Item Menu](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/item_1.png)
 
