@@ -11,3 +11,13 @@ Selecting an auction allows the admin to see bid information such as the winner,
 Select an archive to view the auction log.
 
 ![Command](https://github.com/madruk20/Dragon-Bot/blob/main/github%20images/archive_3.png)
+
+### 🖥️ What's Displayed in the Archive Menu
+* `Winner`: Name of the auction winner, priority, and DKP cost.
+* `Type`: Auction format (OPEN or SILENT).
+* `Date`: Date of auction
+* `Main Bids`: Lists bids placed with **MAIN** priority.
+* `Box Bids`: Lists bids placed with **BOX** priority.
+* `ResMain Bids`: Lists bids placed with **RESMAIN** priority.
+* `ResBox Bids`: Lists bids placed with **RESBOX** priority.
+* `Archive ID`: Unique ID identifier.
