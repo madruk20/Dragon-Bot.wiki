@@ -6,6 +6,31 @@ The Settings Menu is the central hub for configuring how Dragon Bot operates. Ac
 
 ---
 
+### 🗄️ System & Navigation
+* **Quick Tabs:** Use the **Adjusts**, **Items**, **Events**, or **Roster** buttons to navigate to their admin panels.
+* **Database Size:** Displays your current usage. The limit is **10MB**, which is more than enough for years of standard guild data.
+* **Time Zone:** Displays the current time zone set.
+* **Admin Role:** Displays the name of the role granted admin permissions.
+
+---
+
+### 🖥️ What's Displayed in the Settings Menu
+* `Database`: Name of the current **LIVE** database.
+* `DB Size`: Size of the current **LIVE** database.
+* `Time Zone`: Time zone selected.
+* `Auction Type`: Displays current auction rules (**SILENT** or **OPEN**).
+* `Auctioneer`: Displays the current item tooltip generator.
+* `Min Bid`: Displays minimum bid.
+* `Max Bid`: Displays maximum bid.
+* `Inc Bid`: Displays incremental bid.
+* `Min Attendance`: Displays minimum attendance.
+* `DKP Enabled`: Displays if DKP is ✅ **Enabled** or ❌ **Disabled**. 
+* `Enforce DKP`: Displays if DKP checks are ✅ **Enabled** or ❌ **Disabled**.
+* `Dual DKP`: Displays if secondary DKP pools are ✅ **Enabled** or ❌ **Disabled**.
+* `Access`: Displays the role granted bot admin privileges. 
+
+---
+
 ### 🌐 Global Setup
 These settings define your environment and the core "mode" of the bot.
 
@@ -53,10 +78,3 @@ When **GDKP** is selected in the **Game Menu**, the bot shifts into "Gold DKP" m
 * **Pool Tracking:** Members can use `/pool` to see the total gold accumulated for the raid split.
 * **Separate Database:** GDKP uses its own database for auctions and item tracking.  Refer to **[GDKP](https://github.com/madruk20/Dragon-Bot/wiki/GDKP)**
 for more information.
----
-
-### 🗄️ System & Navigation
-* **Quick Tabs:** Use the **Adjusts**, **Items**, **Events**, or **Roster** buttons to navigate to their admin panels.
-* **Database Size:** Displays your current usage. The limit is **10MB**, which is more than enough for years of standard guild data.
-* **Time Zone:** Displays the current time zone set.
-* **Admin Role:** Displays the name of the role granted admin permissions.
